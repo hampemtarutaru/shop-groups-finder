@@ -251,10 +251,10 @@
       "id": "doutornichires",
       "name": "ドトール・日レスグループ",
       "company": "株式会社ドトール・日レスホールディングス",
-      "summary": "ドトールコーヒー、エクセルシオール、星乃珈琲店、洋麺屋五右衛門などを傘下に持つ外食グループ。",
+      "summary": "ドトールコーヒー、エクセルシオール、星乃珈琲店、洋麺屋五右衛門などを傘下に持つ外食グループ。 星乃珈琲店は日本レストランシステム株式会社のブランドで、星野リゾートとは別系列。",
       "accent": "#927246",
       "source": "https://www.dnh.co.jp/company/brand/",
-      "checked": "2026-11-05",
+      "checked": "2026-12-01",
       "events": [
         {
           "year": "2007",
@@ -556,10 +556,10 @@
       "id": "royal",
       "name": "ロイヤルホールディングスグループ",
       "company": "ロイヤルホールディングス株式会社",
-      "summary": "天丼てんや、ロイヤルホスト、シズラー、シェーキーズなどの外食事業に加え、リッチモンドホテル等のホテル事業も展開。てんやは2006年6月にロイヤルグループ入り。外食事業の中心的運営会社はロイヤルフードサービス株式会社。",
+      "summary": "天丼てんや、ロイヤルホスト、シズラー、シェーキーズなどの外食事業に加え、リッチモンドホテル等のホテル事業も展開。てんやは2006年6月にロイヤルグループ入り。外食事業の中心的運営会社はロイヤルフードサービス株式会社。 ホテル事業はアールエヌティーホテルズ株式会社がリッチモンドホテルを運営。三菱地所系ロイヤルパークホテルやリーガロイヤルホテルとは別系列。",
       "accent": "#8D6652",
       "source": "https://www.royal-holdings.co.jp/co/group/brand/",
-      "checked": "2026-11-06",
+      "checked": "2026-12-01",
       "events": [
         {
           "year": "1951",
@@ -3159,12 +3159,12 @@
     },
     {
       "id": "royal-hc",
-      "name": "大和ハウスグループ（ロイヤルホームセンター）",
+      "name": "大和ハウスグループ（ロイヤルホームセンター・ダイワロイネット）",
       "company": "大和ハウス工業株式会社／ロイヤルホームセンター株式会社",
-      "summary": "『ロイヤルホームセンター』とプロ向け店型『ロイヤルプロ』『ロイヤル金物』を展開。公式会社概要で、ロイヤルホームセンター株式会社は大和ハウス工業株式会社100％出資と明記。ロイヤルプロワーキングやアニマルシティは公式店検索では店内専門売場に分類されるため、単独店舗ブランドには含めない。アストロプロダクツやダイソーはインショップとして名前が出るが、資本上の同一系列ではない。",
+      "summary": "『ロイヤルホームセンター』とプロ向け店型『ロイヤルプロ』『ロイヤル金物』を展開。公式会社概要で、ロイヤルホームセンター株式会社は大和ハウス工業株式会社100％出資と明記。ロイヤルプロワーキングやアニマルシティは公式店検索では店内専門売場に分類されるため、単独店舗ブランドには含めない。アストロプロダクツやダイソーはインショップとして名前が出るが、資本上の同一系列ではない。 ホテル事業では大和ハウスリアルティマネジメント株式会社と100％子会社ダイワロイネットホテルズ株式会社が都市型ホテル・リゾートを展開。旧大和リゾートのホテル群とは現在の資本関係を個別に確認する。",
       "accent": "#8B90A3",
       "source": "https://www.royal-hc.co.jp/corporate/business/outline",
-      "checked": "2026-11-12",
+      "checked": "2026-12-01",
       "events": [
         {
           "year": "1980",
@@ -4206,10 +4206,10 @@
       "id": "hoshino-resorts",
       "name": "星野リゾート（星のや・界・リゾナーレ・OMO・BEB）",
       "company": "株式会社星野リゾートほか星野リゾートグループ各運営法人",
-      "summary": "最高級宿泊ブランド『星のや』、温泉旅館『界』、リゾート『リゾナーレ』、都市観光『OMO』、カジュアル『BEB』の5ブランドを中心に、青森屋・奥入瀬渓流ホテル・トマム ザ・タワーなど個性的な単独宿泊施設も展開。星野リゾート・リート投資法人が不動産を保有する施設などがあり、宿泊施設の所有者と運営ブランド元は同一とは限らない。",
+      "summary": "最高級宿泊ブランド『星のや』、温泉旅館『界』、リゾート『リゾナーレ』、都市観光『OMO』、カジュアル『BEB』の5ブランドを中心に、青森屋・奥入瀬渓流ホテル・トマム ザ・タワーなど個性的な単独宿泊施設も展開。星野リゾート・リート投資法人が不動産を保有する施設などがあり、宿泊施設の所有者と運営ブランド元は同一とは限らない。 星乃珈琲店はドトール・日レスグループの日本レストランシステムのブランドであり、名称が似ているが別系列。",
       "source": "https://hoshinoresorts.com/jp/brands/",
       "accent": "#7D9A8C",
-      "checked": "2026-11-23",
+      "checked": "2026-12-01",
       "events": []
     },
     {
@@ -4528,6 +4528,46 @@
           "text": "熊本県で第1・2号店開業。"
         }
       ]
+    },
+    {
+      "id": "kyoritsu-hotels",
+      "name": "共立メンテナンス（ドーミーイン・御宿 野乃・ラビスタ）",
+      "company": "株式会社共立メンテナンス",
+      "summary": "学生寮・社員寮事業からホテル事業に進出。Dormy hotels & Resortsの公式4ブランドはドーミーイン、御宿 野乃、共立リゾート、ラビスタ。ドーミーインPREMIUM・EXPRESSは同ブランドの検索別名として扱う。",
+      "accent": "#718C90",
+      "source": "https://www.kyoritsugroup.co.jp/kyomo/list/detail.html?pdid=373",
+      "checked": "2026-12-01",
+      "events": []
+    },
+    {
+      "id": "route-inn",
+      "name": "ルートイングループ",
+      "company": "ルートインジャパン株式会社ほか",
+      "summary": "公式ホテルブランドはホテルルートイン、ルートイン グランティア、グランヴィリオホテル、アークホテルの4系統。ホテルルートインGrandはルートインの上位ライン。運営会社は施設・業態によって異なる。",
+      "accent": "#628B7C",
+      "source": "https://www.route-inn.co.jp/brand/",
+      "checked": "2026-12-01",
+      "events": []
+    },
+    {
+      "id": "greens-hotels",
+      "name": "グリーンズ（コンフォートホテル国内展開・ホテルエコノ）",
+      "company": "株式会社グリーンズ／株式会社チョイスホテルズジャパン",
+      "summary": "国内独自ブランドのグリーンズホテルズと、米Choice Hotels Internationalのブランドの日本展開を行う。子会社チョイスホテルズジャパンは日本でのブランド使用権を有するが、米国ブランド本部がグリーンズの子会社であるわけではない。地域固有名称のシティホテル等を一律同系列とはしない。",
+      "accent": "#6E90A6",
+      "source": "https://www.kk-greens.jp/business/brands/",
+      "checked": "2026-12-01",
+      "events": []
+    },
+    {
+      "id": "livemax-hotels",
+      "name": "リブマックスグループ（ホテルリブマックス・リブマックスリゾート）",
+      "company": "株式会社リブ・マックスほか",
+      "summary": "不動産仲介・賃貸等の事業に加えホテル事業を展開。ホテルリブマックス、PREMIUM、BUDGET、リブマックスリゾートなどを展開。",
+      "accent": "#728BA8",
+      "source": "https://www.livemax.co.jp/shop/hotel_resort/",
+      "checked": "2026-12-01",
+      "events": []
     }
   ],
   "brands": [
@@ -20208,6 +20248,313 @@
         "カンデオホテルズ大宮"
       ],
       "source": "https://www.candeohotels.com/ja/aboutus/"
+    },
+    {
+      "name": "ドーミーイン",
+      "group": "kyoritsu-hotels",
+      "operator": "株式会社共立メンテナンス",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Dormy Inn",
+        "ドーミーインPREMIUM",
+        "ドーミーインEXPRESS"
+      ],
+      "source": "https://www.kyoritsugroup.co.jp/kyomo/list/detail.html?pdid=373"
+    },
+    {
+      "name": "御宿 野乃",
+      "group": "kyoritsu-hotels",
+      "operator": "株式会社共立メンテナンス",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "御宿野乃",
+        "おんやどのの",
+        "Onyado Nono"
+      ],
+      "source": "https://www.kyoritsugroup.co.jp/kyomo/list/detail.html?pdid=373"
+    },
+    {
+      "name": "共立リゾート",
+      "group": "kyoritsu-hotels",
+      "operator": "株式会社共立メンテナンス",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "共立メンテナンス リゾート",
+        "Kyoritsu Resort"
+      ],
+      "source": "https://www.kyoritsugroup.co.jp/kyomo/list/detail.html?pdid=373"
+    },
+    {
+      "name": "ラビスタ",
+      "group": "kyoritsu-hotels",
+      "operator": "株式会社共立メンテナンス",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "LA VISTA",
+        "ラビスタ函館ベイ",
+        "ラビスタ東京ベイ"
+      ],
+      "source": "https://www.kyoritsugroup.co.jp/kyomo/list/detail.html?pdid=373"
+    },
+    {
+      "name": "ホテルルートイン",
+      "group": "route-inn",
+      "operator": "ルートイングループ各ホテル事業会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ルートイン",
+        "ROUTE INN",
+        "Hotel Route-Inn"
+      ],
+      "source": "https://www.route-inn.co.jp/brand/"
+    },
+    {
+      "name": "ホテルルートインGrand",
+      "group": "route-inn",
+      "operator": "ルートイングループ各ホテル事業会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ルートインGrand",
+        "ルートイングランド"
+      ],
+      "source": "https://www.route-inn.co.jp/brand/"
+    },
+    {
+      "name": "ルートイン グランティア",
+      "group": "route-inn",
+      "operator": "ルートイングループ各ホテル事業会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ルートイングランティア",
+        "ROUTE INN GRANTIA",
+        "グランティア"
+      ],
+      "source": "https://www.route-inn.co.jp/brand/"
+    },
+    {
+      "name": "グランヴィリオホテル",
+      "group": "route-inn",
+      "operator": "ルートイングループ各ホテル事業会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "GRANDVRIO HOTEL",
+        "グランヴィリオ"
+      ],
+      "source": "https://www.route-inn.co.jp/brand/"
+    },
+    {
+      "name": "アークホテル",
+      "group": "route-inn",
+      "operator": "ルートイングループ各ホテル事業会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ARK HOTEL"
+      ],
+      "source": "https://www.route-inn.co.jp/company/about/"
+    },
+    {
+      "name": "コンフォートホテル",
+      "group": "greens-hotels",
+      "operator": "株式会社チョイスホテルズジャパン／株式会社グリーンズ（国内展開。ブランド元は米Choice Hotels International）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Comfort Hotel"
+      ],
+      "source": "https://www.choice-hotels.jp/hotelbrand/"
+    },
+    {
+      "name": "コンフォートホテルERA",
+      "group": "greens-hotels",
+      "operator": "株式会社チョイスホテルズジャパン／株式会社グリーンズ（国内展開。ブランド元は米Choice Hotels International）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Comfort Hotel ERA",
+        "コンフォートホテルエラ"
+      ],
+      "source": "https://www.choice-hotels.jp/hotelbrand/"
+    },
+    {
+      "name": "コンフォートイン",
+      "group": "greens-hotels",
+      "operator": "株式会社チョイスホテルズジャパン／株式会社グリーンズ（国内展開。ブランド元は米Choice Hotels International）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Comfort Inn"
+      ],
+      "source": "https://www.choice-hotels.jp/hotelbrand/"
+    },
+    {
+      "name": "コンフォートスイーツ",
+      "group": "greens-hotels",
+      "operator": "株式会社チョイスホテルズジャパン／株式会社グリーンズ（国内展開。ブランド元は米Choice Hotels International）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Comfort Suites"
+      ],
+      "source": "https://www.choice-hotels.jp/hotelbrand/"
+    },
+    {
+      "name": "アセンドコレクション",
+      "group": "greens-hotels",
+      "operator": "株式会社チョイスホテルズジャパン／株式会社グリーンズ（国内展開。ブランド元は米Choice Hotels International）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Ascend Collection",
+        "Ascend Hotel Collection",
+        "ホテルジオメティック大阪梅田"
+      ],
+      "source": "https://www.choice-hotels.jp/hotelbrand/"
+    },
+    {
+      "name": "ホテルエコノ",
+      "group": "greens-hotels",
+      "operator": "株式会社グリーンズ（同名の独立施設は除く）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Hotel Econo"
+      ],
+      "source": "https://www.kk-greens.jp/business/brands/"
+    },
+    {
+      "name": "ホテルグリーンパーク",
+      "group": "greens-hotels",
+      "operator": "株式会社グリーンズ（同名の独立施設は除く）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ホテルグリーンパーク津",
+        "ホテルグリーンパーク鈴鹿"
+      ],
+      "source": "https://www.kk-greens.jp/business/brands/"
+    },
+    {
+      "name": "ホテルエスプル",
+      "group": "greens-hotels",
+      "operator": "株式会社グリーンズ（同名の独立施設は除く）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Hotel S-plus",
+        "エスプル"
+      ],
+      "source": "https://www.kk-greens.jp/business/brands/"
+    },
+    {
+      "name": "グリーンホテル（グリーンズ）",
+      "group": "greens-hotels",
+      "operator": "株式会社グリーンズ（同名の独立施設は除く）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "グリーンズホテルズ",
+        "四日市グリーンホテル"
+      ],
+      "source": "https://www.kk-greens.jp/business/brands/"
+    },
+    {
+      "name": "リッチモンドホテル",
+      "group": "royal",
+      "operator": "アールエヌティーホテルズ株式会社（ロイヤルHDグループ）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Richmond Hotel",
+        "リッチモンドホテルズ"
+      ],
+      "source": "https://www.royal-holdings.co.jp/co/group/brand/"
+    },
+    {
+      "name": "リッチモンドホテルプレミア",
+      "group": "royal",
+      "operator": "アールエヌティーホテルズ株式会社（ロイヤルHDグループ）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "リッチモンドホテル プレミア",
+        "リッチモンドホテルプレミア東京スコーレ"
+      ],
+      "source": "https://richmondhotel.jp/"
+    },
+    {
+      "name": "ダイワロイネットホテル",
+      "group": "royal-hc",
+      "operator": "大和ハウスリアルティマネジメント株式会社／ダイワロイネットホテルズ株式会社（大和ハウスグループ）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Daiwa Roynet Hotel",
+        "ダイワロイネットホテルズ"
+      ],
+      "source": "https://www.dh-realty.co.jp/hotel/"
+    },
+    {
+      "name": "ダイワロイネットホテルPREMIER",
+      "group": "royal-hc",
+      "operator": "大和ハウスリアルティマネジメント株式会社／ダイワロイネットホテルズ株式会社（大和ハウスグループ）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ダイワロイネットホテルプレミア"
+      ],
+      "source": "https://www.dh-realty.co.jp/hotel/"
+    },
+    {
+      "name": "DEL style by Daiwa Roynet Hotel",
+      "group": "royal-hc",
+      "operator": "大和ハウスリアルティマネジメント株式会社／ダイワロイネットホテルズ株式会社（大和ハウスグループ）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "DEL style",
+        "デルスタイル"
+      ],
+      "source": "https://www.dh-realty.co.jp/hotel/"
+    },
+    {
+      "name": "BATON SUITE",
+      "group": "royal-hc",
+      "operator": "大和ハウスリアルティマネジメント株式会社／ダイワロイネットホテルズ株式会社（大和ハウスグループ）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "バトンスイート",
+        "BATON SUITE 沖縄古宇利島"
+      ],
+      "source": "https://www.dh-realty.co.jp/hotel/"
+    },
+    {
+      "name": "ホテルリブマックス",
+      "group": "livemax-hotels",
+      "operator": "株式会社リブ・マックス（グループ各社）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "HOTEL LiVEMAX",
+        "リブマックスホテル"
+      ],
+      "source": "https://www.livemax.co.jp/shop/hotel_resort/"
+    },
+    {
+      "name": "ホテルリブマックスPREMIUM",
+      "group": "livemax-hotels",
+      "operator": "株式会社リブ・マックス（グループ各社）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ホテルリブマックスプレミアム",
+        "天然温泉ホテルリブマックスPREMIUM"
+      ],
+      "source": "https://www.hotel-livemax.com/premium/"
+    },
+    {
+      "name": "ホテルリブマックスBUDGET",
+      "group": "livemax-hotels",
+      "operator": "株式会社リブ・マックス（グループ各社）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ホテルリブマックスバジェット"
+      ],
+      "source": "https://www.hotel-livemax.com/budget/"
+    },
+    {
+      "name": "リブマックスリゾート",
+      "group": "livemax-hotels",
+      "operator": "株式会社リブ・マックス（グループ各社）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "LiVEMAX RESORT",
+        "リブマックスリゾーツ"
+      ],
+      "source": "https://www.livemax-resort.com/"
     }
   ]
 }
