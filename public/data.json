@@ -822,10 +822,10 @@
       "id": "try-international",
       "name": "トライ・インターナショナルグループ",
       "company": "株式会社トライ・インターナショナル",
-      "summary": "2003年設立。蔵出し味噌 麺場 田所商店を直営・FC展開。Ramen Misoya、マルニ味噌らーめん、田所商店Premium、タンタンメン部のほか、2024年に加わった魚介豚骨の『俺の空』や味噌蔵との連携による早川みそちゃんぽん等を展開。味噌・タレの製造販売も手がける。ディスカウントストアのトライアルとは別企業。",
+      "summary": "2003年設立。蔵出し味噌 麺場 田所商店を直営・FC展開。Ramen Misoya、マルニ味噌らーめん、田所商店Premium、タンタンメン部のほか、2024年に加わった魚介豚骨の『俺の空』や味噌蔵との連携による早川みそちゃんぽん等を展開。味噌・タレの製造販売も手がける。ディスカウントストアのトライアルとは別企業。 『味噌乃屋 田所商店』の一部店舗を株式会社利久が運営しており、ブランド本部と個別店舗の運営法人は区別する。",
       "accent": "#A77831",
       "source": "https://try-international.co.jp/brand/",
-      "checked": "2026-11-06",
+      "checked": "2026-12-02",
       "events": [
         {
           "year": "2003",
@@ -4596,6 +4596,33 @@
         {
           "year": "2012",
           "text": "麺屋武一を開業。"
+        }
+      ]
+    },
+    {
+      "id": "rikyu",
+      "name": "利久グループ（牛たん炭焼 利久・菓匠 撰 利久）",
+      "company": "株式会社利久",
+      "summary": "仙台市泉区で1988年2月に牛たん専門店の第1号店を開店し、2008年に県外へ初出店。牛たん・焼肉・ホルモン・和菓子・パン・クラフトビールなど多業態を展開。味噌乃屋 田所商店としゃぶしゃぶ但馬屋は同社公式店舗一覧掲載の運営店舗に限り、全国の同名チェーンを利久傘下とは扱わない。田所商店のブランド本部はトライ・インターナショナル。",
+      "accent": "#A78361",
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/",
+      "checked": "2026-12-02",
+      "events": [
+        {
+          "year": "1988",
+          "text": "2月、牛たん炭焼 利久（現・泉本店）開店。"
+        },
+        {
+          "year": "1990",
+          "text": "たんや利久有限会社設立。"
+        },
+        {
+          "year": "2008",
+          "text": "宮城県外へ初出店。"
+        },
+        {
+          "year": "2022",
+          "text": "希望の丘醸造所が本格稼働。"
         }
       ]
     }
@@ -20666,6 +20693,128 @@
         "MENYA TAKEICHI"
       ],
       "source": "https://noukou-torisoba.com/"
+    },
+    {
+      "name": "牛たん炭焼 利久",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "飲食",
+      "aliases": [
+        "利久",
+        "利休",
+        "牛タン利久",
+        "仙臺牛たん炭焼利久"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/brand/rikyu/"
+    },
+    {
+      "name": "仙臺たんや利久",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "飲食",
+      "aliases": [
+        "仙台たんや利久",
+        "仙臺たんや 利久"
+      ],
+      "source": "https://www.rikyu-gyutan.co.jp/location.html"
+    },
+    {
+      "name": "利久食堂",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "飲食",
+      "aliases": [
+        "牛たん 利久食堂"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/brand/rikyu/"
+    },
+    {
+      "name": "焼肉利久",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "飲食",
+      "aliases": [
+        "焼肉 利久"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/"
+    },
+    {
+      "name": "菓匠 撰 利久",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "専門店",
+      "aliases": [
+        "菓匠撰利久",
+        "かしょうせんりきゅう"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/"
+    },
+    {
+      "name": "仙臺ホルモンガッツ",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "飲食",
+      "aliases": [
+        "仙台ホルモンガッツ",
+        "焼肉・ホルモン ガッツ"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/"
+    },
+    {
+      "name": "希望の丘ベーカリー タパン",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "専門店",
+      "aliases": [
+        "タパン",
+        "TAPAN",
+        "希望の丘ベーカリー"
+      ],
+      "source": "https://vwp034299.kagoyacloud.com/"
+    },
+    {
+      "name": "希望の丘醸造所 HOP＆SPICE",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "飲食",
+      "aliases": [
+        "希望の丘醸造所",
+        "HOP & SPICE"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/craftbeer/"
+    },
+    {
+      "name": "味噌乃屋 田所商店（利久運営店舗）",
+      "group": "rikyu",
+      "operator": "株式会社利久（公式掲載の運営店舗のみ。全国の同名店舗は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "味噌乃屋 田所商店",
+        "田所商店"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/brand/misoya/"
+    },
+    {
+      "name": "しゃぶしゃぶ但馬屋（利久運営店舗）",
+      "group": "rikyu",
+      "operator": "株式会社利久（公式掲載の運営店舗のみ。全国の同名店舗は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "しゃぶしゃぶ但馬屋",
+        "但馬屋"
+      ],
+      "source": "https://corp.rikyu-gyutan.co.jp/shop/brand/tajimaya/"
+    },
+    {
+      "name": "利久＋kitchen",
+      "group": "rikyu",
+      "operator": "株式会社利久",
+      "category": "専門店",
+      "aliases": [
+        "利久プラスキッチン",
+        "利久+kitchen"
+      ],
+      "source": "https://www.rikyu-gyutan.co.jp/location.html"
     }
   ]
 }
