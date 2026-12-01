@@ -1317,3 +1317,8 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://www.rikyu-gyutan.co.jp/location.html
 - https://vwp034299.kagoyacloud.com/
 - https://try-international.co.jp/about/
+
+
+## UI改善メモ（2026-12-02 第2世代トップ）
+
+231グループ・1501登録件時点で、初期全件描画を廃止。トップは検索・業種入口・企業一覧・読み物導線に特化。public/app-v2.jsで企業IDマップ、グループ別ブランド索引、正規化済み検索語を初回生成。検索結果20件ずつ、企業一覧30社ずつ追加描画。企業詳細は ?group=ID、業種別一覧は ?view=groups&category=業種、従来の ?q=検索語 は維持。検索結果から企業詳細へ、対象企業詳細から既存の読み物へ遷移できる。読み物一覧は /guide/ に分離。data.jsonは変更なし（引き続き唯一の正本、初回一括取得）。旧app.jsは切戻し用に残す。既存CSSへの追記は原則catalog-v2スコープ。構文・模擬DOMで初期描画ゼロ、件数、ページ追加、業種、検索、ゼロ件、クリア、企業詳細、従来URLを確認。実ブラウザの速度・表示、本番デプロイは未計測・未確認。今後データ転送量が問題となれば検索索引と詳細データの分離を検討する。
