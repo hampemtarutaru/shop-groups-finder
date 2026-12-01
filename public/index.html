@@ -13,10 +13,10 @@
   <meta property="og:title" content="この店、どこの系列？｜企業グループ図鑑">
   <meta property="og:description" content="あのお店はどこのグループ？ 飲食店・ホテル・旅館・スーパー・専門店などのつながりを、店名からさっと調べられる図鑑。">
   <meta property="og:url" content="https://groups.hampemtarutaru.com/">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2">
+  <script src="./app-v2.js" defer></script>
 </head>
-<body>
+<body class="catalog-v2">
   <div class="shell">
     <header class="header">
       <div class="header-inner">
@@ -35,16 +35,15 @@
           <input id="search" type="search" placeholder="例：なか卯、西友、星のや" autocomplete="off" inputmode="search" enterkeyhint="search">
           <button id="clear" type="button" class="clear" aria-label="検索を消す" hidden>×</button>
         </div>
-        <p class="hint">登録ブランドの一部から検索できます。ひらがな・カタカナも一部対応。</p>
+        <p class="hint">店名・企業名で検索。ひらがな・カタカナも一部対応。</p><p id="catalog-count" class="catalog-count" aria-live="polite">登録データを読み込み中…</p>
         <div class="site-mascot-k093" aria-label="このサイトの案内役"><img src="./assets/pugmimina.webp" width="128" height="128" alt="パグミミーナ" loading="lazy" decoding="async"><span>お店のつながりを、いっしょに見つけよう。</span></div>
       </section>
-      <section class="content" aria-label="企業グループガイド" style="padding-bottom:0">
-        <div class="group-card"><h2 style="font-size:1.1rem;margin:0 0 8px">企業グループガイド</h2><div><a class="source" style="display:inline-block;min-height:44px;padding:10px 0" href="./guide/zensho.html">ゼンショーグループの系列店は？ 代表5ブランドと運営会社</a></div><div><a class="source" style="display:inline-block;min-height:44px;padding:10px 0" href="./guide/washington-hotel.html">ワシントンホテルとワシントンホテルプラザは同じ系列？</a></div><h3 style="font-size:1rem;margin:16px 0 4px">看板の向こう側</h3><div><a class="source" style="display:inline-block;min-height:44px;padding:10px 0" href="./guide/dormy-inn.html">なぜ寮の会社がホテルを始めたのか。――ドーミーインの誕生</a></div></div>
-      </section>
-      <section class="content" aria-label="検索結果とグループ一覧">
-        <div class="section-title"><h2 id="section-heading">グループから眺める</h2><span id="count" class="count" aria-live="polite"></span></div>
-        <div class="filters" role="group" aria-label="業種で絞り込む">
-          <button type="button" data-filter="すべて" class="filter active" aria-pressed="true">すべて</button>
+      <section id="directory" class="content" aria-label="検索結果とグループ一覧">
+        <div id="view-back" class="directory-nav" hidden><a class="view-home" href="./">← トップへ</a><a href="./guide/">読み物一覧</a></div>
+        <div class="section-title"><h2 id="section-heading">業種から探す</h2><span id="count" class="count" aria-live="polite"></span></div>
+        <p id="home-prompt" class="home-prompt">気になる業種を選ぶと、その業種の企業グループを一覧で見られます。</p>
+        <div id="filters" class="filters" role="group" aria-label="業種で絞り込む">
+          <button type="button" data-filter="すべて" class="filter active" aria-pressed="true">全業種</button>
           <button type="button" data-filter="飲食" class="filter" aria-pressed="false">飲食</button>
           <button type="button" data-filter="居酒屋" class="filter" aria-pressed="false">居酒屋</button>
           <button type="button" data-filter="ホテル・旅館" class="filter" aria-pressed="false">ホテル・旅館</button>
@@ -59,8 +58,22 @@
           <button type="button" data-filter="専門店" class="filter" aria-pressed="false">専門店</button>
           <button type="button" data-filter="リラクゼーション" class="filter" aria-pressed="false">リラクゼーション</button>
         </div>
-        <div id="results" class="results" aria-live="polite"></div>
+        <div id="results" class="results"></div>
         <div id="groups" class="groups"></div>
+        <div class="page-controls"><p id="displayed-count" aria-live="polite"></p><button type="button" id="show-more" class="show-more" hidden>さらに表示</button></div>
+        <div class="directory-nav"><a id="browse-all" class="browse-button" href="./?view=groups#directory">すべての企業グループを見る →</a></div>
+        <noscript><p>系列検索・企業一覧を利用するにはJavaScriptを有効にしてください。読み物はJavaScriptなしで閲覧できます。</p></noscript>
+      </section>
+      <section id="home-reading" class="content" aria-label="読み物と企業グループガイド">
+        <h2 class="reading-title">看板の向こう側</h2>
+        <div class="reading-grid"><a class="reading-link" href="./guide/dormy-inn.html"><p class="eyebrow">第01回</p><strong>なぜ寮の会社がホテルを始めたのか。――ドーミーインの誕生</strong><p>給食事業、学生寮、社員寮から、夜鳴きそばのあるホテルへ。</p></a></div>
+        <a class="source reading-more" href="./guide/">読み物一覧へ →</a>
+        <h2 class="reading-title">企業グループガイド</h2>
+        <div class="reading-grid">
+          <a class="reading-link" href="./guide/washington-hotel.html"><strong>ワシントンホテルとワシントンホテルプラザは同じ系列？</strong><p>運営会社・商標・業務提携の違い。</p></a>
+          <a class="reading-link" href="./guide/zensho.html"><strong>ゼンショーグループの系列店は？ 代表5ブランドと運営会社</strong><p>おなじみの飲食ブランドのつながり。</p></a>
+        </div>
+        <a class="source reading-more" href="./guide/#guides">企業グループガイド一覧へ →</a>
       </section>
       <section class="about" aria-labelledby="about-heading">
         <div class="about-inner"><p class="eyebrow">ABOUT</p><h2 id="about-heading">見慣れたお店の、知らないつながり。</h2>
@@ -70,7 +83,7 @@
         </div>
       </section>
     </main>
-    <footer class="footer"><span>この店、どこの系列？ ／ 非公式サイト ／ <a href="https://company.hampemtarutaru.com/" title="君たち株式会社の公式サイト">運営：君たち株式会社</a></span><nav class="footer-links" aria-label="サイト案内"><a href="./about.html">このサイトについて</a><a href="./privacy.html">プライバシー</a><a href="https://ws.formzu.net/fgen/S91789198/" target="_blank" rel="noopener noreferrer">お問い合わせ</a></nav><span>企業・各ブランドの公式サイトではありません。</span></footer>
+    <footer class="footer"><span>この店、どこの系列？ ／ 非公式サイト ／ <a href="https://company.hampemtarutaru.com/" title="君たち株式会社の公式サイト">運営：君たち株式会社</a></span><nav class="footer-links" aria-label="サイト案内"><a href="./guide/">読み物一覧</a><a href="./about.html">このサイトについて</a><a href="./privacy.html">プライバシー</a><a href="https://ws.formzu.net/fgen/S91789198/" target="_blank" rel="noopener noreferrer">お問い合わせ</a></nav><span>企業・各ブランドの公式サイトではありません。</span></footer>
     <button id="back-to-top" class="back-to-top" type="button" aria-label="ページの先頭へ戻る" hidden><span aria-hidden="true">↑</span><span>トップへ</span></button>
   </div>
 </body>
