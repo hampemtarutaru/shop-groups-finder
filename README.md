@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、228グループ・1483ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-02現在、230グループ・1490ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1288,3 +1288,17 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://www.livemax-resort.com/
 - https://hoshinoresorts.com/jp/brands/
 - https://www.dnh.co.jp/company/brand/
+
+
+## 出典・更新メモ（2026-12-02 テンランド・テイクユー）
+
+汐留シティセンターの公式案内とテンランドの店舗一覧により、罪なたらすぱ・麺屋武一・barchettaの複合店舗を確認。麺屋武一のブランド元テイクユーと個別店舗の運営会社テンランドを別グループとして検索可能にした。罪なたらすぱの2020年の開業発表はYクリエイトだが、ブランド権利移転時期・契約詳細は未確認。葛西の罪なたらすぱは閉店情報があるため現役店舗の検索別名に含めない。2グループ・7登録件追加、計230グループ・1490件（ブランドと運営関係の区別のため、麺屋武一は2件）。
+
+- https://www.ten-land.com/restaurant
+- https://www.ten-land.com/company
+- https://www.shiodome-cc.com/shopguide/detail/?cd=000016
+- https://noukou-torisoba.com/
+- https://ramenpro.com/
+- https://www.infomart.co.jp/case/0239.html
+- https://www.dreamnews.jp/press/0000225282/
+- https://tabelog.com/tokyo/A1313/A131305/13264855/
