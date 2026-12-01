@@ -4239,11 +4239,15 @@
       "id": "fujita-kanko-hotels",
       "name": "藤田観光（ホテル椿山荘東京・ワシントンホテル・グレイスリー）",
       "company": "藤田観光株式会社",
-      "summary": "ラグジュアリーのホテル椿山荘東京、ビジネス系ワシントンホテル・ホテルグレイスリー・HOTEL TAVINOS、箱根小涌園・天悠などリゾートも展開。『新宿ワシントンホテル』等のワシントンホテルブランドは藤田観光側。一方、『ワシントンホテルプラザ』『ワシントンR&Bホテル』は独立のワシントンホテル株式会社が展開する別系列。『箱根小涌園ユネッサン』は日帰り温浴施設でありホテルカテゴリーには入れない。 2026年2月12日に両社が業務提携を締結し、4月1日に会員プログラム相互利用を開始。藤田観光は5月1日に株式を追加取得（同日発表時の持株比率10.2％）、5月28日には株主向け宿泊優待の相互利用を発表。商標の共同保有・資本関係・業務提携はあるが、運営上は別の企業として区別する。",
+      "summary": "ラグジュアリーのホテル椿山荘東京、ビジネス系ワシントンホテル・ホテルグレイスリー・HOTEL TAVINOS、箱根小涌園・天悠などリゾートも展開。『新宿ワシントンホテル』等のワシントンホテルブランドは藤田観光側。一方、『ワシントンホテルプラザ』『ワシントンR&Bホテル』は独立のワシントンホテル株式会社が展開する別系列。『箱根小涌園ユネッサン』は日帰り温浴施設でありホテルカテゴリーには入れない。 2026年2月12日に両社が業務提携を締結し、4月1日に会員プログラム相互利用を開始。藤田観光は5月1日に株式を追加取得（同日発表時の持株比率10.2％）、5月28日には株主向け宿泊優待の相互利用を発表。商標の共同保有・資本関係・業務提携はあるが、運営上は別の企業として区別する。 旧フォーシーズンズホテル椿山荘東京は2012年末の業務提携終了に伴い2013年1月1日にホテル椿山荘東京へ改称。現在のフォーシーズンズとは別ブランド。",
       "source": "https://www.fujita-kanko.co.jp/corporate/business.html",
       "accent": "#A2787C",
       "checked": "2026-12-01",
       "events": [
+        {
+          "year": "2013",
+          "text": "1月1日、椿山荘と旧フォーシーズンズホテル椿山荘東京をホテル椿山荘東京に統合・改称。"
+        },
         {
           "year": "2026",
           "text": "2月12日、両社が業務提携契約を締結。4月1日、会員プログラムの相互利用を開始。"
@@ -4442,6 +4446,86 @@
         {
           "year": "2025",
           "text": "4月1日、株式会社ホットランドホールディングスへ商号変更し持株会社化。"
+        }
+      ]
+    },
+    {
+      "id": "mandarin-oriental",
+      "name": "ジャーディン・マセソン（マンダリン オリエンタル）",
+      "company": "Mandarin Oriental Hotel Group（Jardine Matheson Holdings Limited傘下）",
+      "summary": "香港にルーツを持つ国際高級ホテルグループ。2026年1月19日にジャーディン・マセソンの完全子会社Jardine Strategicが残余株式の取得を完了。日本のマンダリン オリエンタル 東京は2005年開業。ブランド本部と個別施設の不動産所有者は区別する。",
+      "accent": "#A68A66",
+      "source": "https://www.mandarinoriental.com/ja/our-company",
+      "checked": "2026-12-01",
+      "events": [
+        {
+          "year": "2026",
+          "text": "1月19日、ジャーディン・マセソンによる完全子会社化が完了。"
+        }
+      ]
+    },
+    {
+      "id": "four-seasons",
+      "name": "フォーシーズンズ ホテルズ＆リゾーツ",
+      "company": "Four Seasons Hotels and Resorts",
+      "summary": "カナダ発の国際高級ホテルブランド。2026年公式発表ではCascade Investmentが過半数株主、Kingdom Holding Companyと創業者Isadore Sharp側も出資。日本は丸の内・大手町・京都・大阪の4館。旧フォーシーズンズホテル椿山荘東京は2012年末に提携終了し、現在のホテル椿山荘東京は藤田観光のブランド。個別施設の所有会社とブランド運営会社は区別。",
+      "accent": "#758C83",
+      "source": "https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/",
+      "checked": "2026-12-01",
+      "events": [
+        {
+          "year": "2013",
+          "text": "1月1日、旧フォーシーズンズホテル椿山荘東京がホテル椿山荘東京に改称（藤田観光との提携終了）。"
+        }
+      ]
+    },
+    {
+      "id": "toyoko-inn",
+      "name": "東横イングループ",
+      "company": "株式会社東横イン",
+      "summary": "1986年に蒲田で創業した宿泊特化型ホテルチェーン。東横INNを国内外で展開し、グループにホテル企画開発・建設等の法人を持つ。2026年に47都道府県へ出店。東急ホテルズとは別系列。",
+      "accent": "#7089AE",
+      "source": "https://www.toyoko-inn.co.jp/company/",
+      "checked": "2026-12-01",
+      "events": []
+    },
+    {
+      "id": "apa-hotels",
+      "name": "アパグループ（アパホテル・the b・EN HOTEL）",
+      "company": "アパホールディングス株式会社／アパホテル株式会社ほか",
+      "summary": "アパホテル、アパホテル＆リゾート、アパホテルステイを展開。2025年6月19日にイシン・ホテルズ・グループを完全子会社化し、the b等が傘下に。エンホテルズ＆リゾーツもグループ会社。アパアライアンスホテルの提携先全体を資本系列とは扱わない。イシン運営のホテルWBF3施設は2026年12月4日から順次the bへリブランド予定（WBF全館が同系列とは断定しない）。",
+      "accent": "#B5835D",
+      "source": "https://www.apa.co.jp/company",
+      "checked": "2026-12-01",
+      "events": [
+        {
+          "year": "2025",
+          "text": "6月19日、イシン・ホテルズ・グループを完全子会社化。"
+        }
+      ]
+    },
+    {
+      "id": "super-hotel",
+      "name": "スーパーホテルグループ",
+      "company": "株式会社スーパーホテル",
+      "summary": "国内外でスーパーホテルを展開。上位ラインのスーパーホテルPremierも同系列。施設ごとの運営形態は異なる場合がある。",
+      "accent": "#799B8A",
+      "source": "https://www.superhotel.co.jp/kaisya_r/company/summary.html",
+      "checked": "2026-12-01",
+      "events": []
+    },
+    {
+      "id": "candeo-hotels",
+      "name": "カンデオホテルズ",
+      "company": "株式会社カンデオ・ホスピタリティ・マネジメント",
+      "summary": "2007年に熊本で第1・2号店を開業したホテル開発・運営会社。ビジネスホテルと高級ホテルの間の独自の位置づけを掲げ、CANDEO HOTELSを展開。大阪ザ・タワー等は同ブランドの施設名。資本関係の詳細は公式会社概要から確認できる範囲に限定。",
+      "accent": "#A58C67",
+      "source": "https://www.candeohotels.com/ja/aboutus/",
+      "checked": "2026-12-01",
+      "events": [
+        {
+          "year": "2007",
+          "text": "熊本県で第1・2号店開業。"
         }
       ]
     }
@@ -18744,7 +18828,8 @@
       "category": "ホテル・旅館",
       "aliases": [
         "Hotel Chinzanso Tokyo",
-        "椿山荘"
+        "椿山荘",
+        "旧フォーシーズンズホテル椿山荘東京"
       ],
       "source": "https://www.fujita-kanko.co.jp/sub/facility/"
     },
@@ -19977,6 +20062,152 @@
         "鶏蕎麦十番 イチコロ"
       ],
       "source": "https://www.colowide.co.jp/history/"
+    },
+    {
+      "name": "マンダリン オリエンタル",
+      "group": "mandarin-oriental",
+      "operator": "Mandarin Oriental Hotel Group（施設ごとに営業法人・所有者が異なる場合あり）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "マンダリン",
+        "マンダリンオリエンタル",
+        "マンダリン オリエンタル 東京",
+        "Mandarin Oriental",
+        "Mandarin Oriental Tokyo"
+      ],
+      "source": "https://www.mandarinoriental.com/ja/our-company"
+    },
+    {
+      "name": "フォーシーズンズホテル",
+      "group": "four-seasons",
+      "operator": "Four Seasons Hotels and Resorts（施設ごとに営業法人・所有者が異なる場合あり）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "フォーシーズンズ",
+        "Four Seasons",
+        "フォーシーズンズホテル丸の内 東京",
+        "フォーシーズンズホテル東京大手町",
+        "フォーシーズンズホテル京都",
+        "フォーシーズンズホテル大阪"
+      ],
+      "source": "https://www.fourseasons.com/jp/japan/"
+    },
+    {
+      "name": "東横INN",
+      "group": "toyoko-inn",
+      "operator": "株式会社東横イン（海外等は現地法人の場合あり）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "東横イン",
+        "東横インホテル",
+        "Toyoko Inn"
+      ],
+      "source": "https://www.toyoko-inn.co.jp/company/"
+    },
+    {
+      "name": "アパホテル",
+      "group": "apa-hotels",
+      "operator": "アパホテル株式会社（FC等は別法人の場合あり）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "アパ",
+        "APA HOTEL",
+        "APA Hotels"
+      ],
+      "source": "https://www.apa.co.jp/company"
+    },
+    {
+      "name": "アパホテル＆リゾート",
+      "group": "apa-hotels",
+      "operator": "アパホテル株式会社（施設により異なる場合あり）",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "アパホテル&リゾート",
+        "APA HOTEL & RESORT"
+      ],
+      "source": "https://www.apa.co.jp/company/history"
+    },
+    {
+      "name": "アパホテルステイ",
+      "group": "apa-hotels",
+      "operator": "アパホテル株式会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "APA HOTEL STAY",
+        "アパホテルステイ 小松グランド"
+      ],
+      "source": "https://www.apa.co.jp/company/history"
+    },
+    {
+      "name": "the b",
+      "group": "apa-hotels",
+      "operator": "株式会社イシン・ホテルズ・グループ",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "ザ・ビー",
+        "ザビー",
+        "the b hotels"
+      ],
+      "source": "https://www.ishinhotels.com/"
+    },
+    {
+      "name": "EN HOTEL",
+      "group": "apa-hotels",
+      "operator": "エンホテルズ＆リゾーツ株式会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "エンホテル",
+        "ENホテル",
+        "EN The HOUSE"
+      ],
+      "source": "https://www.enhotels.co.jp/hotel/"
+    },
+    {
+      "name": "コートホテル",
+      "group": "apa-hotels",
+      "operator": "エンホテルズ＆リゾーツ株式会社",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "Court Hotel",
+        "The COURT"
+      ],
+      "source": "https://www.enhotels.co.jp/hotel/"
+    },
+    {
+      "name": "スーパーホテル",
+      "group": "super-hotel",
+      "operator": "株式会社スーパーホテル",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "SUPER HOTEL",
+        "SuperHotel"
+      ],
+      "source": "https://www.superhotel.co.jp/s_hotels/hotels.html"
+    },
+    {
+      "name": "スーパーホテルPremier",
+      "group": "super-hotel",
+      "operator": "株式会社スーパーホテル",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "スーパーホテルプレミア",
+        "スーパーホテル プレミア",
+        "SUPER HOTEL Premier"
+      ],
+      "source": "https://www.superhotel.co.jp/s_hotels/hotels.html"
+    },
+    {
+      "name": "カンデオホテルズ",
+      "group": "candeo-hotels",
+      "operator": "株式会社カンデオ・ホスピタリティ・マネジメント",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "カンデオ",
+        "CANDEO HOTELS",
+        "カンデオホテルズ大阪ザ・タワー",
+        "カンデオホテルズ大宮"
+      ],
+      "source": "https://www.candeohotels.com/ja/aboutus/"
     }
   ]
 }
