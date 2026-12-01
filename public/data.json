@@ -4404,6 +4404,37 @@
           "text": "6月1日、マロウドイン熊谷が営業終了。"
         }
       ]
+    },
+    {
+      "id": "hotland-holdings",
+      "name": "ホットランドHD（築地銀だこ・銀のあん・野郎めしほか）",
+      "company": "株式会社ホットランドホールディングス",
+      "summary": "『築地銀だこ』を中核とする東証上場の外食グループ。2025年4月1日から持株会社体制となり、銀だこ事業は主に株式会社ホットランド東日本・西日本、酒場業態は株式会社オールウェイズ、定食・とんかつ等の主食業態は株式会社ホットランドネクステージ、京都の串焼き・天ぷら等は株式会社ファンインターナショナル、昇家・李昇などは株式会社ショウエイ等で展開。築地銀だこ、銀だこ酒場、薄皮たい焼『銀のあん』、国内のコールド・ストーン・クリーマリー、おでん屋たけし、野郎めし、よし平、焼肉、鉄板焼、天ぷらなど幅広い。直営・業務委託・FC店が混在するため、全国の全店舗を持株会社の直営・所有とは扱わない。『コールド・ストーン・クリーマリー』のグループ内の関係は日本国内事業であり、世界のブランド本部をホットランドが所有するという意味ではない。『東京油組総本店』はグループで運営・展開する事業があるが、FC契約等の関係と全国の全店舗の資本所有は区別。『しんぱち食堂』（すかいらーく系）と『とんかつ しんぱち』（ホットランド側資料に掲載）は別事業であり混同しない。群馬県の水沼ヴィレッジは同社の温泉・サウナ・宿泊施設を持つ複合リゾートで、飲食店としてブランド数に加算しない。",
+      "accent": "#A66A51",
+      "source": "https://hotland.co.jp/brand/",
+      "checked": "2026-12-01",
+      "events": [
+        {
+          "year": "1991",
+          "text": "群馬県桐生市で株式会社ホットランドを設立。"
+        },
+        {
+          "year": "1997",
+          "text": "『築地銀だこ』1号店を開業。"
+        },
+        {
+          "year": "2009",
+          "text": "『銀だこハイボール酒場』1号店を開業。"
+        },
+        {
+          "year": "2024",
+          "text": "水沼ヴィレッジ（温泉・サウナ・宿泊施設を含む複合リゾート）を開業。"
+        },
+        {
+          "year": "2025",
+          "text": "4月1日、株式会社ホットランドホールディングスへ商号変更し持株会社化。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -19600,6 +19631,317 @@
         "MARROAD INTERNATIONAL HOTEL NARITA"
       ],
       "source": "https://www.marroad.jp/"
+    },
+    {
+      "name": "築地銀だこ",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランド東日本・株式会社ホットランド西日本（FC店舗は別事業者の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "銀だこ",
+        "ぎんだこ",
+        "GIN DAKO",
+        "GINDACO",
+        "築地 ぎんだこ"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "銀だこハイボール酒場",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "銀だこ ハイボール酒場",
+        "GIN DAKO HIGHBALL"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "銀だこ酒場",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "銀だこ 酒場"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "銀だこハイボール横丁",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "ギンダコハイボール横丁",
+        "築地銀だこハイボール横丁",
+        "銀だこ横丁"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "銀のあん",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランド東日本・株式会社ホットランド西日本（FC店舗は別事業者の場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "薄皮たい焼 銀のあん",
+        "銀のあん たい焼"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "野郎めし",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランドネクステージほかホットランドグループの事業会社（FC店舗は別事業者の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "やろうめし"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "厚切りとんかつ よし平",
+      "group": "hotland-holdings",
+      "operator": "有限会社よし平などホットランドネクステージ系の事業会社",
+      "category": "飲食",
+      "aliases": [
+        "とんかつ よし平",
+        "よし平",
+        "よしへい"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "昇家",
+      "group": "hotland-holdings",
+      "operator": "株式会社ショウエイなどホットランドグループの事業会社",
+      "category": "飲食",
+      "aliases": [
+        "焼肉 昇家",
+        "しょうや",
+        "SHOYA"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "李昇",
+      "group": "hotland-holdings",
+      "operator": "株式会社ショウエイなどホットランドグループの事業会社",
+      "category": "飲食",
+      "aliases": [
+        "焼肉 李昇",
+        "りしょう",
+        "RI SHO"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "おでん屋たけし",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "おでんやたけし"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "おでんと炉端たけし",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "おでんと炉端 たけし"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "日本再生酒場",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "にほんさいせいさかば"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "下町焼きそば 銀ちゃん",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランドホールディングスのグループ事業会社（直営・FC等で店舗運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "銀ちゃん",
+        "焼きそば銀ちゃん"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "日本橋からり",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランドホールディングスのグループ事業会社（直営・FC等で店舗運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "天ぷら 日本橋からり",
+        "日本橋 からり"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "大釜屋",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランド東日本・株式会社ホットランド西日本（FC店舗は別事業者の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "たこ焼 大釜屋",
+        "おおがまや"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "もつ焼き処い志井",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "もつやき処い志井",
+        "もつやき処い志井",
+        "い志井",
+        "もつ焼 い志井"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "大衆ビストロ コタロー",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "大衆ビストロコタロー",
+        "コタロー"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "天ぷら海鮮 米福",
+      "group": "hotland-holdings",
+      "operator": "株式会社ファンインターナショナル（ホットランドグループ）",
+      "category": "居酒屋",
+      "aliases": [
+        "米福",
+        "天ぷら米福"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "串焼き満天",
+      "group": "hotland-holdings",
+      "operator": "株式会社ファンインターナショナル（ホットランドグループ）",
+      "category": "居酒屋",
+      "aliases": [
+        "串焼き 満天",
+        "満天 京都"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "炭炉まん",
+      "group": "hotland-holdings",
+      "operator": "株式会社ファンインターナショナル（ホットランドグループ）",
+      "category": "居酒屋",
+      "aliases": [
+        "炭炉まん 京都"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "SUMI TERRACE",
+      "group": "hotland-holdings",
+      "operator": "株式会社ファンインターナショナル（ホットランドグループ）",
+      "category": "飲食",
+      "aliases": [
+        "スミテラス",
+        "炭火焼肉 SUMI TERRACE"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "大衆すき焼き京都 北斗",
+      "group": "hotland-holdings",
+      "operator": "株式会社ファンインターナショナル（ホットランドグループ）",
+      "category": "飲食",
+      "aliases": [
+        "京都大衆すき焼 北斗",
+        "すき焼き北斗"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "卸焼肉食堂",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "卸焼肉食堂 京都"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "Bar 屋根裏",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "バー屋根裏",
+        "B a r 屋根裏"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "ごっつい",
+      "group": "hotland-holdings",
+      "operator": "株式会社オールウェイズ（ホットランドホールディングス傘下、FC店舗は別事業者の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "お好み焼 ごっつい",
+        "お好み焼きごっつい"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "コールド・ストーン・クリーマリー",
+      "group": "hotland-holdings",
+      "operator": "ホットランドグループによる日本国内事業（世界ブランド本部とは別）",
+      "category": "専門店",
+      "aliases": [
+        "コールドストーン",
+        "COLD STONE CREAMERY",
+        "Cold Stone Creamery"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "十割そば 囲炉裏",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランドホールディングスのグループ事業会社（直営・FC等で店舗運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "十割そばと江戸前天ぷら 囲炉裏",
+        "囲炉裏 十割そば"
+      ],
+      "source": "https://hotland.co.jp/brand/"
+    },
+    {
+      "name": "東京油組総本店",
+      "group": "hotland-holdings",
+      "operator": "株式会社ホットランドネクステージ等（ホットランドグループが展開する対象店舗。全国店の運営・商標関係は要個別確認）",
+      "category": "飲食",
+      "aliases": [
+        "東京油組",
+        "油そば 東京油組総本店"
+      ],
+      "source": "https://hotland.co.jp/recruit/newgraduate/about/"
     }
   ]
 }
