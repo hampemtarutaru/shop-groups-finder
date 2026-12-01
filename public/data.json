@@ -142,11 +142,20 @@
       "id": "colowide",
       "name": "コロワイドグループ",
       "company": "株式会社コロワイド",
-      "summary": "大戸屋・牛角・かっぱ寿司・ステーキ宮などを幅広く展開。カフェブランドもグループ傘下。 菓子・チョコレート事業は株式会社N Baton Companyを通じ、シルスマリア、クリオロ、チーズガーデン、グリンデルベルグなども展開。",
+      "summary": "大戸屋・牛角・かっぱ寿司・ステーキ宮などを幅広く展開。カフェブランドもグループ傘下。 菓子・チョコレート事業は株式会社N Baton Companyを通じ、シルスマリア、クリオロ、チーズガーデン、グリンデルベルグなども展開。 ラーメン事業は2025年10月にフードリヴァンプから一部の直営店舗事業と国内『野郎ラーメン』FC事業を承継し、2026年5月に設立した株式会社YRラーメンへ同年6月に『野郎ラーメン』『鶏蕎麦十番ICHIKORO』等の事業を移管。『野郎めし』はホットランドホールディングスの定食店であり、名前が似ていても別系列。",
       "accent": "#B35457",
-      "source": "https://www.colowide.co.jp/inquiry/brand_list.html",
-      "checked": "2026-11-16",
-      "events": []
+      "source": "https://www.colowide.co.jp/history/",
+      "checked": "2026-12-01",
+      "events": [
+        {
+          "year": "2025",
+          "text": "10月、コロワイドダイニングがフードリヴァンプから野郎ラーメンの一部直営店舗事業・国内FC事業を承継。"
+        },
+        {
+          "year": "2026",
+          "text": "5月にYRラーメンを設立。6月に『野郎ラーメン』『鶏蕎麦十番ICHIKORO』等の直営事業・国内FC事業を同社に移管。"
+        }
+      ]
     },
     {
       "id": "kourakuen",
@@ -19942,6 +19951,32 @@
         "油そば 東京油組総本店"
       ],
       "source": "https://hotland.co.jp/recruit/newgraduate/about/"
+    },
+    {
+      "name": "野郎ラーメン",
+      "group": "colowide",
+      "operator": "株式会社YRラーメン（コロワイドグループ。直営店・FC店舗で実際の営業法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "やろうらーめん",
+        "YARO RAMEN",
+        "Yarou Ramen",
+        "豚野郎ラーメン"
+      ],
+      "source": "https://www.colowide.co.jp/history/"
+    },
+    {
+      "name": "鶏蕎麦十番ICHIKORO",
+      "group": "colowide",
+      "operator": "株式会社YRラーメン（コロワイドグループ。事業の譲受・運営会社は公式沿革による）",
+      "category": "飲食",
+      "aliases": [
+        "鶏そば十番156",
+        "鶏蕎麦十番",
+        "ICHIKORO",
+        "鶏蕎麦十番 イチコロ"
+      ],
+      "source": "https://www.colowide.co.jp/history/"
     }
   ]
 }
