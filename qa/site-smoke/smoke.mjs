@@ -10,6 +10,8 @@ const browser=await chromium.launch({headless:true});
 const run=async()=>{
   mkdirSync('qa-results',{recursive:true});
   const ctx=await browser.newContext({viewport:{width:1280,height:900}});
+  // Prevent any external request, including affiliate impression pixels, during QA.
+  await ctx.route('**/*',route=>new URL(route.request().url()).origin===base?route.continue():route.abort());
   await ctx.addInitScript(()=>{
     Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__k089Copied=text;}}});
   });
@@ -70,9 +72,17 @@ const run=async()=>{
     assert.equal(await gp.locator('main .result-card').count(),2);
     assert.equal(await gp.locator('#sources + ul a, section[aria-labelledby="sources"] ul a').count(),8);
     assert.ok(await gp.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1),'Washington guide overflow at '+width);
-    const img=gp.locator('main img');
+    assert.ok(await gp.locator('.ad-disclosure').isVisible());
+    const disclosure=await gp.locator('.ad-disclosure').boundingBox();
+    assert.ok(disclosure.y>=0&&disclosure.y+disclosure.height<=850,'ad disclosure outside initial viewport');
+    const adLink=gp.locator('.booking-ad a');
+    assert.equal(await adLink.count(),1);
+    assert.equal(await adLink.textContent(),'じゃらんnet');
+    assert.equal(await adLink.getAttribute('rel'),'nofollow');
+    assert.equal(await gp.locator('.booking-ad img').count(),1);
+    const img=gp.locator('main img[src="../assets/pugmimina-dig.webp"]');
     await img.scrollIntoViewIfNeeded();
-    await gp.waitForFunction(()=>{const img=document.querySelector('main img');return img?.complete&&img.naturalWidth>0;});
+    await gp.waitForFunction(()=>{const img=document.querySelector('main img[src="../assets/pugmimina-dig.webp"]');return img?.complete&&img.naturalWidth>0;});
     await gp.screenshot({path:'qa-results/guide-washington-'+width+'.png',fullPage:true});
     for(const [query,expected,excluded] of [
       ['ワシントンホテル（藤田観光）','藤田観光','ワシントンホテル株式会社（ワシントンホテルプラザ'],
@@ -134,6 +144,7 @@ const run=async()=>{
   assert.match(await page.locator('main').innerText(),/\?q=/);
 
   const mobCtx=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,hasTouch:true});
+  await mobCtx.route('**/*',route=>new URL(route.request().url()).origin===base?route.continue():route.abort());
   const mob=await mobCtx.newPage();
   mob.on('pageerror',e=>errors.push(e.message));
   await mob.goto(base+'/',{waitUntil:'networkidle'});
@@ -147,6 +158,7 @@ const run=async()=>{
   const mobileMascotRect=await mobileMascot.boundingBox();
   assert.ok(mobileMascotRect.y>=mobileSearch.y+mobileSearch.height,'mascot covers mobile search');
   const tinyCtx=await browser.newContext({viewport:{width:320,height:700},deviceScaleFactor:1,isMobile:true,hasTouch:true});
+  await tinyCtx.route('**/*',route=>new URL(route.request().url()).origin===base?route.continue():route.abort());
   const tiny=await tinyCtx.newPage();
   await tiny.goto(base+'/',{waitUntil:'networkidle'});
   assert.ok(await tiny.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1),'K-093 320px horizontal overflow');
