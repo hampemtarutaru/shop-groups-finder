@@ -59,6 +59,39 @@ const run=async()=>{
   }
 
 
+  // The second editorial guide: verify the actual page, image, responsive layout and search navigation.
+  for(const width of [320,390,1280]){
+    const gp=await ctx.newPage();
+    gp.on('pageerror',e=>errors.push(e.message));
+    await gp.setViewportSize({width,height:850});
+    await gp.goto(base+'/',{waitUntil:'networkidle'});
+    await gp.locator('a[href="./guide/washington-hotel.html"]').click();
+    assert.match(await gp.title(),/ワシントンホテル/);
+    assert.equal(await gp.locator('main .result-card').count(),2);
+    assert.equal(await gp.locator('#sources + ul a, section[aria-labelledby="sources"] ul a').count(),8);
+    assert.ok(await gp.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1),'Washington guide overflow at '+width);
+    const img=gp.locator('main img');
+    await img.scrollIntoViewIfNeeded();
+    await gp.waitForFunction(()=>{const img=document.querySelector('main img');return img?.complete&&img.naturalWidth>0;});
+    await gp.screenshot({path:'qa-results/guide-washington-'+width+'.png',fullPage:true});
+    for(const [query,expected,excluded] of [
+      ['ワシントンホテル（藤田観光）','藤田観光','ワシントンホテル株式会社（ワシントンホテルプラザ'],
+      ['ワシントンホテルプラザ','ワシントンホテル株式会社','藤田観光（ホテル椿山荘東京']
+    ]){
+      await gp.locator('a[href="../?q='+encodeURIComponent(query)+'"]').click();
+      await gp.waitForFunction(()=>document.querySelector('#results .result-card'));
+      const cards=await gp.locator('#results').innerText();
+      assert.ok(cards.includes(expected),query);
+      assert.ok(!cards.includes(excluded),query);
+      await gp.goBack({waitUntil:'networkidle'});
+    }
+    await gp.locator('a[href="../?q='+encodeURIComponent('ワシントンホテル')+'"]').click();
+    await gp.waitForFunction(()=>document.querySelector('#results .result-card'));
+    const cards=await gp.locator('#results').innerText();
+    assert.ok(cards.includes('藤田観光')&&cards.includes('ワシントンホテル株式会社'));
+    await gp.close();
+  }
+
   await page.locator('#search').fill('なか卯');
   await page.waitForFunction(()=>new URL(location.href).searchParams.get('q')==='なか卯');
   assert.ok(await page.locator('.result-card').count()>0);
