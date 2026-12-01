@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -4568,6 +4568,36 @@
       "source": "https://www.livemax.co.jp/shop/hotel_resort/",
       "checked": "2026-12-01",
       "events": []
+    },
+    {
+      "id": "ten-land",
+      "name": "テンランド（罪なたらすぱ・バルケッタ・OASISBAR）",
+      "company": "株式会社テンランド",
+      "summary": "2004年に東京・水天宮エリアで最初の店舗を出店。罪なたらすぱ汐留店、barchetta、OASISBARなどを展開。汐留シティセンターでは麺屋武一・罪なたらすぱ・barchettaが同一の区画で営業し、3業態ともテンランドの公式店舗一覧に掲載。麺屋武一のブランド展開元は株式会社テイクユーであり、汐留店・千客万来店などテンランドの運営店舗とブランド本部の資本系列は区別する。罪なたらすぱは2020年に株式会社Yクリエイトが西新橋で開業を発表したが、ブランド権利の移転時期・契約形態は未確認。",
+      "accent": "#A58086",
+      "source": "https://www.ten-land.com/restaurant",
+      "checked": "2026-12-02",
+      "events": [
+        {
+          "year": "2004",
+          "text": "水天宮エリアで第1号店を出店。"
+        }
+      ]
+    },
+    {
+      "id": "take-you",
+      "name": "テイクユー（麺屋武一）",
+      "company": "株式会社テイクユー",
+      "summary": "2012年に麺屋武一を開業したラーメン事業者。直営・加盟店展開のほか、オリジナル屋号を認めるラーメン店の開業支援・食材供給も手がける。麺屋武一汐留店・千客万来店は株式会社テンランドの公式店舗一覧に掲載される。個別店舗の運営法人・ブランド本部・開業支援先の資本関係を区別し、支援先全店をテイクユー傘下とは扱わない。",
+      "accent": "#8C8774",
+      "source": "https://ramenpro.com/",
+      "checked": "2026-12-02",
+      "events": [
+        {
+          "year": "2012",
+          "text": "麺屋武一を開業。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -20555,6 +20585,87 @@
         "リブマックスリゾーツ"
       ],
       "source": "https://www.livemax-resort.com/"
+    },
+    {
+      "name": "罪なたらすぱ",
+      "group": "ten-land",
+      "operator": "株式会社テンランド（汐留店。2020年の開業発表はYクリエイト。ブランド権利の契約詳細は未確認）",
+      "category": "飲食",
+      "aliases": [
+        "罪なたらスパ",
+        "罪なたらこスパゲティ",
+        "罪なたらすぱ 汐留"
+      ],
+      "source": "https://www.ten-land.com/restaurant"
+    },
+    {
+      "name": "barchetta（バルケッタ）",
+      "group": "ten-land",
+      "operator": "株式会社テンランド",
+      "category": "居酒屋",
+      "aliases": [
+        "バルケッタ",
+        "Wine & Bistro barchetta",
+        "Italian&Spanish Barchetta"
+      ],
+      "source": "https://www.ten-land.com/restaurant"
+    },
+    {
+      "name": "OASISBAR",
+      "group": "ten-land",
+      "operator": "株式会社テンランド",
+      "category": "居酒屋",
+      "aliases": [
+        "オアシスバー",
+        "OASIS BAR"
+      ],
+      "source": "https://www.ten-land.com/restaurant"
+    },
+    {
+      "name": "大江戸うどん さくら",
+      "group": "ten-land",
+      "operator": "株式会社テンランド（千客万来店）",
+      "category": "飲食",
+      "aliases": [
+        "大江戸うどんさくら"
+      ],
+      "source": "https://www.ten-land.com/restaurant"
+    },
+    {
+      "name": "プサンアジメ",
+      "group": "ten-land",
+      "operator": "株式会社テンランド",
+      "category": "飲食",
+      "aliases": [
+        "プサン アジメ"
+      ],
+      "source": "https://www.ten-land.com/restaurant"
+    },
+    {
+      "name": "麺屋武一（テンランド運営店舗）",
+      "group": "ten-land",
+      "operator": "株式会社テンランド（汐留・千客万来。ブランド元はテイクユー）",
+      "category": "飲食",
+      "aliases": [
+        "麺屋武一",
+        "武一",
+        "麺屋武一 汐留",
+        "麺屋武一 千客万来"
+      ],
+      "source": "https://www.ten-land.com/restaurant"
+    },
+    {
+      "name": "麺屋武一",
+      "group": "take-you",
+      "operator": "株式会社テイクユー（ブランド展開元。加盟・提携店舗は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "麺や武一",
+        "武一",
+        "濃厚鶏そば 麺屋武一",
+        "MENYA TAKEICHI"
+      ],
+      "source": "https://noukou-torisoba.com/"
     }
   ]
 }
