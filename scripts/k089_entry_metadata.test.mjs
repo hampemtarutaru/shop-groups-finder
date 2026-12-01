@@ -68,7 +68,13 @@ test('Washington guide is linked and preserves two separate hotel groups',()=>{
     assert.ok(data.groups.find(g=>g.id===id).summary.includes('業務提携'));
   }
   assert.ok(guide.includes('href="../?q='+encodeURIComponent('ワシントンホテル')+'"'));
-  assert.doesNotMatch(guide,/adsbygoogle/i);
+  assert.ok(guide.includes("<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5961699209666766\"\n     crossorigin=\"anonymous\"></script>\n<!-- この店_解説記事_下部 -->\n<ins class=\"adsbygoogle\"\n     style=\"display:block\"\n     data-ad-client=\"ca-pub-5961699209666766\"\n     data-ad-slot=\"1578404922\"\n     data-ad-format=\"auto\"\n     data-full-width-responsive=\"true\"></ins>\n<script>\n     (adsbygoogle = window.adsbygoogle || []).push({});\n</script>"));
+  assert.equal((guide.match(/<ins class="adsbygoogle"/g)||[]).length,1);
+  assert.ok(guide.indexOf('class="display-ad"') > guide.indexOf('id="difference"'));
+  assert.ok(guide.indexOf('class="display-ad"') < guide.indexOf('id="sources"'));
+  for(const path of ['index.html','guide/zensho.html','about.html']) assert.doesNotMatch(load(path),/adsbygoogle/);
+  assert.ok(load('privacy.html').includes('Google AdSense'));
+  assert.ok(load('privacy.html').includes('myadcenter.google.com'));
   assert.ok(guide.includes("<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIGB5+6AU9CI+14CS+64JTE\" rel=\"nofollow\">じゃらんnet</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIGB5+6AU9CI+14CS+64JTE\" alt=\"\">"));
   assert.ok(guide.indexOf('class="ad-disclosure"') < guide.indexOf('<h1>'));
   assert.ok(guide.indexOf('class="booking-ad"') > guide.indexOf('id="sources"'));
