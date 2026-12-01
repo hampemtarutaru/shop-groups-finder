@@ -10,7 +10,8 @@ const entries=[
   ['index.html','https://groups.hampemtarutaru.com/'],
   ['about.html','https://groups.hampemtarutaru.com/about.html'],
   ['privacy.html','https://groups.hampemtarutaru.com/privacy.html'],
-  ['guide/zensho.html','https://groups.hampemtarutaru.com/guide/zensho.html']
+  ['guide/zensho.html','https://groups.hampemtarutaru.com/guide/zensho.html'],
+  ['guide/washington-hotel.html','https://groups.hampemtarutaru.com/guide/washington-hotel.html']
 ];
 const load=p=>readFileSync(join(publicDir,p),'utf8');
 
@@ -55,4 +56,17 @@ test('pilot guide has a static homepage link and all five brand search links',()
     assert.ok(b,name);assert.ok(guide.includes(b.operator),name);
     assert.ok(guide.includes('href="../?q='+encodeURIComponent(name)+'"'),name);
   }
+});
+
+test('Washington guide is linked and preserves two separate hotel groups',()=>{
+  const home=load('index.html'), guide=load('guide/washington-hotel.html');
+  const data=JSON.parse(load('data.json'));
+  assert.ok(home.includes('href="./guide/washington-hotel.html"'));
+  for(const [name,id] of [['ワシントンホテル（藤田観光）','fujita-kanko-hotels'],['ワシントンホテルプラザ','washington-hotel-co']]){
+    assert.ok(data.brands.some(b=>b.name===name&&b.group===id),name);
+    assert.ok(guide.includes('href="../?q='+encodeURIComponent(name)+'"'),name);
+    assert.ok(data.groups.find(g=>g.id===id).summary.includes('業務提携'));
+  }
+  assert.ok(guide.includes('href="../?q='+encodeURIComponent('ワシントンホテル')+'"'));
+  assert.doesNotMatch(guide,/adsbygoogle|affiliate|a8\.net/i);
 });
