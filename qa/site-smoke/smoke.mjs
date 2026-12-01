@@ -75,6 +75,11 @@ const run=async()=>{
     assert.ok(await gp.locator('.ad-disclosure').isVisible());
     const disclosure=await gp.locator('.ad-disclosure').boundingBox();
     assert.ok(disclosure.y>=0&&disclosure.y+disclosure.height<=850,'ad disclosure outside initial viewport');
+    const display=gp.locator('.display-ad');
+    assert.equal(await display.count(),1);
+    assert.equal(await display.locator('ins.adsbygoogle').getAttribute('data-ad-slot'),'1578404922');
+    assert.equal(await display.locator('ins.adsbygoogle').getAttribute('data-full-width-responsive'),'true');
+    assert.equal(await display.locator('.fineprint').textContent(),'広告');
     const adLink=gp.locator('.booking-ad a');
     assert.equal(await adLink.count(),1);
     assert.equal(await adLink.textContent(),'じゃらんnet');
