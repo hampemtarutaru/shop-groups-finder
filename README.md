@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、218グループ・1443ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、224グループ・1455ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1247,3 +1247,22 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://www.colowide.co.jp/ir/stock_info/stockholder/
 - https://www.colowide.co.jp/gs/search_area_results.php?prefecture=%E6%9D%B1%E4%BA%AC
 - https://fr-h.co.jp/franchise
+
+
+## 出典・更新メモ（2026-12-01 ホテル追加）
+
+新規6グループ・12ブランドを追加（マンダリン オリエンタル、フォーシーズンズ、東横INN、アパグループ、スーパーホテル、カンデオホテルズ）。藤田観光・椿山荘は既存登録を活用し、2012年末のフォーシーズンズとの提携終了・2013年1月1日改称を追記。アパのイシン・ホテルズおよびエンホテルズ＆リゾーツとの資本関係を反映。WBFの一部施設の12月4日以降の改称予定は説明のみに留め、WBF全体をアパ傘下とは扱わない。個別館は検索別名に集約。計224グループ・1455ブランド。
+
+- https://www.mandarinoriental.com/ja/our-company
+- https://www.investegate.co.uk/announcement/rns/jardine-matheson-holdings-ltd-singapore-reg---jar/completion-of-acquisition-by-jardine-strategic/9366095
+- https://press.fourseasons.com/news-releases/2026/strategic-growth-and-expansion/
+- https://www.fourseasons.com/jp/japan/
+- https://digitalpr.jp/amp/726/
+- https://www.toyoko-inn.co.jp/company/
+- https://www.apa.co.jp/company
+- https://www.apahotel.com/news/detail/38202/
+- https://www.enhotels.co.jp/hotel/
+- https://www.theb-hotels.com/information/theb-news20261124
+- https://www.superhotel.co.jp/kaisya_r/company/summary.html
+- https://www.superhotel.co.jp/s_hotels/hotels.html
+- https://www.candeohotels.com/ja/aboutus/
