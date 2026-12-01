@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、218グループ・1441ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、218グループ・1443ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1235,3 +1235,15 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://ir.hotland.co.jp/policy/business/
 - https://ir.hotland.co.jp/policy/message/
 - https://edinetdb.jp/company/E30898/text?fy=2025
+
+## 出典・更新メモ（2026-12-01 野郎めしと野郎ラーメンの区別）
+
+ユーザーの指摘で名称が似た『野郎めし』『野郎ラーメン』の系列を再検証。定食業態『野郎めし』はホットランドホールディングス傘下の株式会社ホットランドネクステージが2021年11月に創業した屋号であり、既に登録済み。『野郎ラーメン』は旧株式会社フードリヴァンプのブランドで、2025年10月にコロワイドダイニングが一部の直営運営事業と国内FC事業を譲受、2026年5月にコロワイドグループの株式会社YRラーメンを設立、同年6月に『野郎ラーメン』『鶏蕎麦十番ICHIKORO』などの直営運営・国内FC事業を同社に移管した。2026年10月1日のコロワイドグループ公式PRでもYRラーメンの運営を明記。野郎ラーメンと鶏蕎麦十番ICHIKOROの2ブランドを既存のコロワイドグループへ追加し、コロワイドグループ説明・沿革を更新。計218グループ・1443ブランド。『野郎めし』（銀だこ系列）と『野郎ラーメン』（牛角・大戸屋系列）は、関係を確認できる共通親会社がなく別系列である。語感が似ることだけでは同一運営とは扱わない。コロワイドの譲受は国内の一部運営・FC事業についてのため、フードリヴァンプの過去の全海外事業・全ブランドをコロワイドが自動承継したとは扱わない。
+
+- https://hotland-nextage.co.jp/
+- https://hotland.co.jp/brand/yaroumeshi/
+- https://www.colowide.co.jp/history/
+- https://digitalpr.jp/r_detail.php?release_id=144821
+- https://www.colowide.co.jp/ir/stock_info/stockholder/
+- https://www.colowide.co.jp/gs/search_area_results.php?prefecture=%E6%9D%B1%E4%BA%AC
+- https://fr-h.co.jp/franchise
