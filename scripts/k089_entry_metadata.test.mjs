@@ -68,5 +68,12 @@ test('Washington guide is linked and preserves two separate hotel groups',()=>{
     assert.ok(data.groups.find(g=>g.id===id).summary.includes('業務提携'));
   }
   assert.ok(guide.includes('href="../?q='+encodeURIComponent('ワシントンホテル')+'"'));
-  assert.doesNotMatch(guide,/adsbygoogle|affiliate|a8\.net/i);
+  assert.doesNotMatch(guide,/adsbygoogle/i);
+  assert.ok(guide.includes("<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIGB5+6AU9CI+14CS+64JTE\" rel=\"nofollow\">じゃらんnet</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIGB5+6AU9CI+14CS+64JTE\" alt=\"\">"));
+  assert.ok(guide.indexOf('class="ad-disclosure"') < guide.indexOf('<h1>'));
+  assert.ok(guide.indexOf('class="booking-ad"') > guide.indexOf('id="sources"'));
+  assert.equal((guide.match(/https:\/\/px\.a8\.net\//g)||[]).length,1);
+  for(const path of ['index.html','guide/zensho.html','about.html']) assert.doesNotMatch(load(path),/px\.a8\.net|www17\.a8\.net/);
+  assert.ok(load('privacy.html').includes('株式会社ファンコミュニケーションズ'));
+  assert.ok(load('privacy.html').includes('広告配信に関するデータ集計'));
 });
