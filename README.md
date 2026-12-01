@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、224グループ・1455ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-01現在、228グループ・1483ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1266,3 +1266,25 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://www.superhotel.co.jp/kaisya_r/company/summary.html
 - https://www.superhotel.co.jp/s_hotels/hotels.html
 - https://www.candeohotels.com/ja/aboutus/
+
+
+## 出典・更新メモ（2026-12-01 国内ホテル追加・星野と星乃の区別）
+
+共立メンテナンス、ルートイン、グリーンズ、リブマックスの4グループと、既存ロイヤルHD・大和ハウスのホテル事業を計28ブランド追加。コンフォート等の国内展開会社と米国のブランド元を区別。星野リゾートと星乃珈琲店は別系列である旨を両グループに追記。星野リゾート・ヒルトン・ハイアット・アコーは既登録につき重複追加なし。計228グループ・1483ブランド。
+
+- https://www.kyoritsugroup.co.jp/kyomo/list/detail.html?pdid=373
+- https://www.kyoritsugroup.co.jp/company/history/
+- https://www.route-inn.co.jp/brand/
+- https://www.route-inn.co.jp/company/about/
+- https://www.kk-greens.jp/business/brands/
+- https://www.choice-hotels.jp/hotelbrand/
+- https://www.royal-holdings.co.jp/co/group/brand/
+- https://richmondhotel.jp/
+- https://www.dh-realty.co.jp/hotel/
+- https://daiwaroynet.co.jp/profile/
+- https://www.livemax.co.jp/shop/hotel_resort/
+- https://www.hotel-livemax.com/premium/
+- https://www.hotel-livemax.com/budget/
+- https://www.livemax-resort.com/
+- https://hoshinoresorts.com/jp/brands/
+- https://www.dnh.co.jp/company/brand/
