@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-02現在、230グループ・1490ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-02現在、231グループ・1501ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1302,3 +1302,18 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://www.infomart.co.jp/case/0239.html
 - https://www.dreamnews.jp/press/0000225282/
 - https://tabelog.com/tokyo/A1313/A131305/13264855/
+
+
+## 出典・更新メモ（2026-12-02 利久）
+
+株式会社利久の公式沿革・店舗案内および各事業公式情報に基づき1グループ・11件を追加。田所商店・但馬屋は利久の運営店舗に限り、全国の同名チェーンを傘下としない。既存のトライ・インターナショナルにも運営元との区別を追記。計231グループ・1501登録件。
+
+- https://corp.rikyu-gyutan.co.jp/shop/
+- https://corp.rikyu-gyutan.co.jp/message/history/
+- https://corp.rikyu-gyutan.co.jp/craftbeer/
+- https://corp.rikyu-gyutan.co.jp/information/20260407_2448/
+- https://corp.rikyu-gyutan.co.jp/shop/brand/misoya/
+- https://corp.rikyu-gyutan.co.jp/shop/brand/tajimaya/
+- https://www.rikyu-gyutan.co.jp/location.html
+- https://vwp034299.kagoyacloud.com/
+- https://try-international.co.jp/about/
