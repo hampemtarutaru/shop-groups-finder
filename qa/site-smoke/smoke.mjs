@@ -22,9 +22,13 @@ const run=async()=>{
   assert.match(await page.title(),/この店、どこの系列？/);
   assert.doesNotMatch(await page.title(),/試作/);
   assert.equal(await page.locator('.prototype').textContent(),'非公式サイト');
-  assert.ok((await page.locator('#count').textContent()).includes('グループ'));
-  assert.ok((await page.locator('#count').textContent()).includes('ブランド'));
-  assert.ok(await page.locator('.group-card').count() >= 3);
+  await page.waitForFunction(()=>document.querySelector('#catalog-count')?.textContent.includes('グループ'));
+  assert.match(await page.locator('#catalog-count').textContent(),/グループ.*登録件/);
+  assert.equal(await page.locator('.directory-group').count(),0,'home must not render the full directory');
+  await page.locator('#browse-all').click();
+  await page.waitForFunction(()=>document.querySelectorAll('.directory-group').length>=3);
+  assert.match(await page.locator('#count').textContent(),/グループ.*登録件/);
+  await page.goto(base+'/',{waitUntil:'networkidle'});
   assert.equal(await page.locator('.result-card').count(),0);
   // K-093 mascot must be the real checked-in WebP and must not cover controls.
   const mascot=page.locator('.site-mascot-k093 img');
@@ -125,7 +129,7 @@ const run=async()=>{
   assert.equal(new URL(page.url()).searchParams.has('q'),false);
   await page.locator('[data-filter="スーパー"]').click();
   assert.equal(await page.locator('[data-filter="スーパー"]').getAttribute('aria-pressed'),'true');
-  assert.ok(await page.locator('.group-card').count()>0,'supermarket category rendered no groups');
+  assert.ok(await page.locator('.directory-group').count()>0,'supermarket category rendered no groups');
   await page.locator('[data-filter="すべて"]').click();
 
   assert.equal(await page.locator('.footer-links a[href="https://ws.formzu.net/fgen/S91789198/"]').count(),1,'home footer contact link missing');
@@ -153,7 +157,11 @@ const run=async()=>{
   const mob=await mobCtx.newPage();
   mob.on('pageerror',e=>errors.push(e.message));
   await mob.goto(base+'/',{waitUntil:'networkidle'});
-  assert.ok(await mob.locator('.group-card').count()>0);
+  await mob.waitForFunction(()=>document.querySelector('#catalog-count')?.textContent.includes('グループ'));
+  assert.equal(await mob.locator('.directory-group').count(),0);
+  await mob.locator('#browse-all').click();
+  await mob.waitForFunction(()=>document.querySelectorAll('.directory-group').length>0);
+  await mob.goto(base+'/',{waitUntil:'networkidle'});
   const dims=await mob.evaluate(()=>({scroll:document.documentElement.scrollWidth,client:document.documentElement.clientWidth}));
   assert.ok(dims.scroll<=dims.client+1,'Mobile page overflows viewport: '+JSON.stringify(dims));
   const mobileMascot=mob.locator('.site-mascot-k093 img');
