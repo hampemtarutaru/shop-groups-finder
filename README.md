@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-02現在、232グループ・1531ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-02現在、232グループ・1544ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1333,3 +1333,16 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://foods.jr-cross.co.jp/topics/archives/1-361.html
 - https://prtimes.jp/main/html/rd/p/000000868.000082978.html
 - https://news.kotsu.co.jp/Contents/20231110/0744c518-1558-4e09-a47f-15ccec8e8497?fd=10&fm=11&fo=BODY&fy=2023&mlc=20&page=1&s=%E4%BA%A4%E9%80%9A&si=20&td=10&tm=11&ty=2023
+
+
+## 出典・更新メモ（2026-12-02 JR東日本クロスステーション追加）
+
+公式ブランド紹介および東京駅店舗情報からトレインレストラン日本食堂・東京駅の飲食ブランド等13件を追加。既存STATION RESTAURANT THE CENTRAL、駅弁屋、駅弁屋祭の検索別名・出典を補足。格之進・羽田市場・Zopf等の他社ブランド関連は公式掲載の対象店舗に限定し、ブランド全体の資本関係とは区別する。商業施設の全テナントを系列とみなさない。232グループ1544登録件。鉄道他社への一括拡張は未実施。
+
+- https://www.jr-cross.co.jp/shop/index.html
+- https://www.jr-cross.co.jp/cr/jre-point.html
+- https://shop.jr-cross.co.jp/eki/spot/detail?code=f13542
+- https://shop.jr-cross.co.jp/eki/spot/detail?code=f15600
+- https://shop.jr-cross.co.jp/eki/spot/detail?code=f2622
+- https://shop.jr-cross.co.jp/eki/spot/detail?code=f13548
+- https://shop.jr-cross.co.jp/eki/spot/detail?code=f10231
