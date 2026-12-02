@@ -11,7 +11,9 @@ const entries=[
   ['about.html','https://groups.hampemtarutaru.com/about.html'],
   ['privacy.html','https://groups.hampemtarutaru.com/privacy.html'],
   ['guide/zensho.html','https://groups.hampemtarutaru.com/guide/zensho.html'],
-  ['guide/washington-hotel.html','https://groups.hampemtarutaru.com/guide/washington-hotel.html']
+  ['guide/washington-hotel.html','https://groups.hampemtarutaru.com/guide/washington-hotel.html'],
+  ['guide/dormy-inn.html','https://groups.hampemtarutaru.com/guide/dormy-inn.html'],
+  ['guide/index.html','https://groups.hampemtarutaru.com/guide/']
 ];
 const load=p=>readFileSync(join(publicDir,p),'utf8');
 
@@ -82,4 +84,12 @@ test('Washington guide is linked and preserves two separate hotel groups',()=>{
   for(const path of ['index.html','guide/zensho.html','about.html']) assert.doesNotMatch(load(path),/px\.a8\.net|www17\.a8\.net/);
   assert.ok(load('privacy.html').includes('株式会社ファンコミュニケーションズ'));
   assert.ok(load('privacy.html').includes('広告配信に関するデータ集計'));
+});
+
+test('About discloses advertising and editorial independence',()=>{
+  const about=load('about.html');
+  assert.match(about,/Google AdSense/);
+  assert.match(about,/A8\.net/);
+  assert.match(about,/検索結果の表示順、解説記事の編集判断を変えることはありません/);
+  assert.match(about,/広告と編集内容は区別します/);
 });
