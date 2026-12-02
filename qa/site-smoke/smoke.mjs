@@ -25,9 +25,13 @@ const run=async()=>{
   await page.waitForFunction(()=>document.querySelector('#catalog-count')?.textContent.includes('グループ'));
   assert.match(await page.locator('#catalog-count').textContent(),/グループ.*登録件/);
   assert.equal(await page.locator('.directory-group').count(),0,'home must not render the full directory');
+  assert.equal(await page.locator('#home-ad ins.adsbygoogle').getAttribute('data-ad-slot'),'5649455373');
+  assert.ok(await page.locator('#home-ad').isVisible());
   await page.locator('#browse-all').click();
   await page.waitForFunction(()=>document.querySelectorAll('.directory-group').length>=3);
   assert.match(await page.locator('#count').textContent(),/グループ.*登録件/);
+  assert.ok(await page.locator('#home-ad').isHidden());
+  assert.equal(await page.locator('#home-ad ins.adsbygoogle').count(),0);
   await page.goto(base+'/',{waitUntil:'networkidle'});
   assert.equal(await page.locator('.result-card').count(),0);
   // K-093 mascot must be the real checked-in WebP and must not cover controls.
@@ -57,6 +61,9 @@ const run=async()=>{
     await gp.locator('a[href="./guide/zensho.html"]').click();
     assert.match(await gp.title(),/ゼンショー/);
     assert.equal(await gp.locator('main .result-card').count(),5);
+    assert.equal(await gp.locator('.display-ad ins.adsbygoogle').getAttribute('data-ad-slot'),'1200120656');
+    assert.equal(await gp.locator('.display-ad .fineprint').textContent(),'広告');
+    assert.ok(await gp.locator('.ad-disclosure').isVisible());
     assert.ok(await gp.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1),'guide overflow at '+width);
     await gp.screenshot({path:'qa-results/guide-zensho-'+width+'.png',fullPage:true});
     await gp.locator('a[href="../?q='+encodeURIComponent('なか卯')+'"]').click();
@@ -113,6 +120,8 @@ const run=async()=>{
 
   await page.locator('#search').fill('なか卯');
   await page.waitForFunction(()=>new URL(location.href).searchParams.get('q')==='なか卯');
+  assert.ok(await page.locator('#home-ad').isHidden());
+  assert.equal(await page.locator('#home-ad ins.adsbygoogle').count(),0);
   assert.ok(await page.locator('.result-card').count()>0);
   assert.match(await page.locator('.result-card').first().innerText(),/ゼンショー/);
   assert.match(await page.locator('.result-card').first().innerText(),/なか卯/);
@@ -180,6 +189,7 @@ const run=async()=>{
   await mob.screenshot({path:'qa-results/home-mobile.png',fullPage:false});
   await mob.locator('#search').fill('ガスト');
   assert.ok(await mob.locator('.result-card').count()>0);
+  assert.ok(await mob.locator('#home-ad').isHidden());
   assert.match(await mob.locator('.result-card').first().innerText(),/ガスト/);
   await mob.screenshot({path:'qa-results/search-mobile.png',fullPage:false});
   await mob.goto(base+'/about.html',{waitUntil:'networkidle'});
