@@ -4630,7 +4630,7 @@
       "id": "jr-east-cross-station",
       "name": "JR東日本クロスステーション（JR東日本グループ）",
       "company": "株式会社JR東日本クロスステーション",
-      "summary": "JR東日本（東日本旅客鉄道株式会社）100％出資。2021年4月1日にJR東日本リテールネット・JR東日本フーズ・JR東日本ウォータービジネス・鉄道会館の4社が統合。駅構内のコンビニ、飲食、駅弁、専門店、自販機、エキュート・グランスタなど商業施設を展開。ベックスコーヒーショップは1995年にJR大宮駅で1号店開業。2023年11月22日にハンバーガー店Becker's（ベッカーズ）はブランド終了し、現役のBECK'Sとは別。JR東日本ホテルズなどは同じJR東日本系列だが別運営会社。公式ブランド一覧には他社ブランドの加盟・提携運営店舗も含まれるため、全国の同名店や商業施設内のテナントが同社傘下とは限らない。",
+      "summary": "JR東日本（東日本旅客鉄道株式会社）100％出資。2021年4月1日にJR東日本リテールネット・JR東日本フーズ・JR東日本ウォータービジネス・鉄道会館の4社が統合。駅構内のコンビニ、飲食、駅弁、専門店、自販機、エキュート・グランスタなど商業施設を展開。ベックスコーヒーショップは1995年にJR大宮駅で1号店開業。2023年11月22日にハンバーガー店Becker's（ベッカーズ）はブランド終了し、現役のBECK'Sとは別。JR東日本ホテルズなどは同じJR東日本系列だが別運営会社。公式ブランド一覧には他社ブランドの加盟・提携運営店舗も含まれるため、全国の同名店や商業施設内のテナントが同社傘下とは限らない。 飲食事業は旧日本食堂の流れも引き継ぎ、トレインレストラン日本食堂と東京駅のSTATION RESTAURANT THE CENTRALなどを展開する。",
       "accent": "#397A50",
       "source": "https://www.jr-cross.co.jp/corp/",
       "checked": "2026-12-02",
@@ -20970,7 +20970,9 @@
       "category": "専門店",
       "aliases": [
         "駅弁屋祭",
-        "駅弁屋 祭 グランスタ東京"
+        "駅弁屋 祭 グランスタ東京",
+        "駅弁屋 祭 セレクト",
+        "駅弁屋祭セレクト"
       ],
       "source": "https://www.jr-cross.co.jp/shop/"
     },
@@ -20979,7 +20981,10 @@
       "group": "jr-east-cross-station",
       "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
       "category": "専門店",
-      "aliases": [],
+      "aliases": [
+        "駅弁屋 踊",
+        "駅弁屋踊"
+      ],
       "source": "https://www.jr-cross.co.jp/shop/"
     },
     {
@@ -21119,9 +21124,12 @@
       "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
       "category": "飲食",
       "aliases": [
-        "ステーションレストラン ザ セントラル"
+        "ステーションレストラン ザ セントラル",
+        "ザ・セントラル",
+        "セントラル 東京駅",
+        "食堂車レストラン"
       ],
-      "source": "https://www.jr-cross.co.jp/shop/"
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f13542"
     },
     {
       "name": "SPICE FACTORY",
@@ -21156,6 +21164,154 @@
         "ペンスタグッズ"
       ],
       "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "トレインレストラン日本食堂",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション",
+      "category": "飲食",
+      "aliases": [
+        "トレインレストラン 日本食堂",
+        "日本食堂",
+        "TRAIN RESTAURANT 日本食堂"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/index.html"
+    },
+    {
+      "name": "THE BEAT DINER",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション",
+      "category": "飲食",
+      "aliases": [
+        "ザ・ビートダイナー",
+        "ビートダイナー"
+      ],
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f2622"
+    },
+    {
+      "name": "Tokyo Station Beer Stand",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（アサヒビール監修）",
+      "category": "居酒屋",
+      "aliases": [
+        "東京ステーションビアスタンド",
+        "トーキョーステーションビアスタンド"
+      ],
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f13548"
+    },
+    {
+      "name": "華祭",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション",
+      "category": "居酒屋",
+      "aliases": [
+        "華祭 東京駅",
+        "華祭 八重北"
+      ],
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f10231"
+    },
+    {
+      "name": "蕎麦と酒 いろり庵",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション",
+      "category": "居酒屋",
+      "aliases": [
+        "そばと酒いろり庵",
+        "蕎麦と酒いろり庵"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/index.html"
+    },
+    {
+      "name": "NIPPON RAMEN 凛 RIN TOKYO",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（東京駅のコラボレーション業態。札幌のJapanese Ramen Noodle Lab Qとの資本関係を意味しない）",
+      "category": "飲食",
+      "aliases": [
+        "NIPPON RAMEN 凛 TOKYO",
+        "凛 東京",
+        "ラーメン凛",
+        "RIN TOKYO"
+      ],
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f15600"
+    },
+    {
+      "name": "T'sたんたん",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載の駅ナカ店舗。自由が丘発のブランドとの資本関係は未確認）",
+      "category": "飲食",
+      "aliases": [
+        "T’sたんたん",
+        "ティーズたんたん",
+        "T's TANTAN"
+      ],
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f16002"
+    },
+    {
+      "name": "格之進ハンバーグ＆バル",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（東京駅の公式掲載店舗に限る。格之進全体の資本系列とは区別）",
+      "category": "飲食",
+      "aliases": [
+        "格之進ハンバーグ&バル",
+        "格之進ハンバーグ"
+      ],
+      "source": "https://shop.jr-cross.co.jp/eki/spot/detail?code=f13546"
+    },
+    {
+      "name": "アル・デンシャル丸の内 byアル・ケッチァーノ",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（奥田政行シェフ監修の東京駅店舗。監修元の資本系列とは区別）",
+      "category": "飲食",
+      "aliases": [
+        "アルデンシャル丸の内",
+        "アル・ケッチァーノ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/index.html"
+    },
+    {
+      "name": "回転寿司 羽田市場（東京駅店舗）",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（東京駅の公式掲載店舗に限る。羽田市場ブランド全体の資本系列は未確認）",
+      "category": "飲食",
+      "aliases": [
+        "回転寿司羽田市場",
+        "羽田市場"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/index.html"
+    },
+    {
+      "name": "海鮮居酒屋 羽田市場（東京駅店舗）",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（東京駅の公式掲載店舗に限る。羽田市場ブランド全体の資本系列は未確認）",
+      "category": "居酒屋",
+      "aliases": [
+        "海鮮居酒屋羽田市場",
+        "羽田市場"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/index.html"
+    },
+    {
+      "name": "Zopfカレーパン専門店（東京駅店舗）",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（東京駅の公式掲載店舗に限る。ベーカリーZopf本体の資本系列とは区別）",
+      "category": "専門店",
+      "aliases": [
+        "Zopfカレーパン専門店",
+        "ツオップカレーパン",
+        "Zopf"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/index.html"
+    },
+    {
+      "name": "ほんのり屋 × marukome",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（共同企画店舗。マルコメの資本系列とは区別）",
+      "category": "飲食",
+      "aliases": [
+        "ほんのり屋×marukome",
+        "ほんのり屋 マルコメ"
+      ],
+      "source": "https://www.jr-cross.co.jp/cr/jre-point.html"
     }
   ]
 }
