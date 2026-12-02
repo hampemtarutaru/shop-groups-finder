@@ -11,7 +11,9 @@ const entries=[
   ['about.html','https://groups.hampemtarutaru.com/about.html'],
   ['privacy.html','https://groups.hampemtarutaru.com/privacy.html'],
   ['guide/zensho.html','https://groups.hampemtarutaru.com/guide/zensho.html'],
-  ['guide/washington-hotel.html','https://groups.hampemtarutaru.com/guide/washington-hotel.html']
+  ['guide/washington-hotel.html','https://groups.hampemtarutaru.com/guide/washington-hotel.html'],
+  ['guide/dormy-inn.html','https://groups.hampemtarutaru.com/guide/dormy-inn.html'],
+  ['guide/index.html','https://groups.hampemtarutaru.com/guide/']
 ];
 const load=p=>readFileSync(join(publicDir,p),'utf8');
 
@@ -72,7 +74,7 @@ test('Washington guide is linked and preserves two separate hotel groups',()=>{
   assert.equal((guide.match(/<ins class="adsbygoogle"/g)||[]).length,1);
   assert.ok(guide.indexOf('class="display-ad"') > guide.indexOf('id="difference"'));
   assert.ok(guide.indexOf('class="display-ad"') < guide.indexOf('id="sources"'));
-  for(const path of ['index.html','guide/zensho.html','about.html']) assert.doesNotMatch(load(path),/adsbygoogle/);
+  for(const path of ['about.html','privacy.html','guide/dormy-inn.html','guide/index.html']) assert.doesNotMatch(load(path),/adsbygoogle/);
   assert.ok(load('privacy.html').includes('Google AdSense'));
   assert.ok(load('privacy.html').includes('myadcenter.google.com'));
   assert.ok(guide.includes("<a href=\"https://px.a8.net/svt/ejp?a8mat=4BIGB5+6AU9CI+14CS+64JTE\" rel=\"nofollow\">じゃらんnet</a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BIGB5+6AU9CI+14CS+64JTE\" alt=\"\">"));
@@ -82,4 +84,27 @@ test('Washington guide is linked and preserves two separate hotel groups',()=>{
   for(const path of ['index.html','guide/zensho.html','about.html']) assert.doesNotMatch(load(path),/px\.a8\.net|www17\.a8\.net/);
   assert.ok(load('privacy.html').includes('株式会社ファンコミュニケーションズ'));
   assert.ok(load('privacy.html').includes('広告配信に関するデータ集計'));
+});
+
+test('About discloses advertising and editorial independence',()=>{
+  const about=load('about.html');
+  assert.match(about,/Google AdSense/);
+  assert.match(about,/A8\.net/);
+  assert.match(about,/検索結果の表示順、解説記事の編集判断を変えることはありません/);
+  assert.match(about,/広告と編集内容は区別します/);
+});
+
+test('additional display ads use distinct issued slots, only in approved locations',()=>{
+  const home=load('index.html'), zensho=load('guide/zensho.html'), app=load('app-v2.js');
+  assert.equal((home.match(/<ins class="adsbygoogle"/g)||[]).length,1);
+  assert.equal((zensho.match(/<ins class="adsbygoogle"/g)||[]).length,1);
+  assert.match(home,/<aside id="home-ad"[^>]*hidden>/);
+  assert.ok(home.indexOf('id="home-ad"')>home.indexOf('id="updated"'));
+  assert.ok(home.indexOf('id="home-ad"')<home.indexOf('<footer'));
+  assert.match(home,/<template id="home-ad-template">[\s\S]*data-ad-slot="5649455373"[\s\S]*<\/template>/);
+  assert.match(zensho,/data-ad-slot="1200120656"/);
+  assert.ok(zensho.indexOf('class="display-ad"')>zensho.indexOf('id="difference"'));
+  assert.ok(zensho.indexOf('class="display-ad"')<zensho.indexOf('id="sources"'));
+  assert.match(app,/homeAdRequested/);
+  assert.match(load('privacy.html'),/トップページおよび一部の解説記事ではGoogle AdSense/);
 });

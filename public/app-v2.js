@@ -119,11 +119,37 @@
   function startPage(items,target,factory,size){
     pageItems=items;shown=0;pageTarget=target;makeCard=factory;pageSize=size;appendPage();
   }
+  // Only the editorial home view may request this unit, once per document.
+  // On leaving home remove the ad rather than repeatedly refreshing the slot.
+  let homeAdRequested=false;
+  function syncHomeAd(){
+    const host=$('home-ad'), template=$('home-ad-template');
+    if(!host||!template)return;
+    if(view!=='home'){
+      host.hidden=true;
+      host.replaceChildren();
+      return;
+    }
+    if(homeAdRequested)return;
+    homeAdRequested=true;
+    host.hidden=false;
+    const fragment=template.content.cloneNode(true);
+    const scripts=[...fragment.querySelectorAll('script')];
+    scripts.forEach(s=>s.remove());
+    host.append(fragment);
+    for(const original of scripts){
+      const script=document.createElement('script');
+      for(const attr of original.attributes)script.setAttribute(attr.name,attr.value);
+      script.textContent=original.textContent;
+      host.append(script);
+    }
+  }
   function render(){
     if(!db)return;
     const q=normalize($('search').value.trim());
     $('clear').hidden=!$('search').value;
     $('home-reading').hidden=view!=='home';
+    syncHomeAd();
     $('browse-all').hidden=view==='groups'&&activeFilter==='すべて';
     $('filters').hidden=view==='group';
     document.querySelectorAll('[data-filter]').forEach(b=>{const selected=b.dataset.filter===activeFilter;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected));});
