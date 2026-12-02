@@ -4625,6 +4625,29 @@
           "text": "希望の丘醸造所が本格稼働。"
         }
       ]
+    },
+    {
+      "id": "jr-east-cross-station",
+      "name": "JR東日本クロスステーション（JR東日本グループ）",
+      "company": "株式会社JR東日本クロスステーション",
+      "summary": "JR東日本（東日本旅客鉄道株式会社）100％出資。2021年4月1日にJR東日本リテールネット・JR東日本フーズ・JR東日本ウォータービジネス・鉄道会館の4社が統合。駅構内のコンビニ、飲食、駅弁、専門店、自販機、エキュート・グランスタなど商業施設を展開。ベックスコーヒーショップは1995年にJR大宮駅で1号店開業。2023年11月22日にハンバーガー店Becker's（ベッカーズ）はブランド終了し、現役のBECK'Sとは別。JR東日本ホテルズなどは同じJR東日本系列だが別運営会社。公式ブランド一覧には他社ブランドの加盟・提携運営店舗も含まれるため、全国の同名店や商業施設内のテナントが同社傘下とは限らない。",
+      "accent": "#397A50",
+      "source": "https://www.jr-cross.co.jp/corp/",
+      "checked": "2026-12-02",
+      "events": [
+        {
+          "year": "1995",
+          "text": "JR大宮駅にベックスコーヒーショップ1号店が開業。"
+        },
+        {
+          "year": "2021",
+          "text": "4月1日、駅関連の4社統合によりJR東日本クロスステーション設立。"
+        },
+        {
+          "year": "2023",
+          "text": "11月22日、ハンバーガー業態Becker's（ベッカーズ）がブランド終了。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -20815,6 +20838,324 @@
         "利久+kitchen"
       ],
       "source": "https://www.rikyu-gyutan.co.jp/location.html"
+    },
+    {
+      "name": "BECK'S COFFEE SHOP",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（ブランド展開元。加盟店は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ベックスコーヒーショップ",
+        "ベックスコーヒー",
+        "BECKS COFFEE",
+        "ベックス"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "5 CROSSTIES COFFEE",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ファイブクロスティーズコーヒー",
+        "5クロスティーズコーヒー"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "ドリップマニア",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "DRIP MANIA"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "Shinjuku CROSSING cafe&dining",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "新宿クロッシング"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "JAPAN RAIL CAFE TOKYO",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ジャパンレールカフェ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "ナポリの殿堂",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "いろり庵きらく",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "いろりあんきらく",
+        "いろり庵きらくそば"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "そばいち",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "そば一"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "蕎麦29 東京",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "蕎麦29",
+        "そば29"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "武蔵野うどん こぶし",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "武蔵野うどんこぶし"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "ほんのり屋",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "おむすび処ほんのり屋"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "穂まれや",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ほまれや"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "駅弁屋 祭",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "駅弁屋祭",
+        "駅弁屋 祭 グランスタ東京"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "駅弁屋",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "日本ばし大増",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "日本橋大増"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "湘南鎌倉 大船軒",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "大船軒",
+        "おおふなけん"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "NewDays",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "コンビニ",
+      "aliases": [
+        "ニューデイズ",
+        "ニューデーズ",
+        "New Days"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "NewDays KIOSK",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "コンビニ",
+      "aliases": [
+        "ニューデイズキオスク",
+        "ニューデイズキヨスク",
+        "KIOSK",
+        "キオスク",
+        "キヨスク"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "HANAGATAYA",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "ハナガタヤ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "コレもう食べた？",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "コレもう食べた",
+        "これもう食べた"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "東京あんぱん 豆一豆",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "豆一豆",
+        "まめいちず"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "TOIRO",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "トイロ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "BOOK COMPASS",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "ブックコンパス"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "EKI RESQ",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "ドラッグストア",
+      "aliases": [
+        "エキレスキュー",
+        "エキレスQ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "プレミィ・コロミィ",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "雑貨",
+      "aliases": [
+        "プレミィコロミィ",
+        "Plame Collome"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "TOKYO!!!",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "雑貨",
+      "aliases": [
+        "トーキョーみっつ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "STATION RESTAURANT THE CENTRAL",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ステーションレストラン ザ セントラル"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "SPICE FACTORY",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "スパイスファクトリー"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "Pensta（ペンスタカフェ）",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "Pensta",
+        "ペンスタ",
+        "ペンスタカフェ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
+    },
+    {
+      "name": "Pensta（ペンスタグッズ）",
+      "group": "jr-east-cross-station",
+      "operator": "株式会社JR東日本クロスステーション（公式掲載ブランド。個別店舗の運営法人は異なる場合あり）",
+      "category": "雑貨",
+      "aliases": [
+        "Pensta",
+        "ペンスタ",
+        "ペンスタグッズ"
+      ],
+      "source": "https://www.jr-cross.co.jp/shop/"
     }
   ]
 }
