@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-02現在、232グループ・1544ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-05現在、234グループ・1548ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1346,3 +1346,15 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://shop.jr-cross.co.jp/eki/spot/detail?code=f2622
 - https://shop.jr-cross.co.jp/eki/spot/detail?code=f13548
 - https://shop.jr-cross.co.jp/eki/spot/detail?code=f10231
+
+
+## 出典・更新メモ（2026-12-05 赤門・凱旋門）
+
+千葉の株式会社赤門と2006年に独立した埼玉の株式会社凱旋門を別運営グループとして登録し、双方の歴史的関係を概要に明記。現在の株式保有関係は未確認。千葉の赤門・凱旋門・凱旋門奥の院と埼玉の凱旋門の計4件を追加。千葉の店舗一覧では赤門12、凱旋門系6（奥の院含む）。会社概要の赤門11店という表記との差は店舗一覧を優先。埼玉は4店。234グループ1548登録件。
+
+- https://akamon.co.jp/company/
+- https://akamon.co.jp/company/message/
+- https://akamon.co.jp/recruit/company/history/
+- https://akamon.co.jp/shopinfo/
+- https://www.gaisenmon.com/company.html
+- https://www.gaisenmon.com/shoplist.html
