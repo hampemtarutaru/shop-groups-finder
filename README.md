@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-05現在、234グループ・1548ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-06現在、235グループ・1592ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1358,3 +1358,21 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://akamon.co.jp/shopinfo/
 - https://www.gaisenmon.com/company.html
 - https://www.gaisenmon.com/shoplist.html
+
+
+## 出典・更新メモ（2026-12-06 グルメ杵屋）
+
+グルメ杵屋1グループ・44件追加。公式ブランド一覧、ゆきむら壱番亭の店舗・業態一覧、親会社沿革を参照。ティーヌンは提携先のブランド使用と明記されているため対象運営店舗に限定。壱番亭は重複登録せず、運営会社を注記。水間鉄道・機内食・大阪木津市場等はグループ概要に記載し、鉄道等の一括拡張は行わない。12/15開業予定の呑んで韓は現役ブランド登録を保留。235グループ1592件。
+
+- https://www.gourmet-kineya-hd.co.jp/company/
+- https://gourmet-kineya.co.jp/brands/
+- https://gourmet-kineya.co.jp/brands/tinun/
+- https://yukimura-g.co.jp/page2_158.html
+- https://www.yukimura-g.co.jp/page2_10.html
+- https://www.mintetsu.or.jp/corporates/local/mizuma.html
+- https://www.city.kaizuka.lg.jp/kakuka/gikaijimu/gikai/menu/jouhou_koukai/shigikai_dayori/sigikaidayori_backnumber/h26shigikaidayori/shigikaidayori91gou/shigikaidayori91gou_p2_3.html
+
+### 『看板の向こう側』候補メモ（未着手・順序未定）
+
+- 赤門・凱旋門：かつての常連客のはがきに応えて生まれた屋号と、千葉・埼玉の運営会社の分岐。創業者から候補化の依頼あり。埼玉側公式沿革 https://www.gaisenmon.com/company.html を起点に検証する。
+- グルメ杵屋・水間鉄道：うどん店の会社が経営危機にあった地域鉄道を支援した経緯。今回の調査で見つけた候補。掲載時期・執筆は未決定。
