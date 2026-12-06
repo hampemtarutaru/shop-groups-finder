@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -4700,6 +4700,41 @@
         {
           "year": "2022",
           "text": "所沢店を開店。"
+        }
+      ]
+    },
+    {
+      "id": "gourmet-kineya",
+      "name": "グルメ杵屋（杵屋・そじ坊・おらが蕎麦）",
+      "company": "株式会社グルメ杵屋／株式会社グルメ杵屋レストラン／株式会社ゆきむら壱番亭",
+      "summary": "1967年に両国食品として給食受託事業を開始。1971年に奈良ダイエー店で杵屋1号店を開業。1986年に株式会社グルメを合併し現商号へ。2015年に100％子会社グルメ杵屋レストランを設立し店舗運営を委託。2026年3月末で359店舗（FC84店舗含む）。うどん・そば・洋食・和食・アジア料理のほか、子会社ゆきむら壱番亭がラーメンや焼肉を展開。機内食、冷凍食品、米穀卸、大阪木津市場の運営、2006年に再建支援した水間鉄道（完全子会社）も手がける。ティーヌンは提携ブランド使用店舗のみ。個別FC店舗の運営会社は異なることがある。鉄道・市場等は概要記載のみ。",
+      "accent": "#AC7D44",
+      "source": "https://www.gourmet-kineya-hd.co.jp/company/",
+      "checked": "2026-12-06",
+      "events": [
+        {
+          "year": "1967",
+          "text": "両国食品株式会社設立、給食受託事業を開始。"
+        },
+        {
+          "year": "1971",
+          "text": "奈良ダイエーに杵屋1号店を開店。"
+        },
+        {
+          "year": "1986",
+          "text": "株式会社グルメを合併しグルメ杵屋へ改称。"
+        },
+        {
+          "year": "2006",
+          "text": "水間鉄道の経営再建を支援、子会社化。"
+        },
+        {
+          "year": "2015",
+          "text": "グルメ杵屋レストラン設立。"
+        },
+        {
+          "year": "2023",
+          "text": "壱番亭本部と雪村が合併、ゆきむら壱番亭に。"
         }
       ]
     }
@@ -21421,6 +21456,438 @@
         "凱旋門 所沢店"
       ],
       "source": "https://www.gaisenmon.com/shoplist.html"
+    },
+    {
+      "name": "杵屋",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "きねや",
+        "実演手打うどん 杵屋",
+        "自家製麺 杵屋"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "麦まる",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "讃岐製麺 麦まる"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "杵屋麦丸",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "杵屋 麦丸"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "穂の香",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "自家製麺 穂の香"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "めん茶屋きなさ",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "めん茶屋 きなさ",
+        "きなさ"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "そじ坊",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "信州そば処 そじ坊"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "おらが蕎麦",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "おらがそば",
+        "信州 おらが蕎麦"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "叶家",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "越後 叶家"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "二尺五寸",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "そば前処 二尺五寸"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "結月庵",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "そばダイニング 結月庵"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "割烹そば 神田",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "割烹そば神田"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "明月庵ぎんざ田中屋",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ぎんざ田中屋",
+        "明月庵 ぎんざ 田中屋"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "そば茶屋きなさ",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "そば茶屋 きなさ"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "サンドウィッチレストラン グルメ",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "サンドイッチ グルメ"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "しゃぽーるーじゅ",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "ロムレット",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "開明軒",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "HIGHBALL BAR 心斎橋1923",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "心斎橋1923"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "和SAKURA",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "和 SAKURA"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "丼丼亭",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "どんどん亭"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "天はな",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "大阪木津市場 天はな"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "天亭",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "かつ里",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "すみ田",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "とんかつ すみ田"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "もりの屋",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "牛たん もりの屋"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "諏訪レイクビューコート",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "東京ベイキッチン",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "KAMI-HIKOKI",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "KAMI-HIKŌKI",
+        "カミヒコーキ"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "シジャン",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "コリアンキッチン シジャン"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "solege",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "ソレージュ"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "サイアムオーキッド",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "ティーヌン（グルメ杵屋運営店舗）",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（業務提携先ブランドを使用。掲載店舗に限定し、ブランド全体の資本関係は断定しない）",
+      "category": "飲食",
+      "aliases": [
+        "ティーヌン",
+        "TINUN"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/tinun/"
+    },
+    {
+      "name": "やおみ",
+      "group": "gourmet-kineya",
+      "operator": "株式会社グルメ杵屋レストラン（加盟店舗等は別法人の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "韓ダイニング やおみ"
+      ],
+      "source": "https://gourmet-kineya.co.jp/brands/"
+    },
+    {
+      "name": "こだわりらーめん ゆきむら亭",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "ゆきむら亭"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "ラーメン屋 壱番亭",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭（加盟店舗等は別法人の場合あり。グルメ杵屋レストランの公式一覧にも掲載）",
+      "category": "飲食",
+      "aliases": [
+        "壱番亭"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "こくだれ醤油らーめん 醤々亭",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "醤々亭"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "ラーメン屋 らーめん桜 壱",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "らーめん桜壱"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "ラーメン屋 たか野",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "ラーメンたか野"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "つけ麺 吉衛門",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "つけ麺吉衛門"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "爆裂石焼らーめん 一兆",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "石焼らーめん一兆"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "焼肉専門店 炎座",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "焼肉炎座"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "中華料理 雪村",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "中華料理雪村"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "から揚げ専門店 鶏一番",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "飲食",
+      "aliases": [
+        "鶏一番"
+      ],
+      "source": "https://yukimura-g.co.jp/page2_158.html"
+    },
+    {
+      "name": "雪村餃子無人直売所",
+      "group": "gourmet-kineya",
+      "operator": "株式会社ゆきむら壱番亭",
+      "category": "専門店",
+      "aliases": [
+        "雪村餃子",
+        "ゆきむら製麺・餃子工場直売所"
+      ],
+      "source": "https://www.yukimura-g.co.jp/page2_10.html"
     }
   ]
 }
