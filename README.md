@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-06現在、236グループ・1624ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-06現在、239グループ・1640ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1398,3 +1398,24 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 ### 『看板の向こう側』候補追加（2026-12-06・未着手）
 
 - 日本食堂――食堂車の文化はどこへ受け継がれたのか。創業者から候補化の依頼あり。日本食堂の成立、食堂車の盛衰、後継会社の再編と現在の駅ナカ・鉄道をテーマとする飲食事業への継承を、公開一次資料から検証する。個人的な勤務経験・勤務先情報は記事に使用しない。執筆順・公開時期は未定。
+
+
+## 出典・更新メモ（2026-12-06 菓子系3グループ）
+
+既存のロッテ・山崎製パン・シャトレーゼ等との重複を確認し、クリスピー・クリーム・ドーナツ日本事業1件、源吉兆庵8件、たねや7件を追加。クリスピー・クリームは2026年3月のユニゾン投資、10月の法人合併（旧5011001136422、存続6010001261130）を区別。源吉兆庵は2026年4月の製造会社改称と販売会社を区別し、未確認の個別運営法人は断定しない。源吉兆庵の全ブランド網羅は未確認。ラ コリーナは複合拠点のため別ブランドに数えない。239グループ1640件。
+
+- https://krispykreme.jp/companyprofile/
+- https://krispykreme.jp/pr/pr170331.html
+- https://krispykreme.jp/pr/pr201208.html
+- https://www.unisoncap.com/jp/investments/
+- https://info.gbiz.go.jp/hojin/ichiran?hojinBango=5011001136422
+- https://catr.jp/companies/3090a/320149
+- https://www.kitchoan.co.jp/about/history/
+- https://www.kitchoan.co.jp/seminar02/
+- https://www.kitchoan.co.jp/shops/kminamoto/
+- https://www.keihan.co.jp/corporate/info/release/assets/250226_keihan-dept.pdf
+- https://taneya.jp/company/outline/
+- https://taneya.jp/company/history_taneya/
+- https://clubharie.jp/brandlist/
+
+読み物候補（未着手）：たねや・クラブハリエ――種子商から和菓子舗へ、建築家ヴォーリズとの交流から洋菓子へ。公式沿革とブランド紹介を起点に検証する。
