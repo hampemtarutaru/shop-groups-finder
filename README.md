@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-06現在、235グループ・1592ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-06現在、236グループ・1624ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1376,3 +1376,20 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 
 - 赤門・凱旋門：かつての常連客のはがきに応えて生まれた屋号と、千葉・埼玉の運営会社の分岐。創業者から候補化の依頼あり。埼玉側公式沿革 https://www.gaisenmon.com/company.html を起点に検証する。
 - グルメ杵屋・水間鉄道：うどん店の会社が経営危機にあった地域鉄道を支援した経緯。今回の調査で見つけた候補。掲載時期・執筆は未決定。
+
+
+## 出典・更新メモ（2026-12-06 サッポロライオン）
+
+サッポロライオンと北海道サッポロライオン・新星苑・ハンエイの飲食ブランド32件を1グループとして追加。大阪王と大阪王将は別企業。銀座七丁目・新宿のライオンは同一ブランドの別名に含め、店舗数で水増ししない。2026年10月27日開業のBEER AJITO・YEBISU BEER HALL TOKYOを収録。12月9日先行開業予定のGrand Dining LION -GINZA-は未登録。飲料製造・施設一般は対象外。236グループ1624件。
+
+- https://www.ginzalion.jp/company/about/
+- https://www.ginzalion.jp/company/history/
+- https://www.ginzalion.jp/shop/brand/list.html
+- https://hokkaido-sapporolion.jp/brandlist.html
+- https://sapporo-bier-garten.jp/company/
+- https://osakaou.net/about/
+- https://www.sapporobreweries.com/newsroom/release/detail/20260918000050.html
+- https://www.sapporobreweries.com/stories/detail/20261130151300.html
+- https://www.ginzalion.jp/grand-dining-lion-ginza/
+
+読み物候補（未着手）：銀座ライオン――1899年のビヤホール誕生、1934年の建物、戦時の接収と1952年の一般営業再開、2022年文化財登録と2026年の新業態。公式沿革を起点に検証。
