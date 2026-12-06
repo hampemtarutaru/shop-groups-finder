@@ -4780,6 +4780,83 @@
           "text": "10月27日、銀座ライオンビルに新たな2業態開業。"
         }
       ]
+    },
+    {
+      "id": "krispy-kreme-japan",
+      "name": "クリスピー・クリーム・ドーナツ（日本事業）",
+      "company": "クリスピー・クリーム・ドーナツ・ジャパン株式会社",
+      "summary": "米国発祥のドーナツブランドの日本国内マスターフランチャイズ事業。2006年ロッテとリヴァンプが共同で日本法人を設立、2020年米国本社の直接運営に移行。2026年3月ユニゾン・キャピタルの投資ファンドが日本法人の株式を取得。2026年10月1日旧法人（法人番号5011001136422）が株式会社Lei（6010001261130）に吸収合併され、存続法人は同名のクリスピー・クリーム・ドーナツ・ジャパン株式会社となった。米国ブランドの所有と日本事業の運営・資本を区別。ロッテの現行系列ではない。",
+      "accent": "#398259",
+      "source": "https://www.unisoncap.com/jp/investments/",
+      "checked": "2026-12-06",
+      "events": [
+        {
+          "year": "1937",
+          "text": "米国でブランド誕生。"
+        },
+        {
+          "year": "2006",
+          "text": "日本法人設立、12月日本1号店開業。"
+        },
+        {
+          "year": "2020",
+          "text": "米国本社の直接運営に移行。"
+        },
+        {
+          "year": "2026",
+          "text": "3月ユニゾンの投資ファンドが株式取得、10月日本法人を吸収合併・再編。"
+        }
+      ]
+    },
+    {
+      "id": "kitchoan-sweets",
+      "name": "源吉兆庵グループ（宗家 源吉兆庵・清閑院・鹿鳴館）",
+      "company": "株式会社源吉兆庵ホールディングス／株式会社宗家 源吉兆庵ほか",
+      "summary": "岡山発祥の果実菓子を中心とする和洋菓子グループ。宗家 源吉兆庵、菓匠 清閑院、日本橋屋長兵衛、西洋菓子 鹿鳴館、満果惣、ボンシャペリー、ヨーグルト フォー シーズンズ、K.MINAMOTOなどを展開。2026年4月に株式会社源吉兆庵は株式会社K.MINAMOTOへ名称変更。販売会社の株式会社宗家 源吉兆庵とは区別する。各店舗・ブランドの営業法人は確認範囲に限定。",
+      "accent": "#A98280",
+      "source": "https://www.kitchoan.co.jp/about/history/",
+      "checked": "2026-12-06",
+      "events": [
+        {
+          "year": "1946",
+          "text": "岡山で創業。"
+        },
+        {
+          "year": "1993",
+          "text": "シンガポールに出店。"
+        },
+        {
+          "year": "2024",
+          "text": "ニューヨークでK.MINAMOTOの販売開始。"
+        },
+        {
+          "year": "2026",
+          "text": "4月、株式会社源吉兆庵を株式会社K.MINAMOTOへ名称変更。"
+        }
+      ]
+    },
+    {
+      "id": "taneya-group",
+      "name": "たねやグループ（たねや・クラブハリエ）",
+      "company": "株式会社たねや／株式会社クラブハリエ／株式会社キャンディーファーム",
+      "summary": "滋賀県近江八幡で1872年に和菓子舗として創業。屋号は以前の種子商に由来。建築家ウィリアム・メレル・ヴォーリズとの交流を背景に1951年洋菓子・パンづくりを開始。クラブハリエのバームクーヘン、パン専門店などへ展開。2015年ラ コリーナ近江八幡を開業。農業法人も有する。ラ コリーナは複合拠点であり独立菓子ブランドとして数えない。",
+      "accent": "#8D754B",
+      "source": "https://taneya.jp/company/outline/",
+      "checked": "2026-12-06",
+      "events": [
+        {
+          "year": "1872",
+          "text": "近江八幡で和菓子舗創業。"
+        },
+        {
+          "year": "1951",
+          "text": "洋菓子・パンづくりを開始。"
+        },
+        {
+          "year": "2015",
+          "text": "ラ コリーナ近江八幡開業。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -22272,6 +22349,188 @@
         "エビスビアホール東京"
       ],
       "source": "https://www.sapporobreweries.com/newsroom/release/detail/20260918000050.html"
+    },
+    {
+      "name": "クリスピー・クリーム・ドーナツ",
+      "group": "krispy-kreme-japan",
+      "operator": "クリスピー・クリーム・ドーナツ・ジャパン株式会社",
+      "category": "飲食",
+      "aliases": [
+        "クリスピークリームドーナツ",
+        "クリスピークリーム",
+        "Krispy Kreme",
+        "KKD"
+      ],
+      "source": "https://krispykreme.jp/companyprofile/"
+    },
+    {
+      "name": "宗家 源吉兆庵",
+      "group": "kitchoan-sweets",
+      "operator": "株式会社宗家 源吉兆庵",
+      "category": "専門店",
+      "aliases": [
+        "源吉兆庵",
+        "宗家 源 吉兆庵",
+        "みなもときっちょうあん"
+      ],
+      "source": "https://www.kitchoan.co.jp/"
+    },
+    {
+      "name": "菓匠 清閑院",
+      "group": "kitchoan-sweets",
+      "operator": "株式会社菓匠 清閑院",
+      "category": "専門店",
+      "aliases": [
+        "清閑院",
+        "せいかんいん"
+      ],
+      "source": "https://www.kitchoan.co.jp/seminar02/"
+    },
+    {
+      "name": "日本橋屋長兵衛",
+      "group": "kitchoan-sweets",
+      "operator": "株式会社日本橋屋長兵衛",
+      "category": "専門店",
+      "aliases": [
+        "日本橋屋",
+        "日本橋屋 長兵衛"
+      ],
+      "source": "https://www.kitchoan.co.jp/seminar02/"
+    },
+    {
+      "name": "西洋菓子 鹿鳴館",
+      "group": "kitchoan-sweets",
+      "operator": "株式会社西洋菓子鹿鳴館",
+      "category": "専門店",
+      "aliases": [
+        "鹿鳴館",
+        "ロクメイカン",
+        "ROKUMEIKAN"
+      ],
+      "source": "https://www.kitchoan.co.jp/seminar02/"
+    },
+    {
+      "name": "満果惣",
+      "group": "kitchoan-sweets",
+      "operator": "源吉兆庵グループ（営業法人個別未確認）",
+      "category": "専門店",
+      "aliases": [
+        "まんかそう"
+      ],
+      "source": "https://www.kitchoan.co.jp/seminar02/"
+    },
+    {
+      "name": "ボンシャペリー",
+      "group": "kitchoan-sweets",
+      "operator": "源吉兆庵グループ（営業法人個別未確認）",
+      "category": "専門店",
+      "aliases": [
+        "Bon Chaperai",
+        "BonChaperai"
+      ],
+      "source": "https://www.keihan.co.jp/corporate/info/release/assets/250226_keihan-dept.pdf"
+    },
+    {
+      "name": "ヨーグルト フォー シーズンズ",
+      "group": "kitchoan-sweets",
+      "operator": "源吉兆庵グループ（営業法人個別未確認）",
+      "category": "専門店",
+      "aliases": [
+        "ヨーグルトフォーシーズンズ",
+        "Yogurt Four Seasons",
+        "Yoghurt Four Seasons"
+      ],
+      "source": "https://www.kitchoan.co.jp/seminar02/"
+    },
+    {
+      "name": "K.MINAMOTO",
+      "group": "kitchoan-sweets",
+      "operator": "源吉兆庵グループ（店舗別営業法人未確認）",
+      "category": "専門店",
+      "aliases": [
+        "K MINAMOTO",
+        "ケーミナモト",
+        "K.MINAMOTO 織り果",
+        "K.MINAMOTO ORIKA"
+      ],
+      "source": "https://www.kitchoan.co.jp/shops/kminamoto/"
+    },
+    {
+      "name": "たねや",
+      "group": "taneya-group",
+      "operator": "株式会社たねや",
+      "category": "専門店",
+      "aliases": [
+        "種家",
+        "たねや 日牟禮乃舍"
+      ],
+      "source": "https://taneya.jp/shop/"
+    },
+    {
+      "name": "クラブハリエ",
+      "group": "taneya-group",
+      "operator": "株式会社クラブハリエ",
+      "category": "専門店",
+      "aliases": [
+        "CLUB HARIE",
+        "クラブ・ハリエ"
+      ],
+      "source": "https://clubharie.jp/brandlist/"
+    },
+    {
+      "name": "クラブハリエ eチャレンジ",
+      "group": "taneya-group",
+      "operator": "株式会社クラブハリエ",
+      "category": "専門店",
+      "aliases": [
+        "e-challenge",
+        "クラブハリエeチャレンジ"
+      ],
+      "source": "https://clubharie.jp/brandlist/"
+    },
+    {
+      "name": "クラブハリエ B-studio",
+      "group": "taneya-group",
+      "operator": "株式会社クラブハリエ",
+      "category": "専門店",
+      "aliases": [
+        "Bスタジオ",
+        "クラブハリエBスタジオ"
+      ],
+      "source": "https://clubharie.jp/brandlist/"
+    },
+    {
+      "name": "ジュブリルタン",
+      "group": "taneya-group",
+      "operator": "株式会社クラブハリエ",
+      "category": "専門店",
+      "aliases": [
+        "J'oublie le temps",
+        "クラブハリエ ジュブリルタン"
+      ],
+      "source": "https://clubharie.jp/brandlist/"
+    },
+    {
+      "name": "クラブハリエ キッズ",
+      "group": "taneya-group",
+      "operator": "株式会社クラブハリエ",
+      "category": "専門店",
+      "aliases": [
+        "CLUB HARIE KIDS",
+        "クラブハリエキッズ"
+      ],
+      "source": "https://clubharie.jp/brandlist/"
+    },
+    {
+      "name": "ボンヌシャンス",
+      "group": "taneya-group",
+      "operator": "株式会社クラブハリエ",
+      "category": "専門店",
+      "aliases": [
+        "Bonne Chance!",
+        "クラブハリエ ボンヌシャンス"
+      ],
+      "source": "https://clubharie.jp/brandlist/"
     }
   ]
 }
