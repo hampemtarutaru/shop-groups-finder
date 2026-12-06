@@ -4737,6 +4737,49 @@
           "text": "壱番亭本部と雪村が合併、ゆきむら壱番亭に。"
         }
       ]
+    },
+    {
+      "id": "sapporo-lion",
+      "name": "サッポロライオン（銀座ライオン・YEBISU BAR・大阪王）",
+      "company": "株式会社サッポロライオン／株式会社北海道サッポロライオン／株式会社新星苑／株式会社ハンエイ",
+      "summary": "サッポロビール株式会社を株主とする外食事業会社。1899年8月4日に東京銀座で日本初のビヤホールとされる恵比壽ビヤホールを開業したことが創業の起点。1934年に現在の銀座七丁目店開業。戦時中の空襲を免れ、1945年から1951年末まで進駐軍専用となり、1952年に一般客の利用を再開。1949年に現法人の前身が設立。銀座ライオンビルは2022年に国登録有形文化財となった。北海道サッポロライオン、新星苑（サッポロビール園）、ハンエイ（大阪王）も関連会社。大阪王は大阪王将とは別系列。2026年10月27日に銀座ライオンビルで黒ラベルBEER AJITOとYEBISU BEER HALL TOKYOが開業。飲料製造等は今回の店舗図鑑登録範囲外。",
+      "accent": "#9D783F",
+      "source": "https://www.ginzalion.jp/company/about/",
+      "checked": "2026-12-06",
+      "events": [
+        {
+          "year": "1899",
+          "text": "8月4日、恵比壽ビヤホール開業。"
+        },
+        {
+          "year": "1934",
+          "text": "4月8日、現銀座七丁目店開業。"
+        },
+        {
+          "year": "1945",
+          "text": "銀座七丁目店が進駐軍専用となる。"
+        },
+        {
+          "year": "1949",
+          "text": "現法人の前身・日本共栄株式会社設立。"
+        },
+        {
+          "year": "1952",
+          "text": "銀座七丁目店の一般客利用再開。"
+        },
+        {
+          "year": "2019",
+          "text": "ハンエイがグループ入り。"
+        },
+        {
+          "year": "2022",
+          "text": "銀座ライオンビルが国登録有形文化財に登録。"
+        },
+        {
+          "year": "2026",
+          "text": "10月27日、銀座ライオンビルに新たな2業態開業。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -21888,6 +21931,347 @@
         "ゆきむら製麺・餃子工場直売所"
       ],
       "source": "https://www.yukimura-g.co.jp/page2_10.html"
+    },
+    {
+      "name": "銀座ライオン",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン（北海道等は系列会社運営）",
+      "category": "居酒屋",
+      "aliases": [
+        "ビヤホールライオン",
+        "ビヤレストラン ライオン",
+        "ライオンビヤホール",
+        "銀座ライオン 銀座七丁目店",
+        "ビヤホールライオン 新宿店"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "YEBISU BAR",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン（北海道等は系列会社運営）",
+      "category": "居酒屋",
+      "aliases": [
+        "ヱビスバー",
+        "エビスバー",
+        "恵比寿バー"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "銀座ライオンLEO",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "銀座ライオンレオ",
+        "ライオンLEO"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "グランポレール ワインバー トーキョー",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "グランポレールワインバートーキョー"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "くつろぎ・うま酒 かこいや",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "かこいや"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "浩養園",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "名古屋ビール園 浩養園",
+        "こうようえん"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "ダブリナーズ アイリッシュパブ",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "ダブリナーズ"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "そばえもん",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "そば居酒屋 そばえもん"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "プライベートダイニング 点",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "点 ともる",
+        "ともる"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "ガストロパブ クーパーズ",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "クーパーズ"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "ワイン食堂 ブルマーレ",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "ブルマーレ"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "惠比壽ビヤホール",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "恵比壽ビヤホール",
+        "恵比寿ビヤホール"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "クラフトビヤ コウヨウエン",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "CRAFT BEER KOYOEN",
+        "クラフトビヤコウヨウエン"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "NAGOYA BEER STATION 浩養園",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "名古屋ビアステーション浩養園"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "和食ビヤホール 枡々益",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "枡々益",
+        "ますみ"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "海鮮居酒屋 おおーい北海道 別海町酒場",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "別海町酒場"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "個室・和食 和風ライオン安具楽",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "安具楽",
+        "あぐら"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "海鮮居酒屋 おおーい北海道 長万部酒場",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "長万部酒場"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "本格焼肉＆ジンギスカン ばくよう亭",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "飲食",
+      "aliases": [
+        "ばくよう亭"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "炭焼・寿し処 くし路",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン／株式会社北海道サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "くし路",
+        "炭焼 炉ばた くし路"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/list.html"
+    },
+    {
+      "name": "YEBISU BAR STAND",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "ヱビスバースタンド",
+        "エビスバースタンド"
+      ],
+      "source": "https://www.ginzalion.jp/shop/brand/yebisubarstand/"
+    },
+    {
+      "name": "ニュー三幸",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "飲食",
+      "aliases": [
+        "ニュー三幸 小樽本店"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "BEER BAR THE SAPPORO STARS",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "サッポロスターズ"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "炭焼・寿し処 炙屋",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "炙屋",
+        "あぶりや"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "炭火網焼 ジンギスカン 狸小路やまごや",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "飲食",
+      "aliases": [
+        "狸小路やまごや",
+        "ジンギスカンやまごや"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "炭火焼き鳥＆蕎麦 そばまえ",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "そばまえ"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "大衆酒場おたる三幸",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "おたる三幸"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "ジンギスカン バーベキュー 麦羊亭",
+      "group": "sapporo-lion",
+      "operator": "株式会社北海道サッポロライオン",
+      "category": "飲食",
+      "aliases": [
+        "麦羊亭"
+      ],
+      "source": "https://hokkaido-sapporolion.jp/brandlist.html"
+    },
+    {
+      "name": "サッポロビール園",
+      "group": "sapporo-lion",
+      "operator": "株式会社新星苑",
+      "category": "飲食",
+      "aliases": [
+        "札幌ビール園",
+        "SAPPORO BIER GARTEN"
+      ],
+      "source": "https://sapporo-bier-garten.jp/company/"
+    },
+    {
+      "name": "餃子専門店 大阪王",
+      "group": "sapporo-lion",
+      "operator": "株式会社ハンエイ（大阪王将とは別企業）",
+      "category": "飲食",
+      "aliases": [
+        "大阪王",
+        "大阪王極旨餃子"
+      ],
+      "source": "https://osakaou.net/about/"
+    },
+    {
+      "name": "サッポロ生ビール黒ラベル BEER AJITO",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "BEER AJITO",
+        "ビアアジト"
+      ],
+      "source": "https://www.sapporobreweries.com/newsroom/release/detail/20260918000050.html"
+    },
+    {
+      "name": "YEBISU BEER HALL TOKYO",
+      "group": "sapporo-lion",
+      "operator": "株式会社サッポロライオン",
+      "category": "居酒屋",
+      "aliases": [
+        "ヱビスビヤホール東京",
+        "エビスビアホール東京"
+      ],
+      "source": "https://www.sapporobreweries.com/newsroom/release/detail/20260918000050.html"
     }
   ]
 }
