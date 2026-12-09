@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -4855,6 +4855,33 @@
         {
           "year": "2015",
           "text": "ラ コリーナ近江八幡開業。"
+        }
+      ]
+    },
+    {
+      "id": "pronto-corporation",
+      "name": "プロントコーポレーション（サントリーグループ／UCC共同出資）",
+      "company": "株式会社プロントコーポレーション",
+      "summary": "1988年にサントリーとUCCの共同出資で設立。サントリーグループの外食企業で、2025年4月1日現在の開示資料ではサントリーホールディングス65%、UCCホールディングス35%。昼はカフェ、夜は酒場のPRONTOを中心に、ワイン酒場、和カフェ、スパゲッティ専門店などを企画・運営・FC展開する。個別のFC店舗の運営法人は異なる場合がある。",
+      "accent": "#42765F",
+      "source": "https://www.pronto.co.jp/company/info/outline.html",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1988",
+          "text": "サントリーとUCCの共同出資で株式会社ブレスを設立。"
+        },
+        {
+          "year": "1995",
+          "text": "株式会社プロントコーポレーションへ社名変更。"
+        },
+        {
+          "year": "2021",
+          "text": "PRONTOのリブランディングを実施。"
+        },
+        {
+          "year": "2022",
+          "text": "エビノスパゲッティ1号店を開業。"
         }
       ]
     }
@@ -22531,6 +22558,65 @@
         "クラブハリエ ボンヌシャンス"
       ],
       "source": "https://clubharie.jp/brandlist/"
+    },
+    {
+      "name": "PRONTO",
+      "group": "pronto-corporation",
+      "operator": "株式会社プロントコーポレーション（FC本部・直営／FC展開）",
+      "category": "飲食",
+      "aliases": [
+        "プロント",
+        "キッサカバ"
+      ],
+      "source": "https://www.pronto.co.jp/company/brand/"
+    },
+    {
+      "name": "Di PUNTO",
+      "group": "pronto-corporation",
+      "operator": "株式会社プロントコーポレーション（FC本部・直営／FC展開）",
+      "category": "居酒屋",
+      "aliases": [
+        "ディプント",
+        "ディ プント",
+        "dipunto"
+      ],
+      "source": "https://www.pronto.co.jp/company/brand/"
+    },
+    {
+      "name": "È PRONTO",
+      "group": "pronto-corporation",
+      "operator": "株式会社プロントコーポレーション（FC本部・直営／FC展開）",
+      "category": "飲食",
+      "aliases": [
+        "エプロント",
+        "エ プロント",
+        "e pronto"
+      ],
+      "source": "https://www.pronto.co.jp/company/brand/"
+    },
+    {
+      "name": "和カフェ Tsumugi",
+      "group": "pronto-corporation",
+      "operator": "株式会社プロントコーポレーション（FC本部・直営／FC展開）",
+      "category": "飲食",
+      "aliases": [
+        "ツムギ",
+        "紬",
+        "tsumugi",
+        "和カフェツムギ"
+      ],
+      "source": "https://www.pronto.co.jp/company/brand/"
+    },
+    {
+      "name": "エビノスパゲッティ",
+      "group": "pronto-corporation",
+      "operator": "株式会社プロントコーポレーション（FC本部・直営／FC展開）",
+      "category": "飲食",
+      "aliases": [
+        "エビノ スパゲッティ",
+        "evino spaghetti"
+      ],
+      "source": "https://www.pronto.co.jp/company/brand/"
     }
   ]
 }
