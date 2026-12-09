@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、241グループ・1652ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、245グループ・1658ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1448,3 +1448,24 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://www.shinmei-holdings.co.jp/company/group-genki.html
 - https://edinetdb.jp/company/E03176/text
 - https://nambacity.com/new/27
+
+## 出典・更新メモ（2026-12-09 もちもちの木・くりの木・天一・天下一品）
+
+4グループ・6ブランド／施設を追加。もちもちの木とくりの木は別法人。もちもちの木出身者が独立したとの地域記事・専門ブログがあるが、一次資料で独立経緯や現在の資本関係は確認できないため、別グループとし概要に限定して系譜を記載。銀座天一と天下一品は別企業で、検索用別名「天一」は双方に設定。天一美術館、歴史上の天一山・天一deuxは今回の現行店舗ブランド登録から除外。天下一品の温浴施設あがりゃんせ・宿泊施設ことゆうはグループ運営を公式確認、個別の運営法人名は未確認。
+
+読み物候補：『天ぷら屋はなぜ美術館をつくったのか。――銀座天一と文化人の交流』／『屋台から温泉へ。――天下一品のこってりな企業史』。
+
+- https://mochimochinoki.com/shop.html
+- https://mochimochinoki.com/top.html
+- https://mochimochinoki.jp/-/top/index.html
+- https://en-gage.net/outlook_saiyo179/
+- https://chocotabi-saitama.jp/gourmet/64236/
+- https://miyahara-kitaku.com/kurinoki-stellar-town/ （独立に関する二次情報）
+- https://ikemen3.blog.jp/archives/1009294950.html （独立に関する二次情報）
+- https://tenichi.co.jp/about/
+- https://tenichi.co.jp/history/
+- https://tenichi.co.jp/shop/
+- https://www.tenkaippin.co.jp/company/
+- https://www.tenkaippin.co.jp/commitment/
+- https://www.agaryanse.co.jp/company
+- https://www.agaryanse.co.jp/kotoyu
