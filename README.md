@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、256グループ・1735ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、257グループ・1750ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1561,3 +1561,20 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://pa.ginza-sembikiya.com/company.html
 - https://www.tokyo-hanaman.co.jp/f/company
 - https://www.tsr-net.co.jp/data/detail/1189157_1527.html
+
+## 出典・更新メモ（2026-12-09 椿屋珈琲・藤田田・トイザらス）
+
+東和フードサービス1グループ・13業態を追加。東和ジェイズグループの東和産業とは1999年の外食分社化に由来する関係があり、直接の親子関係は断定しない。PRONTOのFC4店舗（2026年4月末）は本部ブランドと重複登録しない。日本マクドナルドの創業時の藤田商店との折半出資、1989年の日本トイザらス設立を沿革に追記。藤田観光とは別系統。旧日本トイザらスは2026年10月1日に民事再生申立、10月30日にPPIH完全子会社が事業を譲受。11月2日のPPIH公式発表で154店舗の承継を確認し、トイザらス・ベビーザらスを既存PPIHグループに追加（旧法人の株式取得ではない）。合計1グループ・15業態増。娯楽事業の詳細登録は今回の対象外。
+
+読み物候補：『大正ロマンは平成生まれ。――椿屋珈琲と東和フードサービス』／『ハンバーガーとおもちゃを日本へ。――藤田田と藤田商店の物語』。
+
+- https://www.towafood-net.co.jp/company/history/
+- https://www.towafood-net.co.jp/
+- https://edinetdb.jp/company/E03436/text?fy=2026
+- https://www.towa-js.co.jp/
+- https://www.fujitashouten.net/history/
+- https://www.mcd-holdings.co.jp/company/history/index.html
+- https://www.fujita-kanko.co.jp/corporate/history.html
+- https://www.tdb.co.jp/report/bankruptcy/flash/5265/
+- https://ppih.co.jp/news/pdf/news_261102_1000.pdf （2026年11月2日、1ページ目画像確認）
+- https://netshop.impress.co.jp/n/2026/10/02/16816
