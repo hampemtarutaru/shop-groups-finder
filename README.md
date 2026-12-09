@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、245グループ・1658ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、247グループ・1664ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1469,3 +1469,22 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://www.tenkaippin.co.jp/commitment/
 - https://www.agaryanse.co.jp/company
 - https://www.agaryanse.co.jp/kotoyu
+
+## 出典・更新メモ（2026-12-09 プレナス・ハークスレイHD）
+
+2グループ・6ブランドを追加。プレナスのほっともっと、やよい軒、MKレストラン、KAYAVA.、海外新ブランドSATSUKI、ハークスレイHDのほっかほっか亭。2008年5月15日の分裂は歴史上のFC契約離脱とし、現在の資本系列とは区別。2026年7月のハークスレイHD改称を反映。SATSUKIはフィリピンでの新業態として登録、現地法人未確認。稲葉ピーナツ等の食品商品は店舗ブランド数に含めない。味工房スイセンは2026年8月にTKPへ残余株式譲渡済み。
+
+読み物候補：『一夜にして二千店の看板が変わった日。――ほっかほっか亭とほっともっとの分裂』／『明治の西洋料理店から、現代の定食屋へ。――やよい軒の名前の物語』。分裂記事では商標権訴訟とFC契約をめぐる損害賠償訴訟を区別し、双方の資料と判決を確認する。
+
+- https://www.plenus.co.jp/company/history.html
+- https://www.plenus.co.jp/company/roots.html
+- https://www.plenus.co.jp/brand/
+- https://www.plenus.co.jp/brand/kayava.html
+- https://www.plenus.co.jp/brand/satsuki.html
+- https://www.plenus.co.jp/new/
+- https://www.hurxley.co.jp/company/history/
+- https://www.hurxley.co.jp/company/group/
+- https://www.hokkahokka-tei.jp/50th
+- https://hakata.keizai.biz/headline/65/
+- https://www.j-cast.com/2008/05/14020134.html
+- https://www.plenus.co.jp/files/meeting/00000011_pdffile.pdf （2014年事業報告、本文抽出確認・ページ画像取得不可）
