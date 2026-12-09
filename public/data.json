@@ -4884,6 +4884,45 @@
           "text": "エビノスパゲッティ1号店を開業。"
         }
       ]
+    },
+    {
+      "id": "genki-gdc",
+      "name": "Genki Global Dining Concepts（旧元気寿司／神明グループ）",
+      "company": "株式会社Genki Global Dining Concepts",
+      "summary": "1968年に宇都宮で元禄寿司のFC店として創業、1990年に独立して元気寿司へ改称。米穀卸大手の神明ホールディングスの子会社（2026年6月提出有価証券報告書）。2024年8月に現社名へ変更。魚べい、元気寿司、千両、大阪焼肉うま勝などを展開。2012年には回転レーンを持たない全品注文型の魚べいを開業。京都千両、GINZA SEN-RYOは公式事業紹介上の業態、GENKI SUSHI×魚べいは公式発表上のコンセプトストアとして登録。旧業態すしおんど・現行営業未確認のうな釜は今回の検索対象外。",
+      "accent": "#B84F45",
+      "source": "https://www.genki-gdc.co.jp/ir/data/",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1968",
+          "text": "宇都宮で元禄寿司のFC店を開業。"
+        },
+        {
+          "year": "1990",
+          "text": "元禄寿司FCから独立、元気寿司株式会社へ改称。"
+        },
+        {
+          "year": "2009",
+          "text": "魚べい誕生。"
+        },
+        {
+          "year": "2012",
+          "text": "神明と資本業務提携。魚べい渋谷道玄坂店で回転しない寿司を開始。"
+        },
+        {
+          "year": "2024",
+          "text": "8月1日、Genki Global Dining Conceptsへ改称。"
+        },
+        {
+          "year": "2025",
+          "text": "10月、GENKI SUSHI×魚べい上野店を開業。"
+        },
+        {
+          "year": "2026",
+          "text": "大阪焼肉 うま勝を展開。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -22617,6 +22656,86 @@
         "evino spaghetti"
       ],
       "source": "https://www.pronto.co.jp/company/brand/"
+    },
+    {
+      "name": "魚べい",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "うおべい",
+        "uobei"
+      ],
+      "source": "https://www.genki-gdc.co.jp/company/brand/"
+    },
+    {
+      "name": "元気寿司",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "げんきずし",
+        "genki sushi",
+        "genkisushi"
+      ],
+      "source": "https://www.genki-gdc.co.jp/company/brand/"
+    },
+    {
+      "name": "千両",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "せんりょう",
+        "senryo"
+      ],
+      "source": "https://www.genki-gdc.co.jp/company/brand/"
+    },
+    {
+      "name": "大阪焼肉 うま勝",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "うま勝",
+        "うまかつ",
+        "umakatsu"
+      ],
+      "source": "https://www.genki-gdc.co.jp/company/brand/"
+    },
+    {
+      "name": "京都千両",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "京都 千両",
+        "kyoto senryo"
+      ],
+      "source": "https://www.genki-gdc.co.jp/company/brand/"
+    },
+    {
+      "name": "GINZA SEN-RYO",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "銀座千両",
+        "ginza senryo",
+        "銀座せんりょう"
+      ],
+      "source": "https://www.genki-gdc.co.jp/company/brand/"
+    },
+    {
+      "name": "GENKI SUSHI×魚べい",
+      "group": "genki-gdc",
+      "operator": "株式会社Genki Global Dining Concepts（国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "元気寿司×魚べい",
+        "genki sushi x 魚べい"
+      ],
+      "source": "https://www.genki-gdc.co.jp/news/983/"
     }
   ]
 }
