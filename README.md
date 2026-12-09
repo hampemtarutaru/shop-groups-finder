@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-06現在、239グループ・1640ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、240グループ・1645ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1419,3 +1419,14 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 - https://clubharie.jp/brandlist/
 
 読み物候補（未着手）：たねや・クラブハリエ――種子商から和菓子舗へ、建築家ヴォーリズとの交流から洋菓子へ。公式沿革とブランド紹介を起点に検証する。
+
+## 出典・更新メモ（2026-12-09 プロントコーポレーション）
+
+PRONTO、Di PUNTO、È PRONTO、和カフェ Tsumugi、エビノスパゲッティの5ブランドを追加。プロントコーポレーションは1988年にサントリーとUCCの共同出資で設立。2025年4月1日付の開示では出資比率は65%・35%。サントリーグループに属するが、今回は共同出資関係を明記したプロント事業単位で登録。キッサカバはPRONTOの夜業態として検索別名に含め、別ブランドに数えない。読み物候補：『昼はコーヒー、夜はお酒。――サントリーとUCCが生んだPRONTO』。
+
+- https://www.pronto.co.jp/company/info/outline.html
+- https://www.pronto.co.jp/company/info/history.html
+- https://www.pronto.co.jp/company/brand/
+- https://www.suntory.co.jp/company/group/service.html
+- https://www.jfa-fc.or.jp/fc-g-misc/pdf/128-1.pdf
+- https://pronto-saiyo.jp/-/top/new-graduates/our-business/
