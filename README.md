@@ -1422,7 +1422,7 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 
 ## 出典・更新メモ（2026-12-09 プロントコーポレーション）
 
-PRONTO、Di PUNTO、È PRONTO、和カフェ Tsumugi、エビノスパゲッティの5ブランドを追加。プロントコーポレーションは1988年にサントリーとUCCの共同出資で設立。2025年4月1日付の開示では出資比率は65%・35%。サントリーグループに属するが、今回は共同出資関係を明記したプロント事業単位で登録。キッサカバはPRONTOの夜業態として検索別名に含め、別ブランドに数えない。読み物候補：『昼はコーヒー、夜はお酒。――サントリーとUCCが生んだPRONTO』。
+PRONTO、Di PUNTO、È PRONTO、和カフェ Tsumugi、エビノスパゲッティの5ブランドを追加。プロントコーポレーションは1988年にサントリーとUCCの共同出資で設立。2025年4月1日付の開示では出資比率は65%・35%。サントリーグループに属するが、今回は共同出資関係を明記したプロント事業単位で登録。キッサカバはPRONTOの夜業態として検索別名に含め、別ブランドに数えない。読み物第03回：『昼はコーヒー、夜はお酒。――サントリーとUCCが生んだPRONTO』。
 
 - https://www.pronto.co.jp/company/info/outline.html
 - https://www.pronto.co.jp/company/info/history.html
@@ -1430,3 +1430,9 @@ PRONTO、Di PUNTO、È PRONTO、和カフェ Tsumugi、エビノスパゲッテ�
 - https://www.suntory.co.jp/company/group/service.html
 - https://www.jfa-fc.or.jp/fc-g-misc/pdf/128-1.pdf
 - https://pronto-saiyo.jp/-/top/new-graduates/our-business/
+
+### 看板の向こう側 第03回（2026-12-09）
+
+- [昼はコーヒー、夜はお酒。――サントリーとUCCが生んだPRONTO](https://groups.hampemtarutaru.com/guide/pronto.html)
+- https://news.nissyoku.co.jp/restaurant/grs-7-0027
+- https://web-repo.jp/articles/1705
