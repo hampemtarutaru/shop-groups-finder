@@ -5144,6 +5144,53 @@
           "text": "5月19日上場廃止、株式非公開化。"
         }
       ]
+    },
+    {
+      "id": "four-seeds",
+      "name": "フォーシーズ（ピザーラ・ジョエル・ロブション日本事業）",
+      "company": "株式会社フォーシーズほか",
+      "summary": "1980年設立。創業者の淺野秀則がレンタルビデオ店経営時に映画E.T.の宅配ピザに着想を得て、1987年にピザーラ1号店を開業。屋号のラはゴジラに由来。1997年クア・アイナ日本1号店、2003年ロブションと六本木にラトリエを開業。2004年恵比寿のシャトーレストランをリニューアル。宅配、カジュアル外食、高級フレンチまで展開。ロブションは日本国内の飲食事業を登録し、世界のブランド所有・各国店舗の運営とは区別。ソニー・クリエイティブプロダクツはライセンス事業で関与し、フォーシーズの親会社という意味ではない。宮武讃岐製麺所との提携も資本関係とは区別。各FC・グループ内個別法人は別の場合あり。",
+      "accent": "#A35D4E",
+      "source": "https://www.four-seeds.co.jp/corporate/",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1980",
+          "text": "株式会社フォーシーズ設立。"
+        },
+        {
+          "year": "1987",
+          "text": "4月17日、ピザーラ目白1号店開業。"
+        },
+        {
+          "year": "1995",
+          "text": "TO THE HERBS開業。"
+        },
+        {
+          "year": "1997",
+          "text": "クア・アイナ日本1号店開業。"
+        },
+        {
+          "year": "2003",
+          "text": "六本木ヒルズにラトリエ ドゥ ジョエル・ロブション開業。"
+        },
+        {
+          "year": "2004",
+          "text": "恵比寿シャトーレストランをリニューアル、日本橋にカフェ開業。"
+        },
+        {
+          "year": "2007",
+          "text": "ミシュランガイド東京創刊、ロブションの3レストランが星を獲得。"
+        },
+        {
+          "year": "2012",
+          "text": "ル パン ドゥ ジョエル・ロブション開業。"
+        },
+        {
+          "year": "2018",
+          "text": "ロブション氏死去、日本での事業継続を発表。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -23189,6 +23236,435 @@
         "国立科学博物館 くじらカフェ"
       ],
       "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "ピザーラ",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "PIZZA-LA",
+        "pizzala"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "柿家すし",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "柿家鮨",
+        "かきやすし"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "ビバパエリア",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "VIVA Paella"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "どん松",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "どんまつ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "ガストロノミー ジョエル・ロブション",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ジョエル・ロブション",
+        "ジョエルロブション",
+        "Joël Robuchon",
+        "シャトーレストラン ジョエル・ロブション"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "ラ ターブル ドゥ ジョエル・ロブション",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ラターブル",
+        "LA TABLE de Joël Robuchon"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "ラトリエ ドゥ ジョエル・ロブション",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ラトリエ",
+        "L’ATELIER de Joël Robuchon"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "ル カフェ ドゥ ジョエル・ロブション",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ルカフェ",
+        "LE CAFE de Joël Robuchon"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "ラ ブティック ドゥ ジョエル・ロブション",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "ラブティック",
+        "LA BOUTIQUE de Joël Robuchon"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "ル パン ドゥ ジョエル・ロブション",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "ルパン",
+        "LE PAIN de Joël Robuchon"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "ルージュバー",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ルージュ バー",
+        "Rouge Bar"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/robuchon"
+    },
+    {
+      "name": "クア・アイナ",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "クアアイナ",
+        "KUA'AINA",
+        "KUA`AINA"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "串かつ でんがな",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "でんがな",
+        "串カツでんがな"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "串かつとお酒 でんがな",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "串かつとお酒でんがな"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "TO THE HERBS",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "トゥザハーブズ",
+        "トゥ・ザ・ハーブズ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "生パスタ専門店 SPALA",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "スパラ",
+        "SPALA"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "Trattoria TAVOLA",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "トラットリア ターヴォラ",
+        "ターヴォラ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "La Figlia del Presidente",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ラ フィーリア デル プレジデンテ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "宮武讃岐うどん",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "宮武うどん",
+        "宮武 讃岐うどん"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "うどん宮武",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "うどん 宮武"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "讃岐うどん まごころ",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "讃岐うどんまごころ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "そばや 吉祥庵",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "吉祥庵",
+        "きっしょうあん"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "ソバキチ",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "そばきち"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "大かまど飯 寅福",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "寅福",
+        "とらふく",
+        "大かまど飯 丼ぶり 寅福",
+        "寅福 守谷食堂"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "銀座 天あさ",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "天あさ",
+        "銀座天あさ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "天ぷら 天青",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "天青",
+        "てんせい"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "華菜樓",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "華菜楼",
+        "かさいろう"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "香華園",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "こうかえん"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "明洞食堂",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ミョンドン食堂"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "四ツ谷鐵一",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "四ツ谷 鐵一",
+        "四谷鉄一"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "やきとん あさちゃん",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "居酒屋",
+      "aliases": [
+        "あさちゃん",
+        "やきとんあさちゃん"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "軽井沢フラットブレッズ",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "Karuizawa Flatbreadz",
+        "軽井沢 フラットブレッズ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "ピザーラ・エクスプレス",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ピザーラエクスプレス",
+        "PIZZA-LA EXPRESS"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "PIZZA-LA STYLE",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ピザーラスタイル"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "ONE SLICE PIZZA",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ワンスライスピザ"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "あおやまベーカリー",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "青山ベーカリー"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "Pink dot.",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ピンクドット"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "守谷ベーカリー",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "専門店",
+      "aliases": [
+        "もりやベーカリー"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "THE SAKURA DINING TOKYO",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "サクラダイニング東京"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "ザ・ステーショングリル",
+      "group": "four-seeds",
+      "operator": "株式会社フォーシーズグループ（国内事業、FC・個別運営法人は異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ステーショングリル"
+      ],
+      "source": "https://www.four-seeds.co.jp/brand/index.html"
     }
   ]
 }
