@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、252グループ・1721ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、256グループ・1735ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1539,3 +1539,25 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://www.keihan.co.jp/corporate/company/group.html
 - https://www.cafeco-foods.com/info/juicerbar_arigatou
 - https://www.daily.co.jp/leisure/kansai/2026/03/16/0020131640.shtml
+
+## 出典・更新メモ（2026-12-09 新宿高野・千疋屋三系統）
+
+4グループ・14ブランド／業態を追加。新宿高野とタカノフルーツパーラーは同一事業グループの別法人。千疋屋総本店・京橋千疋屋・銀座千疋屋は暖簾分けの歴史を共有するが、現在の親子会社関係とは区別し別グループとした。銀座千疋屋HDにパティスリー銀座千疋屋と花園万頭を収録。2018年に新法人が旧花園万頭の事業を承継したことを明記。地域別店舗は重複計上しない。果物販売と飲食パーラーは業態別に登録。製造専業のフレンズファクトリー・白鳥製パンは店舗ブランド数に含めない。上位資本関係は確認範囲に限定。
+
+読み物候補：『槍術の先生が果物屋を始めた。――越谷から江戸へ、三つの千疋屋の物語』／『新宿駅と同い年の果物屋。――新宿高野とフルーツパーラーの100年』／『果物屋が和菓子の暖簾を守った。――銀座千疋屋と花園万頭』。
+
+- https://takano.jp/takano/company/profile/
+- https://takano.jp/takano/company/history/
+- https://takano.jp/parlour/event/9916/
+- https://takano.jp/takano/shop/shopcat/parlour/
+- https://www.sembikiya.co.jp/touch-2
+- https://www.sembikiya.co.jp/company-profile
+- https://www.sembikiya.co.jp/shop-list
+- https://www.senbikiya.co.jp/sp/company/index.html
+- https://www.senbikiya.co.jp/biwawa.html
+- https://ginza-sembikiya.jp/f/history
+- https://ginza-sembikiya.jp/f/brand
+- https://www.ginza-sembikiya-hd.co.jp/company.html
+- https://pa.ginza-sembikiya.com/company.html
+- https://www.tokyo-hanaman.co.jp/f/company
+- https://www.tsr-net.co.jp/data/detail/1189157_1527.html
