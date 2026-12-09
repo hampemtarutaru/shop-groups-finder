@@ -5105,6 +5105,45 @@
           "text": "7月、ハークスレイホールディングスへ商号変更。"
         }
       ]
+    },
+    {
+      "id": "seiyoken",
+      "name": "精養軒（上野精養軒）",
+      "company": "株式会社精養軒",
+      "summary": "1872年、三条実美・岩倉具視の支援を受け北村重威が築地に西洋料理店を創業。1876年上野公園内に支店を開業、1923年関東大震災で築地本店を失い上野が本店となる。根津財閥による再生支援の歴史があり、2023年5月19日に上場廃止。非公開化時の開示上の残存株主は福島育英会、三井不動産、根津育英会武蔵学園、根津公一氏。現時点の持株比率・支配関係は未確認のため独立項目とする。上野本店、松屋銀座、浅草、東京都美術館、国立科学博物館で飲食事業を展開。1901年には東海道線の食堂車も運営した歴史を持つ。",
+      "accent": "#8B6650",
+      "source": "https://www.seiyoken.co.jp/company.html",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1872",
+          "text": "築地に精養軒創業。"
+        },
+        {
+          "year": "1876",
+          "text": "上野公園に支店開業。"
+        },
+        {
+          "year": "1901",
+          "text": "東海道本線の急行列車で食堂車を運営（プレナス米食文化研究所資料）。"
+        },
+        {
+          "year": "1918",
+          "text": "株式会社精養軒設立。"
+        },
+        {
+          "year": "1920",
+          "text": "神殿を設け、結婚式・披露宴事業を展開。"
+        },
+        {
+          "year": "1923",
+          "text": "関東大震災で築地本店焼失、上野に本店機能移転。"
+        },
+        {
+          "year": "2023",
+          "text": "5月19日上場廃止、株式非公開化。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -23069,6 +23108,87 @@
         "hokkahokka tei"
       ],
       "source": "https://www.hurxley.co.jp/company/group/"
+    },
+    {
+      "name": "上野精養軒",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "精養軒",
+        "せいようけん",
+        "seiyoken",
+        "上野精養軒本店 レストラン（洋食）",
+        "カフェラン ランドーレ"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "上野精養軒本店 グリル",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "精養軒 グリル",
+        "グリルフクシマ",
+        "グリル フクシマ"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "レストラン ミューズ",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "ミューズ",
+        "東京都美術館 ミューズ"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "レストラン サロン",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "サロン",
+        "東京都美術館 サロン"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "カフェ アート",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "カフェアート",
+        "東京都美術館 カフェアート"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "レストラン ムーセイオン",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "ムーセイオン",
+        "国立科学博物館 レストラン"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
+    },
+    {
+      "name": "くじらカフェ",
+      "group": "seiyoken",
+      "operator": "株式会社精養軒",
+      "category": "飲食",
+      "aliases": [
+        "クジラカフェ",
+        "国立科学博物館 くじらカフェ"
+      ],
+      "source": "https://www.seiyoken.co.jp/c/?post_type=shop"
     }
   ]
 }
