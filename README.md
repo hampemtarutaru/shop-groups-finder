@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、240グループ・1645ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、241グループ・1652ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1436,3 +1436,15 @@ PRONTO、Di PUNTO、È PRONTO、和カフェ Tsumugi、エビノスパゲッテ�
 - [昼はコーヒー、夜はお酒。――サントリーとUCCが生んだPRONTO](https://groups.hampemtarutaru.com/guide/pronto.html)
 - https://news.nissyoku.co.jp/restaurant/grs-7-0027
 - https://web-repo.jp/articles/1705
+
+## 出典・更新メモ（2026-12-09 魚べい・元気寿司）
+
+Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グループ・7ブランド／業態追加。魚べい、元気寿司、千両、大阪焼肉 うま勝、京都千両、GINZA SEN-RYO、GENKI SUSHI×魚べい。現行の公式事業紹介とコンセプトストア発表に基づく。うな釜はなんばCITY店の閉店を確認、現行営業未確認のため登録保留。銚子丸は既登録の7業態を確認、変更なし。読み物候補：『回転寿司はなぜ回転をやめたのか。――元禄寿司から魚べいへ』。
+
+- https://www.genki-gdc.co.jp/company/outline/
+- https://www.genki-gdc.co.jp/company/brand/
+- https://www.genki-gdc.co.jp/ir/data/
+- https://www.genki-gdc.co.jp/news/983/
+- https://www.shinmei-holdings.co.jp/company/group-genki.html
+- https://edinetdb.jp/company/E03176/text
+- https://nambacity.com/new/27
