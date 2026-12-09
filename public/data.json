@@ -5288,6 +5288,130 @@
           "text": "3月29日、ジューサーバー京橋店閉店。"
         }
       ]
+    },
+    {
+      "id": "shinjuku-takano",
+      "name": "新宿高野・タカノフルーツパーラー",
+      "company": "株式会社新宿高野／株式会社タカノフルーツパーラー",
+      "summary": "1885年、新宿駅開業の年に初代髙野吉太郎が繭仲買・中古道具を主業、果実を副業とする商店を創業。1900年に果実専門店へ転換、1921年に縁台サービス開始、1926年フルーツパーラー設立。2026年パーラー設立100周年。果物・洋菓子販売と飲食事業を2法人で展開。千疋屋3社とは別事業者。上位資本関係は未確認。",
+      "source": "https://takano.jp/takano/company/profile/",
+      "accent": "#A77C61",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1885",
+          "text": "高野商店創業。"
+        },
+        {
+          "year": "1900",
+          "text": "果実を本業とする専門店へ。"
+        },
+        {
+          "year": "1921",
+          "text": "現本店立地に移転、縁台サービス開始。"
+        },
+        {
+          "year": "1926",
+          "text": "フルーツパーラー設立。"
+        },
+        {
+          "year": "1945",
+          "text": "空襲により本店被災、営業停止。"
+        },
+        {
+          "year": "1947",
+          "text": "果実部門から再開。"
+        },
+        {
+          "year": "2026",
+          "text": "フルーツパーラー設立100周年。"
+        }
+      ]
+    },
+    {
+      "id": "sembikiya-souhonten",
+      "name": "千疋屋総本店（日本橋）",
+      "company": "株式会社千疋屋総本店",
+      "summary": "1834年、武蔵国埼玉郡千疋村（現在の越谷市）出身の槍術師範・大島弁蔵が、地元の農作物を船で江戸へ運び果物店を創業。屋号は出身地に由来。1881年に京橋千疋屋、1894年に銀座千疋屋へ暖簾分け。歴史的系譜であり現在の親子会社関係を意味しない。日本橋本店のフルーツパーラー、Caffe di FESTA、デーメテールなどを運営。",
+      "source": "https://www.sembikiya.co.jp/touch-2",
+      "accent": "#827A50",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1834",
+          "text": "江戸で千疋屋創業。"
+        },
+        {
+          "year": "1881",
+          "text": "京橋千疋屋へ暖簾分け。"
+        },
+        {
+          "year": "1894",
+          "text": "銀座千疋屋へ暖簾分け。"
+        },
+        {
+          "year": "1914",
+          "text": "東京府駒澤村に農場開設、果実の栽培・品種改良に取り組む。"
+        }
+      ]
+    },
+    {
+      "id": "kyobashi-sembikiya",
+      "name": "京橋千疋屋",
+      "company": "株式会社京橋千疋屋",
+      "summary": "1881年、千疋屋総本店から暖簾分けされた谷治郎吉と妻キヨにより中橋千疋屋として開業。現在は別法人として果物・洋菓子販売、フルーツパーラー、レストランBiwawaを展開。千疋屋総本店・銀座千疋屋との暖簾分けの歴史と資本系列は区別する。",
+      "source": "https://www.senbikiya.co.jp/sp/company/index.html",
+      "accent": "#748B58",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1881",
+          "text": "中橋千疋屋開業。"
+        },
+        {
+          "year": "1923",
+          "text": "丸ビル千疋屋開業。"
+        },
+        {
+          "year": "1948",
+          "text": "株式会社に組織変更。"
+        },
+        {
+          "year": "2002",
+          "text": "京橋本店にレストランBiwawa開業。"
+        }
+      ]
+    },
+    {
+      "id": "ginza-sembikiya",
+      "name": "銀座千疋屋ホールディングス",
+      "company": "株式会社銀座千疋屋ホールディングス／株式会社銀座千疋屋／株式会社パティスリー銀座千疋屋ほか",
+      "summary": "1894年、千疋屋総本店の番頭・齋藤義政が暖簾分けで新橋千疋屋を開業。公式沿革では1913年国内初のフルーツパーラー開業、1923年フルーツポンチ考案。2018年にパティスリー銀座千疋屋が設立した新法人花園万頭が破産申立した旧花園万頭の事業を譲受。現在は銀座千疋屋HD傘下に銀座千疋屋、パティスリー銀座千疋屋、花園万頭、フレンズファクトリー、白鳥製パン等。製造専業法人は店舗ブランド数に含めない。総本店・京橋とは暖簾分けによる系譜を持つ別企業。",
+      "source": "https://www.ginza-sembikiya-hd.co.jp/company.html",
+      "accent": "#84945A",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1894",
+          "text": "新橋千疋屋開業。"
+        },
+        {
+          "year": "1913",
+          "text": "公式沿革による国内初のフルーツパーラー開業。"
+        },
+        {
+          "year": "1923",
+          "text": "銀座千疋屋へ改名、フルーツポンチ考案。"
+        },
+        {
+          "year": "1937",
+          "text": "株式会社銀座千疋屋設立。"
+        },
+        {
+          "year": "2018",
+          "text": "花園万頭の事業譲受。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -23873,6 +23997,168 @@
         "juicerbar"
       ],
       "source": "https://www.keihan.co.jp/corporate/company/group.html"
+    },
+    {
+      "name": "新宿高野",
+      "group": "shinjuku-takano",
+      "operator": "株式会社新宿高野",
+      "category": "専門店",
+      "aliases": [
+        "高野",
+        "タカノ",
+        "TAKANO",
+        "新宿タカノ"
+      ],
+      "source": "https://takano.jp/takano/shop/"
+    },
+    {
+      "name": "タカノフルーツパーラー",
+      "group": "shinjuku-takano",
+      "operator": "株式会社タカノフルーツパーラー",
+      "category": "飲食",
+      "aliases": [
+        "高野フルーツパーラー",
+        "タカノ",
+        "TAKANO"
+      ],
+      "source": "https://takano.jp/parlour/"
+    },
+    {
+      "name": "タカノフルーツティアラ",
+      "group": "shinjuku-takano",
+      "operator": "株式会社タカノフルーツパーラー",
+      "category": "飲食",
+      "aliases": [
+        "フルーツティアラ",
+        "高野フルーツティアラ"
+      ],
+      "source": "https://takano.jp/takano/shop/shopcat/parlour/"
+    },
+    {
+      "name": "千疋屋総本店",
+      "group": "sembikiya-souhonten",
+      "operator": "株式会社千疋屋総本店",
+      "category": "専門店",
+      "aliases": [
+        "千疋屋",
+        "せんびきや",
+        "日本橋千疋屋",
+        "千疋屋総本店 日本橋"
+      ],
+      "source": "https://www.sembikiya.co.jp/shop-list"
+    },
+    {
+      "name": "千疋屋総本店 フルーツパーラー",
+      "group": "sembikiya-souhonten",
+      "operator": "株式会社千疋屋総本店",
+      "category": "飲食",
+      "aliases": [
+        "千疋屋フルーツパーラー",
+        "日本橋千疋屋パーラー"
+      ],
+      "source": "https://www.sembikiya.co.jp/shop-list/fruits-parlour"
+    },
+    {
+      "name": "Caffe di FESTA",
+      "group": "sembikiya-souhonten",
+      "operator": "株式会社千疋屋総本店",
+      "category": "飲食",
+      "aliases": [
+        "カフェディフェスタ",
+        "カフェ ディ フェスタ"
+      ],
+      "source": "https://www.sembikiya.co.jp/shop-list/caffe-difesta"
+    },
+    {
+      "name": "デーメテール",
+      "group": "sembikiya-souhonten",
+      "operator": "株式会社千疋屋総本店",
+      "category": "飲食",
+      "aliases": [
+        "DE'METER",
+        "DE`METER",
+        "WINE&DINING DE`METER"
+      ],
+      "source": "https://www.sembikiya.co.jp/shop-list/demeter"
+    },
+    {
+      "name": "京橋千疋屋",
+      "group": "kyobashi-sembikiya",
+      "operator": "株式会社京橋千疋屋",
+      "category": "専門店",
+      "aliases": [
+        "千疋屋",
+        "せんびきや",
+        "中橋千疋屋"
+      ],
+      "source": "https://www.senbikiya.co.jp/shop_list.html"
+    },
+    {
+      "name": "京橋千疋屋 フルーツパーラー",
+      "group": "kyobashi-sembikiya",
+      "operator": "株式会社京橋千疋屋",
+      "category": "飲食",
+      "aliases": [
+        "千疋屋フルーツパーラー",
+        "京橋千疋屋パーラー"
+      ],
+      "source": "https://www.senbikiya.co.jp/shop_list.html"
+    },
+    {
+      "name": "千疋屋レストラン Biwawa",
+      "group": "kyobashi-sembikiya",
+      "operator": "株式会社京橋千疋屋",
+      "category": "飲食",
+      "aliases": [
+        "Biwawa",
+        "ビワワ"
+      ],
+      "source": "https://www.senbikiya.co.jp/biwawa.html"
+    },
+    {
+      "name": "銀座千疋屋",
+      "group": "ginza-sembikiya",
+      "operator": "株式会社銀座千疋屋",
+      "category": "専門店",
+      "aliases": [
+        "千疋屋",
+        "せんびきや",
+        "新橋千疋屋"
+      ],
+      "source": "https://ginza-sembikiya.jp/f/brand"
+    },
+    {
+      "name": "銀座千疋屋 フルーツパーラー",
+      "group": "ginza-sembikiya",
+      "operator": "株式会社銀座千疋屋",
+      "category": "飲食",
+      "aliases": [
+        "千疋屋フルーツパーラー",
+        "銀座千疋屋パーラー"
+      ],
+      "source": "https://ginza-sembikiya.jp/f/brand"
+    },
+    {
+      "name": "パティスリー銀座千疋屋",
+      "group": "ginza-sembikiya",
+      "operator": "株式会社パティスリー銀座千疋屋",
+      "category": "専門店",
+      "aliases": [
+        "銀座千疋屋パティスリー"
+      ],
+      "source": "https://pa.ginza-sembikiya.com/company.html"
+    },
+    {
+      "name": "花園万頭",
+      "group": "ginza-sembikiya",
+      "operator": "株式会社花園万頭",
+      "category": "専門店",
+      "aliases": [
+        "花園饅頭",
+        "はなぞのまんじゅう",
+        "花園萬頭"
+      ],
+      "source": "https://www.tokyo-hanaman.co.jp/f/shop"
     }
   ]
 }
