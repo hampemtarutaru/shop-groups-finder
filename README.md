@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、249グループ・1711ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、252グループ・1721ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1517,3 +1517,25 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://prtimes.jp/main/html/rd/p/000000317.000002646.html
 - https://www.sme.co.jp/company/groupcompanies/scp/
 - https://locationjapan.net/interview/robuchonasano/
+
+## 出典・更新メモ（2026-12-09 ドーナツ・駅ナカジュース）
+
+3グループ・10ブランド追加。ビッグクリエイト3業態、青木フルーツ6業態、京阪グループの株式会社カフェのジューサーバー。鳥〇食堂×タニタカフェは協業であって資本関係ではない。青木フルーツのViccaは既存店舗で販売する商品ブランドのため店舗数に含めない。ハニーズバーはJR東日本クロスステーションの概要・沿革に追加し、国内全店閉店済みにつき現役ブランド数には含めない。営業開始年はJR公式発表の2007年を採用。ジューサーバー1号店の場所は報道間に相違があるため断定しない。2026年3月の取材では京橋店閉店後も新大阪・ひらかたパークの店舗が残るが、12月現在の個別営業状況は未確認。
+
+読み物候補：『駅からジューススタンドが消えた日。――ジューサーバーとハニーズバー』／『大正のバナナ問屋から、果汁工房果琳へ。――青木フルーツの100年』。
+
+- https://jack-donuts.jp/company.html
+- https://bigcreate.recruitment.jp/message/
+- https://www.torisaku.co.jp/company
+- https://prtimes.jp/main/html/rd/p/000000071.000152670.html
+- https://aokifruit.jp/company/outline/
+- https://aokifruit.jp/company/history/
+- https://aokifruit.jp/business/
+- https://k-karin.jp/shop/
+- https://prtimes.jp/main/html/rd/p/000000022.000082978.html
+- https://www.j-cast.com/2023/08/18467220.html?p=all
+- https://travel.watch.impress.co.jp/docs/news/1526514.html
+- https://www.watch.impress.co.jp/docs/topic/2095326.html
+- https://www.keihan.co.jp/corporate/company/group.html
+- https://www.cafeco-foods.com/info/juicerbar_arigatou
+- https://www.daily.co.jp/leisure/kansai/2026/03/16/0020131640.shtml
