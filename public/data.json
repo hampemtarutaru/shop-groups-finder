@@ -82,11 +82,16 @@
       "id": "ppih",
       "name": "PPIHグループ",
       "company": "株式会社パン・パシフィック・インターナショナルホールディングス",
-      "summary": "ドン・キホーテとユニー系の総合スーパーなどを展開。",
+      "summary": "ドン・キホーテとユニー系の総合スーパーなどを展開。 2026年10月30日に民事再生を申し立てた旧日本トイザらス株式会社から玩具・ベビー用品の国内事業を承継（同年11月2日公式発表、154店舗）。事業譲渡であり旧法人の株式取得とは区別。",
       "accent": "#8A6A3F",
       "source": "https://ppih.co.jp/search/",
-      "checked": "2026-11-01",
-      "events": []
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "2026",
+          "text": "10月30日、トイザらス・ベビーザらス国内事業154店舗を承継。"
+        }
+      ]
     },
     {
       "id": "saizeriya",
@@ -423,18 +428,26 @@
       "id": "mcdonalds-japan",
       "name": "日本マクドナルドグループ",
       "company": "日本マクドナルドホールディングス株式会社",
-      "summary": "日本マクドナルド株式会社を中心とする上場企業グループ。世界のマクドナルドブランドを日本で展開し、直営・フランチャイズ両方式で営業。",
+      "summary": "日本マクドナルド株式会社を中心とする上場企業グループ。世界のマクドナルドブランドを日本で展開し、直営・フランチャイズ両方式で営業。 1971年、藤田田が創業した藤田商店と米国マクドナルドの折半出資で設立。藤田観光（旧藤田財閥系）を母体とする会社ではない。1989年に米国トイザらス社と合弁で日本トイザらスを設立した歴史を持つが、現在のトイザらス日本事業はPPIHグループ。",
       "accent": "#D6A03E",
       "source": "https://www.mcd-holdings.co.jp/company/profile/",
-      "checked": "2026-11-06",
+      "checked": "2026-12-09",
       "events": [
         {
           "year": "1971",
           "text": "銀座に日本1号店をオープン。"
         },
         {
+          "year": "1989",
+          "text": "米国トイザらス社と合弁で日本トイザらス設立。"
+        },
+        {
           "year": "2002",
           "text": "持株会社制へ移行し、日本マクドナルド株式会社を新設。"
+        },
+        {
+          "year": "2002",
+          "text": "3月、藤田田が代表取締役会長に就任。"
         }
       ]
     },
@@ -5410,6 +5423,41 @@
         {
           "year": "2018",
           "text": "花園万頭の事業譲受。"
+        }
+      ]
+    },
+    {
+      "id": "towa-food-service",
+      "name": "東和フードサービス（東和ジェイズグループ）",
+      "company": "東和フードサービス株式会社",
+      "summary": "1974年設立の東和産業から1999年に外食事業を分社。1983年ダッキーダック、ぱすたかん、1993年現在のDONAの前身、1996年銀座七丁目花椿通りに椿屋珈琲店を開業。東和産業はUNOなどのアミューズメント事業を展開する同じ東和ジェイズグループの会社。資本上の直接の親子関係は断定しない。2026年4月末にはPRONTO4店舗をFC加盟店として運営するが、ブランド本部とは区別し重複登録しない。",
+      "source": "https://www.towafood-net.co.jp/company/history/",
+      "accent": "#80704E",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1974",
+          "text": "東和産業設立、銀座にコーヒーハウス1号店。"
+        },
+        {
+          "year": "1983",
+          "text": "ダッキーダック1号店、ぱすたかん本格展開。"
+        },
+        {
+          "year": "1996",
+          "text": "銀座七丁目花椿通りに椿屋珈琲店開業。"
+        },
+        {
+          "year": "1999",
+          "text": "外食事業を分社、東和フードサービス設立。"
+        },
+        {
+          "year": "2004",
+          "text": "JASDAQ上場。"
+        },
+        {
+          "year": "2026",
+          "text": "椿屋珈琲30周年。4月末でPRONTOのFC4店を含む109店舗。"
         }
       ]
     }
@@ -24159,6 +24207,168 @@
         "花園萬頭"
       ],
       "source": "https://www.tokyo-hanaman.co.jp/f/shop"
+    },
+    {
+      "name": "椿屋珈琲",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "椿屋珈琲店",
+        "つばきやコーヒー",
+        "銀座椿屋珈琲"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "椿屋茶房",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "椿屋茶寮",
+        "銀座和館椿屋茶房"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "椿屋カフェ",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "つばきやカフェ"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "茶寮SiKi TSUBAKIYA",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "茶寮SIKI",
+        "茶寮Siki 椿屋珈琲"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "TSUBAKIYA",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "TSUBAKIYA Jiyugaoka"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "ツバキcafe",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "ツバキカフェ"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "ケーキ・焙煎珈琲 椿屋珈琲",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "専門店",
+      "aliases": [
+        "椿屋珈琲 物販"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "ダッキーダック",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "Ducky Duck",
+        "ダッキーダックキッチン"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "EggEggキッチン",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "エッグエッグキッチン"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "Cheese Egg Garden",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "CheeseEggGarden",
+        "チーズエッグガーデン"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "イタリアンダイニングDONA",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "ドナ",
+        "DONA",
+        "スパゲッティ屋ダッキーダック"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "ぱすたかん",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "パスタ館",
+        "パスタカン"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "こてがえし",
+      "group": "towa-food-service",
+      "operator": "東和フードサービス株式会社",
+      "category": "飲食",
+      "aliases": [
+        "築地もんじゃ こてがえし"
+      ],
+      "source": "https://edinetdb.jp/company/E03436/text?fy=2026"
+    },
+    {
+      "name": "トイザらス",
+      "group": "ppih",
+      "operator": "株式会社オペレーションシェアードサービス（事業譲受主体）",
+      "category": "専門店",
+      "aliases": [
+        "トイザラス",
+        "Toys R Us",
+        "Toys“R”Us"
+      ],
+      "source": "https://ppih.co.jp/news/pdf/news_261102_1000.pdf"
+    },
+    {
+      "name": "ベビーザらス",
+      "group": "ppih",
+      "operator": "株式会社オペレーションシェアードサービス（事業譲受主体）",
+      "category": "専門店",
+      "aliases": [
+        "ベビーザラス",
+        "Babies R Us"
+      ],
+      "source": "https://ppih.co.jp/news/pdf/news_261102_1000.pdf"
     }
   ]
 }
