@@ -4630,14 +4630,18 @@
       "id": "jr-east-cross-station",
       "name": "JR東日本クロスステーション（JR東日本グループ）",
       "company": "株式会社JR東日本クロスステーション",
-      "summary": "JR東日本（東日本旅客鉄道株式会社）100％出資。2021年4月1日にJR東日本リテールネット・JR東日本フーズ・JR東日本ウォータービジネス・鉄道会館の4社が統合。駅構内のコンビニ、飲食、駅弁、専門店、自販機、エキュート・グランスタなど商業施設を展開。ベックスコーヒーショップは1995年にJR大宮駅で1号店開業。2023年11月22日にハンバーガー店Becker's（ベッカーズ）はブランド終了し、現役のBECK'Sとは別。JR東日本ホテルズなどは同じJR東日本系列だが別運営会社。公式ブランド一覧には他社ブランドの加盟・提携運営店舗も含まれるため、全国の同名店や商業施設内のテナントが同社傘下とは限らない。 飲食事業は旧日本食堂の流れも引き継ぎ、トレインレストラン日本食堂と東京駅のSTATION RESTAURANT THE CENTRALなどを展開する。",
+      "summary": "JR東日本（東日本旅客鉄道株式会社）100％出資。2021年4月1日にJR東日本リテールネット・JR東日本フーズ・JR東日本ウォータービジネス・鉄道会館の4社が統合。駅構内のコンビニ、飲食、駅弁、専門店、自販機、エキュート・グランスタなど商業施設を展開。ベックスコーヒーショップは1995年にJR大宮駅で1号店開業。2023年11月22日にハンバーガー店Becker's（ベッカーズ）はブランド終了し、現役のBECK'Sとは別。JR東日本ホテルズなどは同じJR東日本系列だが別運営会社。公式ブランド一覧には他社ブランドの加盟・提携運営店舗も含まれるため、全国の同名店や商業施設内のテナントが同社傘下とは限らない。 飲食事業は旧日本食堂の流れも引き継ぎ、トレインレストラン日本食堂と東京駅のSTATION RESTAURANT THE CENTRALなどを展開する。 旧ジューススタンドHONEY'S BAR（ハニーズバー）は2007年営業開始、2023年8月31日国内全店閉店。京阪系ジューサーバーのFCから独自ブランドへ転換した経緯が報じられている。閉店済みのため現役ブランドには含めない。",
       "accent": "#397A50",
       "source": "https://www.jr-cross.co.jp/corp/",
-      "checked": "2026-12-02",
+      "checked": "2026-12-09",
       "events": [
         {
           "year": "1995",
           "text": "JR大宮駅にベックスコーヒーショップ1号店が開業。"
+        },
+        {
+          "year": "2007",
+          "text": "7月、ハニーズバーの営業開始（JR東日本クロスステーション公式沿革）。"
         },
         {
           "year": "2021",
@@ -4646,6 +4650,10 @@
         {
           "year": "2023",
           "text": "11月22日、ハンバーガー業態Becker's（ベッカーズ）がブランド終了。"
+        },
+        {
+          "year": "2023",
+          "text": "8月31日、ハニーズバー国内全店舗閉店。"
         }
       ]
     },
@@ -5189,6 +5197,95 @@
         {
           "year": "2018",
           "text": "ロブション氏死去、日本での事業継続を発表。"
+        }
+      ]
+    },
+    {
+      "id": "big-create",
+      "name": "ビッグクリエイト（ジャック イン ザ ドーナツ・鳥さく）",
+      "company": "ビッグクリエイト株式会社",
+      "summary": "2011年創業の日本発ドーナツチェーン。世界各国のドーナツを扱い、屋号はびっくり箱（JACK IN THE BOX）に由来。創業者は以前米乃家でFCチェーンを拡大した経験を持つ。鳥さく、鳥〇食堂×タニタカフェも展開。タニタカフェとの関係はコラボレーションであり資本関係とは区別。上位資本関係は確認できていない。",
+      "accent": "#D88B55",
+      "source": "https://jack-donuts.jp/company.html",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "2011",
+          "text": "ビッグクリエイト設立、JACK IN THE DONUTS開業。"
+        },
+        {
+          "year": "2025",
+          "text": "11月5日、阪神梅田本店に新デザイン第1号店開業。"
+        },
+        {
+          "year": "2026",
+          "text": "12月1日、鳥〇食堂×タニタカフェが中国地方に初進出。"
+        }
+      ]
+    },
+    {
+      "id": "aoki-fruit",
+      "name": "青木フルーツ（果汁工房果琳・フルーツピークス）",
+      "company": "青木フルーツ株式会社",
+      "summary": "1924年、福島県郡山市でバナナ加工卸売業の青木商店として創業。2002年に卸売中心から小売・飲食へ転換し、フルーツバーAOKIを開業。果汁工房果琳、V2&M、Wonder Fruits、フルーツピークス、フルーツショップ青木を展開。2023年青木フルーツHDと青木商店が合併し、2025年3月に青木フルーツへ改称。Viccaは既存店や通販で販売するジュース商品ブランドであり店舗ブランド数には含めない。",
+      "accent": "#90A45D",
+      "source": "https://aokifruit.jp/company/outline/",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "1924",
+          "text": "バナナ加工卸売業として創業。"
+        },
+        {
+          "year": "1950",
+          "text": "法人設立。"
+        },
+        {
+          "year": "2002",
+          "text": "小売・飲食へ業態転換、フルーツバーAOKI開業。"
+        },
+        {
+          "year": "2004",
+          "text": "フルーツタルト＆カフェ事業開始。"
+        },
+        {
+          "year": "2010",
+          "text": "果汁工房果琳1号店開業。"
+        },
+        {
+          "year": "2024",
+          "text": "創業100周年。"
+        },
+        {
+          "year": "2025",
+          "text": "青木フルーツ株式会社に改称。"
+        }
+      ]
+    },
+    {
+      "id": "keihan-cafe",
+      "name": "京阪グループ（株式会社カフェ・ジューサーバー）",
+      "company": "株式会社カフェ（京阪グループ）",
+      "summary": "京阪グループの飲食事業会社。2016年京阪グループ参入、2022年1月に京阪レストランの飲食事業を承継。ジューサーバーは2000年に京阪の駅構内で生まれたジューススタンド。JR東日本系のハニーズバーの源流とされるが現在は別系列。2026年3月29日に京橋店閉店。同年3月の運営会社取材では新大阪駅、ひらかたパークの2店が営業。現在の個別店舗営業状況は未確認。京阪グループ全体ではなく当該飲食事業のみ登録。",
+      "accent": "#6C8C78",
+      "source": "https://www.keihan.co.jp/corporate/company/group.html",
+      "checked": "2026-12-09",
+      "events": [
+        {
+          "year": "2000",
+          "text": "京阪の駅構内にジューサーバー誕生。"
+        },
+        {
+          "year": "2016",
+          "text": "株式会社カフェが京阪グループ入り。"
+        },
+        {
+          "year": "2022",
+          "text": "京阪レストランの飲食事業を承継。"
+        },
+        {
+          "year": "2026",
+          "text": "3月29日、ジューサーバー京橋店閉店。"
         }
       ]
     }
@@ -23665,6 +23762,117 @@
         "ステーショングリル"
       ],
       "source": "https://www.four-seeds.co.jp/brand/index.html"
+    },
+    {
+      "name": "JACK IN THE DONUTS",
+      "group": "big-create",
+      "operator": "ビッグクリエイト株式会社（直営・FC本部）",
+      "category": "専門店",
+      "aliases": [
+        "ジャック イン ザ ドーナツ",
+        "ジャックインザドーナツ"
+      ],
+      "source": "https://jack-donuts.jp/company.html"
+    },
+    {
+      "name": "鳥さく",
+      "group": "big-create",
+      "operator": "ビッグクリエイト株式会社（直営・FC本部）",
+      "category": "飲食",
+      "aliases": [
+        "とりさく",
+        "鳥サク"
+      ],
+      "source": "https://www.torisaku.co.jp/company"
+    },
+    {
+      "name": "鳥〇食堂×タニタカフェ",
+      "group": "big-create",
+      "operator": "ビッグクリエイト株式会社（タニタカフェとの協業）",
+      "category": "飲食",
+      "aliases": [
+        "鳥○食堂",
+        "鳥丸食堂",
+        "鳥〇食堂",
+        "とりまる食堂"
+      ],
+      "source": "https://prtimes.jp/main/html/rd/p/000000071.000152670.html"
+    },
+    {
+      "name": "果汁工房果琳",
+      "group": "aoki-fruit",
+      "operator": "青木フルーツ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "果琳",
+        "かりん",
+        "果汁工房 果琳"
+      ],
+      "source": "https://aokifruit.jp/company/outline/"
+    },
+    {
+      "name": "フルーツバーAOKI",
+      "group": "aoki-fruit",
+      "operator": "青木フルーツ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "フルーツバー青木",
+        "Fruits Bar AOKI"
+      ],
+      "source": "https://aokifruit.jp/company/outline/"
+    },
+    {
+      "name": "V2&M",
+      "group": "aoki-fruit",
+      "operator": "青木フルーツ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "V2＆M"
+      ],
+      "source": "https://aokifruit.jp/company/outline/"
+    },
+    {
+      "name": "Wonder Fruits",
+      "group": "aoki-fruit",
+      "operator": "青木フルーツ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "ワンダーフルーツ"
+      ],
+      "source": "https://aokifruit.jp/company/outline/"
+    },
+    {
+      "name": "フルーツピークス",
+      "group": "aoki-fruit",
+      "operator": "青木フルーツ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "fruits peaks",
+        "fruitspeaks"
+      ],
+      "source": "https://aokifruit.jp/company/outline/"
+    },
+    {
+      "name": "フルーツショップ青木",
+      "group": "aoki-fruit",
+      "operator": "青木フルーツ株式会社",
+      "category": "専門店",
+      "aliases": [
+        "フルーツショップAOKI",
+        "青木フルーツ"
+      ],
+      "source": "https://aokifruit.jp/company/outline/"
+    },
+    {
+      "name": "ジューサーバー",
+      "group": "keihan-cafe",
+      "operator": "株式会社カフェ（京阪グループ）",
+      "category": "飲食",
+      "aliases": [
+        "JUICER BAR",
+        "juicerbar"
+      ],
+      "source": "https://www.keihan.co.jp/corporate/company/group.html"
     }
   ]
 }
