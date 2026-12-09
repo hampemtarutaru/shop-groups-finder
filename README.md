@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、248グループ・1671ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-09現在、249グループ・1711ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1502,3 +1502,18 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://www.jpx.co.jp/news/1023/20230427-11.html
 - https://www2.jpx.co.jp/disc/97340/140120230309528037.pdf （2023年3月10日開示、1–2ページ画像確認）
 - https://www.plenus.co.jp/kome-academy/roots/spread.html/1000
+
+## 出典・更新メモ（2026-12-09 フォーシーズ・ジョエル・ロブション）
+
+1グループ・40ブランド／業態追加。公式ブランド一覧および採用情報から国内の主要飲食業態を抜粋。ロブションの日本事業、ピザーラ、柿家すし、クア・アイナ、串かつでんがな、TO THE HERBS、宮武讃岐うどん、ソバキチ、寅福、銀座天あさ、天青等。ロブションの世界のブランド所有権・各国運営法人と日本の店舗事業は区別。ソニー・クリエイティブプロダクツとのライセンス事業上の関係は親子会社関係ではない。宮武讃岐製麺所との提携は資本関係と区別。地域別店舗、婚礼・ケータリング事業、衛生用品JAMES MARTINは今回の飲食店舗ブランド集計に含めない。個別のFC・グループ内運営法人は未確認の場合あり。全業態の網羅ではない。
+
+読み物候補：『E.T.から三つ星へ。――ピザーラとジョエル・ロブションをつなぐ物語』。映画E.T.の宅配ピザ、ゴジラ由来の屋号、レンタルビデオ店から宅配ピザへ、2003年ロブションとの共同事業を軸に、両者の出会いの経緯は追加取材資料を確認する。
+
+- https://www.four-seeds.co.jp/corporate/
+- https://www.four-seeds.co.jp/brand/index.html
+- https://www.four-seeds.co.jp/brand/pizzala
+- https://www.four-seeds.co.jp/brand/robuchon
+- https://job.persona-ats.com/ja/four-seeds
+- https://prtimes.jp/main/html/rd/p/000000317.000002646.html
+- https://www.sme.co.jp/company/groupcompanies/scp/
+- https://locationjapan.net/interview/robuchonasano/
