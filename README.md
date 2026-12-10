@@ -1474,7 +1474,7 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 
 2グループ・6ブランドを追加。プレナスのほっともっと、やよい軒、MKレストラン、KAYAVA.、海外新ブランドSATSUKI、ハークスレイHDのほっかほっか亭。2008年5月15日の分裂は歴史上のFC契約離脱とし、現在の資本系列とは区別。2026年7月のハークスレイHD改称を反映。SATSUKIはフィリピンでの新業態として登録、現地法人未確認。稲葉ピーナツ等の食品商品は店舗ブランド数に含めない。味工房スイセンは2026年8月にTKPへ残余株式譲渡済み。
 
-読み物候補：『一夜にして二千店の看板が変わった日。――ほっかほっか亭とほっともっとの分裂』／『明治の西洋料理店から、現代の定食屋へ。――やよい軒の名前の物語』。分裂記事では商標権訴訟とFC契約をめぐる損害賠償訴訟を区別し、双方の資料と判決を確認する。
+読み物第04回：『一夜にして二千店の看板が変わった日。――ほっかほっか亭とほっともっとの分裂』。未着手候補：『明治の西洋料理店から、現代の定食屋へ。――やよい軒の名前の物語』。分裂記事では商標権訴訟とFC契約をめぐる損害賠償訴訟を区別し、双方の資料と判決を確認する。
 
 - https://www.plenus.co.jp/company/history.html
 - https://www.plenus.co.jp/company/roots.html
@@ -1578,3 +1578,20 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://www.tdb.co.jp/report/bankruptcy/flash/5265/
 - https://ppih.co.jp/news/pdf/news_261102_1000.pdf （2026年11月2日、1ページ目画像確認）
 - https://netshop.impress.co.jp/n/2026/10/02/16816
+
+## 運営方針追記（2026-12-10）
+
+専用スレッドで自由勤務。創業者の店名・読み物リクエストに都度対応し、担当班からの自主的な調査・登録・題材提案も歓迎。件数・更新頻度のノルマなし。会話・実行可能な勤務中の自主提案として扱い、会話外での自動実行を意味しない。
+
+### 看板の向こう側 第04回（2026-12-10）
+
+- [一夜にして二千店の看板が変わった日。――ほっかほっか亭とほっともっとの分裂](https://groups.hampemtarutaru.com/guide/hotto-motto.html)
+- 商標事件は判決本文確認・画像取得不可、契約事件は判例解説と2014年4月1日プレナス開示資料（画像確認済み）。両事件を区別。
+- https://www.hokkahokka-tei.jp/50th
+- https://www.plenus.co.jp/company/history.html
+- https://www.hurxley.co.jp/company/history/
+- https://hakata.keizai.biz/headline/65/
+- https://toyokeizai.net/articles/-/37?display=b
+- https://www.courts.go.jp/app/files/hanrei_jp/343/036343_hanrei.pdf
+- https://www.thomsonreuters.co.jp/ja/westlaw-japan/column-law/2014/140519/
+- https://f.irbank.net/pdf/20140401/140120140401031800.pdf
