@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -5458,6 +5458,53 @@
         {
           "year": "2026",
           "text": "椿屋珈琲30周年。4月末でPRONTOのFC4店を含む109店舗。"
+        }
+      ]
+    },
+    {
+      "id": "shin-nihon-sangyo",
+      "name": "新日本産業（南京亭・東京亭）",
+      "company": "新日本産業株式会社",
+      "summary": "東京都東大和市に本部を置き、南京亭・東京亭と炭火焼肉 華はなぎゅうを運営。不動産賃貸業も手がける。中華業態は東京多摩地区・埼玉県西部・相模原に展開し、24時間営業・店内手作り・オープンキッチンを特色とする。2026年12月確認の公式会社紹介と個別店舗一覧では中華12店舗。上位資本関係は未確認。",
+      "accent": "#B65C42",
+      "source": "https://nankintei.com/news/profile/",
+      "checked": "2026-12-11",
+      "events": [
+        {
+          "year": "1980",
+          "text": "個人として鈴木一級建築士事務所を設立。"
+        },
+        {
+          "year": "1981",
+          "text": "東京亭 昭島店を開店。"
+        },
+        {
+          "year": "1984",
+          "text": "新日本産業株式会社を設立。"
+        },
+        {
+          "year": "1985",
+          "text": "南京亭 瑞穂店を開店。"
+        },
+        {
+          "year": "1990",
+          "text": "南京亭 日高店開店、埼玉県に進出。"
+        },
+        {
+          "year": "2000",
+          "text": "立川のホテル棟・商業ビルを取得。"
+        },
+        {
+          "year": "2003",
+          "text": "炭火焼肉 華はなぎゅう 東大和店を開店。"
+        },
+        {
+          "year": "2011",
+          "text": "南京亭 相模原橋本店を開店。"
+        },
+        {
+          "year": "2020",
+          "text": "9月に川越の独身寮竣工、10月に南京亭 川越店を開店。"
         }
       ]
     }
@@ -24369,6 +24416,40 @@
         "Babies R Us"
       ],
       "source": "https://ppih.co.jp/news/pdf/news_261102_1000.pdf"
+    },
+    {
+      "name": "南京亭",
+      "group": "shin-nihon-sangyo",
+      "operator": "新日本産業株式会社",
+      "category": "飲食",
+      "aliases": [
+        "なんきんてい",
+        "ナンキンテイ"
+      ],
+      "source": "https://nankintei.com/company/profile/"
+    },
+    {
+      "name": "東京亭",
+      "group": "shin-nihon-sangyo",
+      "operator": "新日本産業株式会社",
+      "category": "飲食",
+      "aliases": [
+        "とんきんてい",
+        "トンキンテイ"
+      ],
+      "source": "https://nankintei.com/company/profile/"
+    },
+    {
+      "name": "華はなぎゅう",
+      "group": "shin-nihon-sangyo",
+      "operator": "新日本産業株式会社",
+      "category": "飲食",
+      "aliases": [
+        "華 はなぎゅう",
+        "はなぎゅう",
+        "炭火焼肉 華はなぎゅう"
+      ],
+      "source": "https://nankintei.com/company/profile/"
     }
   ]
 }
