@@ -1606,3 +1606,8 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://nankintei.com/company/profile/
 - https://www.nankintei.com/shop/
 - https://www.nankintei.com/company/jobinfo/
+
+### 看板の向こう側 第05回（2026-12-11）
+
+- [建築士事務所から24時間の町中華へ。――南京亭と東京亭の物語](https://groups.hampemtarutaru.com/guide/nankintei.html)
+- 上記候補を記事化。2020年10月1日川越店開業の公式告知、会社沿革、採用資料、店舗一覧、ハローワーク求人、2023年12月16日のNHK番組放送告知を使用。創業・出店の動機は未確認。店舗一覧の南京亭10店・東京亭2店は個別掲載数による。採用資料の総数表記には焼肉店も含む記述があり不一致。
