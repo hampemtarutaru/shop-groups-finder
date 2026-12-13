@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -2546,12 +2546,12 @@
     },
     {
       "id": "tokyu-dept",
-      "name": "東急グループ（東急百貨店・109）",
+      "name": "東急グループ（百貨店・109・しぶそば）",
       "company": "東急株式会社／株式会社東急百貨店",
-      "summary": "東急百貨店のほか、商業施設SHIBUYA109や東急ストア等も広い東急グループの仲間。2025年8月に百貨店運営事業を東急100％出資の新会社へ承継し、商業施設運営事業を再編。『東急百貨店』と『東武百貨店』は名前が似ているが別系列。",
+      "summary": "東急百貨店のほか、商業施設SHIBUYA109や東急ストア等も広い東急グループの仲間。2025年8月に百貨店運営事業を東急100％出資の新会社へ承継し、商業施設運営事業を再編。『東急百貨店』と『東武百貨店』は名前が似ているが別系列。 東急グルメフロントが駅そば「しぶそば」などの独自業態や加盟・ライセンス店舗を運営。東急ホテルズは別項目として掲載。",
       "accent": "#8B6495",
-      "source": "https://www.tokyu.co.jp/company/news/detail/56006.html",
-      "checked": "2026-11-08",
+      "source": "https://www.tokyu-gf.com/companyprofile",
+      "checked": "2026-12-13",
       "events": [
         {
           "year": "1934",
@@ -2580,12 +2580,12 @@
     },
     {
       "id": "odakyu-dept",
-      "name": "小田急グループ（小田急百貨店・OX）",
+      "name": "小田急グループ（百貨店・OX・箱根そば）",
       "company": "小田急電鉄株式会社",
-      "summary": "『小田急百貨店』は小田急電鉄が100％出資する百貨店会社。小田急グループには食品スーパーを展開する小田急商事なども属する。百貨店と電鉄が直結しているグループ。",
+      "summary": "『小田急百貨店』は小田急電鉄が100％出資する百貨店会社。小田急グループには食品スーパーを展開する小田急商事なども属する。百貨店と電鉄が直結しているグループ。 小田急電鉄100％出資の小田急レストランシステムが箱根そば等を展開。スターバックスの一部をライセンス運営するが、スターバックス本部の資本系列とは別。箱根そばにはFC店舗もある。",
       "accent": "#5877A4",
-      "source": "https://www.odakyu.jp/company/group/",
-      "checked": "2026-11-08",
+      "source": "https://www.odakyu-restaurant.jp/company/about.html",
+      "checked": "2026-12-13",
       "events": [
         {
           "year": "1961",
@@ -2595,12 +2595,12 @@
     },
     {
       "id": "keio-dept",
-      "name": "京王グループ（京王百貨店）",
+      "name": "京王グループ（百貨店・レストラン京王）",
       "company": "京王電鉄株式会社",
-      "summary": "京王百貨店は京王電鉄100％出資の百貨店会社。新宿店・聖蹟桜ヶ丘店等を展開し、駅ビルやショッピングセンターへの小型出店も行う。百貨店会社と電鉄の親子関係が公式の会社概要で明示されている。",
+      "summary": "京王百貨店は京王電鉄100％出資の百貨店会社。新宿店・聖蹟桜ヶ丘店等を展開し、駅ビルやショッピングセンターへの小型出店も行う。百貨店会社と電鉄の親子関係が公式の会社概要で明示されている。 京王電鉄100％出資のレストラン京王はカレーショップC&C、高幡そば、万葉そば、たまの里を運営。1968年に京王ストア食堂部がC&Cを始め、1976年に飲食部門を分社化。京王ホテル事業は別項目として掲載。",
       "accent": "#6A81A1",
-      "source": "https://www.keionet.com/corp/company/outline.html",
-      "checked": "2026-11-08",
+      "source": "https://www.res-keio.co.jp/about/index.html",
+      "checked": "2026-12-13",
       "events": [
         {
           "year": "1961",
@@ -5505,6 +5505,54 @@
         {
           "year": "2020",
           "text": "9月に川越の独身寮竣工、10月に南京亭 川越店を開店。"
+        }
+      ]
+    },
+    {
+      "id": "daitan",
+      "name": "ダイタングループ（名代 富士そば）",
+      "company": "ダイタンフード株式会社／ダイタングループ各社",
+      "summary": "名代 富士そばを首都圏で展開。店舗の管理会社はダイタン企画・食品・イート・ミール・キッチン・ディッシュなど複数法人に分かれる。ダイタン商事は購買管理。2025年の公式紹介では10〜12店舗単位の分社経営を特色としている。鉄道会社系ではなく、各法人間の詳細な持株関係は未確認。創業者の丹道夫は作詞家・丹まさととしても活動。",
+      "source": "https://www.fujisoba.co.jp/company/",
+      "accent": "#A05D45",
+      "checked": "2026-12-13",
+      "events": [
+        {
+          "year": "1966",
+          "text": "前身の立ち食いそば店「そば清」を展開。"
+        },
+        {
+          "year": "1972",
+          "text": "ダイタンフード株式会社設立。"
+        },
+        {
+          "year": "1997",
+          "text": "丹道夫が作詞家としてプロデビュー。"
+        }
+      ]
+    },
+    {
+      "id": "keikyu",
+      "name": "京急グループ（京急ロイヤルフーズ）",
+      "company": "京浜急行電鉄株式会社／京急ロイヤルフーズ株式会社",
+      "summary": "京急グループの飲食事業会社・京急ロイヤルフーズが駅そば「えきめんや」などを運営。タリーズコーヒー、ケンタッキーフライドチキン、ヴィ・ド・フランスなどの加盟店舗も運営するが、全国の当該ブランドを京急系列とはしない。",
+      "source": "https://www.keikyu.co.jp/company/group/leisureservice_detail.html",
+      "accent": "#B64E50",
+      "checked": "2026-12-13",
+      "events": []
+    },
+    {
+      "id": "tokyo-metro",
+      "name": "東京メトログループ（メトロプロパティーズ）",
+      "company": "東京地下鉄株式会社／株式会社メトロプロパティーズ",
+      "summary": "東京メトロ100％出資のメトロプロパティーズが駅構内・駅周辺の商業施設管理や飲食事業を担い、そば処めとろ庵を展開。商業施設のテナントすべてが東京メトロ系列という意味ではない。",
+      "source": "https://www.metro-pro.jp/corporate/outline/",
+      "accent": "#3986A5",
+      "checked": "2026-12-13",
+      "events": [
+        {
+          "year": "2006",
+          "text": "メトロプロパティーズ設立。"
         }
       ]
     }
@@ -24450,6 +24498,205 @@
         "炭火焼肉 華はなぎゅう"
       ],
       "source": "https://nankintei.com/company/profile/"
+    },
+    {
+      "name": "名代 富士そば",
+      "group": "daitan",
+      "operator": "ダイタングループ各店舗管理法人",
+      "category": "飲食",
+      "aliases": [
+        "富士そば",
+        "富士蕎麦",
+        "ふじそば",
+        "名代富士そば"
+      ],
+      "source": "https://www.fujisoba.co.jp/company/"
+    },
+    {
+      "name": "箱根そば",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム（FC店舗あり）",
+      "category": "飲食",
+      "aliases": [
+        "はこねそば",
+        "箱そば"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "箱根そば本陣",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [
+        "箱根そば 本陣"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "オールライト 箱根そば",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [
+        "オールライト箱根そば"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/news/detail.html?dispmid=653&itemid=863"
+    },
+    {
+      "name": "つゞらお",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [
+        "つづらお"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "とんかつ工房",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "いまがわ食堂",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "フォレスティカフェ",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [
+        "FORESTY cafe"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "フォレスティコーヒー",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [
+        "FORESTY COFFEE"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "H.Q CAFE",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [
+        "HQ CAFE"
+      ],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "ビナキッチン",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "おだむすび",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "オアシスステーション",
+      "group": "odakyu-dept",
+      "operator": "株式会社小田急レストランシステム",
+      "category": "専門店",
+      "aliases": [],
+      "source": "https://www.odakyu-restaurant.jp/shop/"
+    },
+    {
+      "name": "しぶそば",
+      "group": "tokyu-dept",
+      "operator": "株式会社東急グルメフロント",
+      "category": "飲食",
+      "aliases": [
+        "渋そば",
+        "本家しぶそば"
+      ],
+      "source": "https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/"
+    },
+    {
+      "name": "えきめんや",
+      "group": "keikyu",
+      "operator": "京急ロイヤルフーズ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "そば処えきめんや"
+      ],
+      "source": "https://www.keikyu-royalfoods.co.jp/stores/ekimenya/"
+    },
+    {
+      "name": "そば処めとろ庵",
+      "group": "tokyo-metro",
+      "operator": "株式会社メトロプロパティーズ",
+      "category": "飲食",
+      "aliases": [
+        "めとろ庵",
+        "メトロ庵"
+      ],
+      "source": "https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/"
+    },
+    {
+      "name": "高幡そば",
+      "group": "keio-dept",
+      "operator": "株式会社レストラン京王",
+      "category": "飲食",
+      "aliases": [
+        "たかはたそば"
+      ],
+      "source": "https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/"
+    },
+    {
+      "name": "万葉そば",
+      "group": "keio-dept",
+      "operator": "株式会社レストラン京王",
+      "category": "飲食",
+      "aliases": [
+        "まんようそば",
+        "MANYO-SOBA"
+      ],
+      "source": "https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/"
+    },
+    {
+      "name": "たまの里",
+      "group": "keio-dept",
+      "operator": "株式会社レストラン京王",
+      "category": "居酒屋",
+      "aliases": [
+        "蕎麦と酒場 たまの里"
+      ],
+      "source": "https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/"
+    },
+    {
+      "name": "カレーショップC&C",
+      "group": "keio-dept",
+      "operator": "株式会社レストラン京王",
+      "category": "飲食",
+      "aliases": [
+        "C&C",
+        "Ｃ＆Ｃ",
+        "カレーショップ C&C"
+      ],
+      "source": "https://www.res-keio.co.jp/about/index.html"
     }
   ]
 }
