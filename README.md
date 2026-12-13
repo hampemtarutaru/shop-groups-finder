@@ -1375,7 +1375,7 @@ Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflare�
 ### 『看板の向こう側』候補メモ（未着手・順序未定）
 
 - 赤門・凱旋門：かつての常連客のはがきに応えて生まれた屋号と、千葉・埼玉の運営会社の分岐。創業者から候補化の依頼あり。埼玉側公式沿革 https://www.gaisenmon.com/company.html を起点に検証する。
-- グルメ杵屋・水間鉄道：うどん店の会社が経営危機にあった地域鉄道を支援した経緯。今回の調査で見つけた候補。掲載時期・執筆は未決定。
+- グルメ杵屋・水間鉄道：2026-12-13、第07回として記事化済み（[記事](https://groups.hampemtarutaru.com/guide/kineya-mizuma.html)）。
 
 
 ## 出典・更新メモ（2026-12-06 サッポロライオン）
@@ -1636,3 +1636,8 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://www.metro-pro.jp/corporate/outline/
 - https://www.res-keio.co.jp/about/index.html
 - https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/
+
+### 看板の向こう側 第07回（2026-12-13）
+
+- [うどん屋はなぜ鉄道会社を救ったのか。――グルメ杵屋と水間鉄道の物語](https://groups.hampemtarutaru.com/guide/kineya-mizuma.html)
+- 12月6日の既存候補を記事化。創業者の米屋・米国視察・駅ビル出店、戦時中の貝塚への疎開と水間鉄道再建の動機、設備更新、開業100周年、2026年3月期運輸事業の損益を確認。PDF資料2点（2023年3月の会社資料2ページ目、2014年地域鉄道フォーラム記録5ページ）画像確認済み。申請当日報道の負債140億円と後年資料258億円の差異は注記。店舗登録数変更なし。
