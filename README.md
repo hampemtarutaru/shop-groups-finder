@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-11現在、258グループ・1753ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-13現在、261グループ・1773ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1616,3 +1616,23 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 
 - [社歌がオリコン9位になった日。――西原商会とクレイジーケンバンドの世界](https://groups.hampemtarutaru.com/guide/nishihara-shokai.html)
 - 姉妹企画『世界の内訳』からの持ち込み題材。西原商会・CKB・RHYMESTER公式資料、横浜中華街の横山剣本人インタビュー、レコード会社資料、デイリースポーツ、ブレーン公開部分を照合。2014年の原曲、2019年のラップ版依頼、2022年のリリースとチャート、サンライズのMV、2023年アルバム収録。歌詞転載なし。食品卸主体のため店舗ブランド登録数変更なし。個々の動機や収益効果を推測で断定しない。
+
+## 出典・更新メモ（2026-12-13 富士そば・鉄道系駅そば）
+
+3グループ・20ブランド／業態追加。ダイタングループ、京急、東京メトロを新設し、既存の小田急・東急・京王の百貨店系グループ項目を飲食事業まで拡張（ID維持）。JR東日本クロスステーションのいろり庵きらく、そばいちは既登録。富士そばは複数店舗管理法人で運営、個別の持株関係は未確認。小田急レストランシステムは12業態を登録し、箱根そばのFC店舗は本部直営と区別。オールライト箱根そばは量控えめ・価格を抑えた新業態。スターバックスの小田急ライセンス店舗、他社FC等は本部ブランドと重複登録しない。京王のC&Cは1968年京王ストア食堂部に始まる。2026年10月発表の鉄道系駅そば運営6社・183店舗の合同企画は協業であり資本関係ではない。鉄道会社の全業態調査・既存ホテル系グループの統合は今回は行わない。今後も駅そば等の具体的な店名から順次拡張。
+
+読み物候補：『そば屋の看板の下で、会社同士が競争する。――富士そばの分社経営と作詞家の創業者』／『ライバル鉄道会社が、そばで手を組んだ。――関東の駅そば文化』／『駅のカレー屋から始まった飲食会社。――京王ストアとC&C』。
+
+- https://www.fujisoba.co.jp/company/
+- https://www.fujisoba.co.jp/shop/
+- https://fujisoba.co.jp/company/president/
+- https://fujisoba.co.jp/news/entry/entry002060.html
+- https://www.odakyu-restaurant.jp/company/about.html
+- https://www.odakyu-restaurant.jp/shop/
+- https://www.odakyu-restaurant.jp/news/detail.html?dispmid=653&itemid=863
+- https://www.tokyu-gf.com/companyprofile
+- https://www.keikyu.co.jp/company/group/leisureservice_detail.html
+- https://www.keikyu-royalfoods.co.jp/stores/ekimenya/
+- https://www.metro-pro.jp/corporate/outline/
+- https://www.res-keio.co.jp/about/index.html
+- https://www.tokyu.co.jp/area/shibuya/article/arti-01M3X6MYEZ5Q8EXX5X87VSM04R/
