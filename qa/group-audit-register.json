@@ -5,9 +5,9 @@
   "source_file": "public/data.json",
   "created_at": "2026-11-16",
   "baseline": {
-    "groups": 217,
-    "brands": 1413,
-    "as_of": "2026-11-23"
+    "groups": 261,
+    "brands": 1773,
+    "as_of": "2026-12-13"
   },
   "policy": {
     "cycle": "6か月で全件巡回",
@@ -40,8 +40,8 @@
       {
         "month": 1,
         "start": "2026-12-09",
-        "group_count": 37,
-        "planned_brand_count": 236,
+        "group_count": 45,
+        "planned_brand_count": 295,
         "group_ids": [
           "aeon",
           "anrakutei",
@@ -79,14 +79,22 @@
           "ginza-aster",
           "newotani-hotels",
           "imahan-bekkan",
-          "sapporo-kani-honke"
+          "sapporo-kani-honke",
+          "towa-food-service",
+          "rikyu",
+          "genki-gdc",
+          "plenus",
+          "sembikiya-souhonten",
+          "four-seasons",
+          "keihan-cafe",
+          "mochimochi-dream"
         ]
       },
       {
         "month": 2,
         "start": "2027-01-13",
-        "group_count": 36,
-        "planned_brand_count": 235,
+        "group_count": 42,
+        "planned_brand_count": 296,
         "group_ids": [
           "albis-pending",
           "bronco-billy",
@@ -123,14 +131,20 @@
           "rihga-royal-hotels",
           "nangokusyuka",
           "jojoen",
-          "sisen-hanten"
+          "sisen-hanten",
+          "four-seeds",
+          "seiyoken",
+          "pronto-corporation",
+          "akamon",
+          "tenkaippin",
+          "take-you"
         ]
       },
       {
         "month": 3,
         "start": "2027-02-10",
-        "group_count": 36,
-        "planned_brand_count": 235,
+        "group_count": 43,
+        "planned_brand_count": 296,
         "group_ids": [
           "ap-holdings",
           "arclands",
@@ -167,14 +181,21 @@
           "tokyu-hotels",
           "ningyocho-imahan",
           "toto-marroad-hotels",
-          "imahan-honten"
+          "imahan-honten",
+          "gourmet-kineya",
+          "ten-land",
+          "livemax-hotels",
+          "shinjuku-takano",
+          "gaisenmon-saitama",
+          "keikyu",
+          "tokyo-metro"
         ]
       },
       {
         "month": 4,
         "start": "2027-03-10",
-        "group_count": 36,
-        "planned_brand_count": 235,
+        "group_count": 44,
+        "planned_brand_count": 295,
         "group_ids": [
           "andersen-group",
           "bluezones",
@@ -211,14 +232,22 @@
           "ukai",
           "sotetsu-hotels",
           "hiyoriyama-kani",
-          "washington-hotel-co"
+          "washington-hotel-co",
+          "sapporo-lion",
+          "kitchoan-sweets",
+          "apa-hotels",
+          "kyoritsu-hotels",
+          "kyobashi-sembikiya",
+          "candeo-hotels",
+          "ginza-tenichi",
+          "kurinoki-ramen"
         ]
       },
       {
         "month": 5,
         "start": "2027-04-14",
-        "group_count": 36,
-        "planned_brand_count": 236,
+        "group_count": 44,
+        "planned_brand_count": 295,
         "group_ids": [
           "belc",
           "cacao-sampaka-jp",
@@ -255,14 +284,22 @@
           "royalpark-hotels",
           "keio-hotels",
           "asakusa-imahan",
-          "kaseiro"
+          "kaseiro",
+          "hotland-holdings",
+          "greens-hotels",
+          "taneya-group",
+          "route-inn",
+          "shin-nihon-sangyo",
+          "daitan",
+          "hurxley",
+          "mandarin-oriental"
         ]
       },
       {
         "month": 6,
         "start": "2027-05-12",
-        "group_count": 36,
-        "planned_brand_count": 236,
+        "group_count": 43,
+        "planned_brand_count": 296,
         "group_ids": [
           "arcs",
           "bashamichi",
@@ -299,7 +336,14 @@
           "imperial-hotels",
           "mitsui-garden-hotels",
           "hotel-monterey",
-          "manli-panda-asakusa"
+          "manli-panda-asakusa",
+          "jr-east-cross-station",
+          "aoki-fruit",
+          "ginza-sembikiya",
+          "big-create",
+          "super-hotel",
+          "krispy-kreme-japan",
+          "toyoko-inn"
         ]
       }
     ]
@@ -526,9 +570,13 @@
       "initial_source_checked": "2026-11-16",
       "planned_month": 1,
       "full_audit_checked": null,
-      "status": "未着手",
-      "evidence": [],
-      "notes": ""
+      "status": "調査中",
+      "evidence": [
+        "https://dandelionchocolate.jp/pages/company",
+        "https://www.dandelionchocolate-jp.com/pages/shop-list",
+        "https://dandelionchocolate.jp/blogs/news/ecute-shinagawa-001"
+      ],
+      "notes": "2026-12-17 初回実査。登録全1ブランドの現役・国内運営事業を公式で照合、品川常設店の11/24開店発表も確認。国内法人正式表記（英語表記とカタカナ表記）、出資関係・正規サイトドメインの整理が残るため完了扱いにしない。"
     },
     {
       "group_id": "dcm-holdings",
@@ -661,9 +709,13 @@
       "initial_source_checked": "2026-11-17",
       "planned_month": 1,
       "full_audit_checked": null,
-      "status": "未着手",
-      "evidence": [],
-      "notes": ""
+      "status": "調査中",
+      "evidence": [
+        "https://www.gateaufesta-harada.com/corporate/overview",
+        "https://www.gateaufesta-harada.com/store",
+        "https://www.gateaufesta-harada.com/corporate/history"
+      ],
+      "notes": "2026-12-17 初回実査。登録全1ブランドの現役、株式会社原田の製造販売・直営店、沿革を公式で照合。非上場株主・親会社の有無の確認が残るため完了扱いにしない。店舗数の公式ページ間差は公開データに店舗数を記載していないため保留。"
     },
     {
       "group_id": "gift-holdings",
@@ -1272,10 +1324,16 @@
       "group_id": "ok-supermarket",
       "initial_source_checked": "2026-11-07",
       "planned_month": 1,
-      "full_audit_checked": null,
-      "status": "未着手",
-      "evidence": [],
-      "notes": ""
+      "full_audit_checked": "2026-12-17",
+      "status": "変更なし",
+      "evidence": [
+        "https://ok-corporation.jp/company/company-profile.html",
+        "https://ok-corporation.jp/company/company-history.html",
+        "https://ok-corporation.jp/shop/",
+        "https://ok-corporation.jp/news/entry-3548.html",
+        "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=6010801001974"
+      ],
+      "notes": "登録全1ブランドを照合。公式概要の運営法人・主要株主、沿革の1958年創業/1967年分離設立、店舗一覧・12月の公式出店発表で現役ブランド・関東関西の展開を確認。Gビズインフォの2026年3月期大株主情報と照合し、伊藤忠・三菱系への完全子会社分類は不要と判断。別名は表記揺れ・通称として維持、公式名称と同一扱いしない。既存出典URL到達、公開データ修正不要。非公開の株主間契約等は確認対象外。"
     },
     {
       "group_id": "orchid-chocolate",
@@ -2257,6 +2315,402 @@
       "status": "未着手",
       "evidence": [],
       "notes": ""
+    },
+    {
+      "group_id": "gourmet-kineya",
+      "initial_source_checked": "2026-12-06",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "jr-east-cross-station",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "four-seeds",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "sapporo-lion",
+      "initial_source_checked": "2026-12-06",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "hotland-holdings",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "towa-food-service",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "rikyu",
+      "initial_source_checked": "2026-12-02",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "greens-hotels",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "kitchoan-sweets",
+      "initial_source_checked": "2026-12-06",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "genki-gdc",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "seiyoken",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "taneya-group",
+      "initial_source_checked": "2026-12-06",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "aoki-fruit",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "apa-hotels",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "ten-land",
+      "initial_source_checked": "2026-12-02",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "plenus",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "pronto-corporation",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "route-inn",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "ginza-sembikiya",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "kyoritsu-hotels",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "livemax-hotels",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "sembikiya-souhonten",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "akamon",
+      "initial_source_checked": "2026-12-05",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "big-create",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "kyobashi-sembikiya",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "shin-nihon-sangyo",
+      "initial_source_checked": "2026-12-11",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "shinjuku-takano",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "tenkaippin",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "super-hotel",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "candeo-hotels",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "daitan",
+      "initial_source_checked": "2026-12-13",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "four-seasons",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "gaisenmon-saitama",
+      "initial_source_checked": "2026-12-05",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "ginza-tenichi",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "hurxley",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "keihan-cafe",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "keikyu",
+      "initial_source_checked": "2026-12-13",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "krispy-kreme-japan",
+      "initial_source_checked": "2026-12-06",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "kurinoki-ramen",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "mandarin-oriental",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 5,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "mochimochi-dream",
+      "initial_source_checked": "2026-12-09",
+      "planned_month": 1,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "take-you",
+      "initial_source_checked": "2026-12-02",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "tokyo-metro",
+      "initial_source_checked": "2026-12-13",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "toyoko-inn",
+      "initial_source_checked": "2026-12-01",
+      "planned_month": 6,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
     }
   ],
   "baseline_history": [
@@ -2271,8 +2725,14 @@
       "brands": 1102,
       "as_of": "2026-11-17",
       "reason": "2026-11-17時点の計画。初回監査開始前の増補に伴い2026-11-27に再配分。"
+    },
+    {
+      "groups": 217,
+      "brands": 1413,
+      "as_of": "2026-11-23",
+      "reason": "2026-11-27編成時の監査基準。2026-12-17 現行データに合わせ再編、既存割当維持。"
     }
   ],
-  "source_data_blob_sha": "426e762d08e505e118a1909f638206e0f42432e7",
-  "rebalanced_at": "2026-11-27"
+  "source_data_blob_sha": "ad8a5bd68fc505b3b6965da4bff15bc0cb8bdea6",
+  "rebalanced_at": "2026-12-17"
 }
