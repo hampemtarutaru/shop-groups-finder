@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-13現在、261グループ・1773ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-17現在、271グループ・1809ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1668,3 +1668,34 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - [常連客から届いた一通のはがき。――赤門と凱旋門の物語](https://groups.hampemtarutaru.com/guide/akamon-gaisenmon.html)
 - 12月5日の候補を記事化。出典8件、各節に対応する参照リンクを設置。農林水産省表彰資料は5ページ目の画像を確認。創業年・凱旋門の初出店年・埼玉の開業年月と法人設立年月を区別。はがきの現物・日本初の独立検証・両社の資本関係は未確認と明記。600年は採用情報上の目標。
 - 校閲記録：初稿コミット後、一覧導線追加前に資料と本文を再照合。端材利用開始年の断定を除き、はがきの逸話の帰属および長期目標の解釈を明確化（校閲コミット 1abdc442a3fed436aaeae39e88af040550b5108f）。同一AIによる確認であり独立監査ではない。初稿は本番ブランチに置いたため厳密な公開前ゲートは未実現。次回は公開ブランチ反映前に校閲を完了すること。店舗数変更なし。
+
+## 出典・更新メモ（2026-12-17 カラオケ業界・第1弾）
+
+10グループ36ブランド追加（271グループ・1809ブランド）。第一興商、コシダカHD、GENDA、B&V、TOAI、AOKI HD、クリアックス、NSグループ、鉄人化HD、コスモコーポレーション。カテゴリー「カラオケ」「娯楽」および絞り込みボタン追加。既存app-v2.jsの動的カテゴリ判定を使用。機器JOYSOUND（エクシング、2026-04-01にU-NEXT HOLDINGSが70%取得）と店舗JOYSOUND（2025-11-01の吸収分割でコシダカグループが店舗事業承継）を明確に区別。機器ブランド単体は店舗数に含めない。DAM利用店全体を第一興商傘下としない。銀だこ等のFC店舗は本部ブランドと重複登録しない。歌広場と伊東園ホテルズは公式グループ関係図に基づき、直接の持株比率は未確認。シダックス・コミュニティーの2018年のB&V子会社化は沿革上の関係として記載し、現在のシダックス全体とは区別。TOAIとコスモコーポレーションの上位資本関係は未確認。第一興商の飲食全業態、鉄人化の飲食・美容、GENDAの全事業等は今回未網羅。
+
+主な参照（2026-12-17）：
+- https://www.dkkaraoke.co.jp/business/karaoke_box/
+- https://www.dkkaraoke.co.jp/corporate/history.html
+- https://www.dkkaraoke.co.jp/news/?tab=2
+- https://www.koshidakaholdings.co.jp/ja/business.html
+- https://www.koshidakaholdings.co.jp/ja/corporate/history.html
+- https://www.standard-k.co.jp/corporate/
+- https://www.standard-k.co.jp/shareholder-benefit/
+- https://shop.joysound.com/qa/
+- https://unext-hd.co.jp/newsrelease/2026/04/xing.html
+- https://genda.jp/2026/03/27/genda-shin-corporation-and-melo-works-merge/
+- https://genda.jp/2024/12/02/genda-acquires-all-shares-in-shin-corporation-and-ontsu/
+- https://genda.jp/ir/faq/
+- https://prtimes.jp/main/html/rd/p/000000024.000166479.html
+- https://karaokekan.jp/company
+- https://karaokekan.jp/company/history
+- https://jankara.ne.jp/info/company/
+- https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html
+- https://kaikatsufrontier.co.jp/company/group.html
+- https://www.criax.jp/about/
+- https://www.nsgrp.co.jp/company/
+- https://www.tetsujin.ne.jp/company/
+- https://www.tetsujin.ne.jp/ir/
+- https://karaokerainbow.com/会社概要/
+
+読み物候補（未執筆・追加検証前）：『同じJOYSOUNDなのに、親会社が違う。――通信カラオケと店舗の再編』／『紳士服屋はなぜカラオケを始めたのか。――AOKIと快活フロンティア』／『歌広場と温泉ホテル。――クリアックスの事業のつながり』／『ゲームセンターとカラオケが同じ会社に。――GENDAのエンタメ再編』／『カラオケ機器メーカーが居酒屋と駐車場を経営する理由。――第一興商』。
