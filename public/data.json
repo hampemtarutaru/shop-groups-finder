@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-17",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -5555,6 +5555,139 @@
           "text": "メトロプロパティーズ設立。"
         }
       ]
+    },
+    {
+      "id": "daiichi-kosho",
+      "name": "第一興商（ビッグエコー・DAM）",
+      "company": "株式会社第一興商",
+      "summary": "業務用カラオケ機器DAMのメーカーで、ビッグエコー、カラオケCLUB DAM（FC本部）、カラオケマック、メガビッグ等の店舗を展開。DKダイニングの飲食事業、音楽ソフト、パーキング事業も手がける。DAM導入店すべてが同社系列という意味ではない。",
+      "source": "https://www.dkkaraoke.co.jp/business/karaoke_box/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": [
+        {
+          "year": "1988",
+          "text": "福岡にビッグエコー1号店を出店。"
+        }
+      ]
+    },
+    {
+      "id": "koshidaka",
+      "name": "コシダカHD（まねきねこ・JOYSOUND店舗）",
+      "company": "株式会社コシダカホールディングス／株式会社コシダカ／株式会社スタンダード",
+      "summary": "まねきねこ、ワンカラを運営。2025年11月1日に旧スタンダードの店舗事業等を吸収分割で承継した新スタンダードがJOYSOUND店舗、GLANZAなどを運営。通信機器JOYSOUNDの提供元エクシングは2026年4月1日からU-NEXT HOLDINGSが70％保有する子会社であり、店舗事業と資本系列が異なる。銀だこハイボール酒場等のFC運営は本部ブランドの所有とは区別。",
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": [
+        {
+          "year": "2025",
+          "text": "11月1日、旧スタンダードの店舗事業を承継。"
+        },
+        {
+          "year": "2026",
+          "text": "GLANZAへの一部店舗リニューアル。"
+        }
+      ]
+    },
+    {
+      "id": "genda",
+      "name": "GENDA（BanBan・GiGO）",
+      "company": "株式会社GENDA／株式会社シン・コーポレーション／株式会社GENDA GiGO Entertainment",
+      "summary": "ゲームセンターGiGOとカラオケBanBanなどを展開。2024年2月シン・コーポレーションがグループ入りし、同年12月に全株式取得。2026年4月1日にシン・コーポレーションとメロ・ワークスが合併。カラオケALL等のわくわくグループの屋号も維持する方針。カラオケ機器流通にも進出。",
+      "source": "https://genda.jp/2026/03/27/genda-shin-corporation-and-melo-works-merge/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": [
+        {
+          "year": "2024",
+          "text": "シン・コーポレーションがグループ入り。"
+        },
+        {
+          "year": "2026",
+          "text": "4月1日、シン・コーポレーションとメロ・ワークス合併。"
+        }
+      ]
+    },
+    {
+      "id": "bv-karaoke",
+      "name": "B&V（カラオケ館）",
+      "company": "株式会社B&V",
+      "summary": "カラオケ館の運営会社。2018年6月にシダックス・コミュニティーを連結子会社化。旧シダックスのレストランカラオケ事業との歴史的関係がある。現行のシダックス全事業をB&V系列とみなさない。ネットカフェやダイソー事業等も手がけるが他社ブランドの加盟運営は本部の資本系列と区別する。",
+      "source": "https://karaokekan.jp/company",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": [
+        {
+          "year": "2018",
+          "text": "6月、シダックス・コミュニティーを連結子会社化。"
+        }
+      ]
+    },
+    {
+      "id": "toai",
+      "name": "TOAI（ジャンカラ）",
+      "company": "株式会社TOAI",
+      "summary": "ジャンカラ（ジャンボカラオケ広場）を運営する京都の会社。現在の詳細な上位資本関係や他の業態は今回未確認。",
+      "source": "https://jankara.ne.jp/info/company/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": []
+    },
+    {
+      "id": "aoki-hd",
+      "name": "AOKIグループ（紳士服・快活CLUB・コート・ダジュール）",
+      "company": "株式会社AOKIホールディングス／株式会社AOKI／株式会社快活フロンティア",
+      "summary": "ファッション事業のAOKI、ORIHICAと、完全子会社快活フロンティアによる快活CLUB、コート・ダジュール、FiT24を展開。フルーツバーAOKI（青木フルーツ）とは別系列。",
+      "source": "https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": []
+    },
+    {
+      "id": "criax",
+      "name": "クリアックス（歌広場・伊東園ホテルズ）",
+      "company": "株式会社クリアックス／株式会社歌広場／株式会社伊東園ホテルズ",
+      "summary": "公式グループ関係図によると、歌広場と伊東園ホテルズはクリアックスグループの事業会社。株式会社クリアックスが本部機能を担い、食材の共同仕入れや不動産・開発支援を担う別法人もある。各法人の直接の持株比率は今回未確認。",
+      "source": "https://www.criax.jp/about/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": []
+    },
+    {
+      "id": "ns-group",
+      "name": "NSグループ（パセラ・バリアン・安心お宿）",
+      "company": "株式会社NSグループ／株式会社ニュートン／株式会社サンザ",
+      "summary": "ニュートンはパセラ等のカラオケ・パーティー事業、サンザはバリアン、安心お宿、アンダの森などの宿泊事業を担当。飲食事業から発展した企業グループ。",
+      "source": "https://www.nsgrp.co.jp/company/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": [
+        {
+          "year": "1989",
+          "text": "グループ創業。"
+        }
+      ]
+    },
+    {
+      "id": "tetsujin-hd",
+      "name": "鉄人化HD（カラオケの鉄人）",
+      "company": "株式会社鉄人化ホールディングス／株式会社鉄人エンタープライズ",
+      "summary": "カラオケの鉄人およびアニメ・ゲーム等とのコラボ特化型コラボミックスを展開。自社開発カラオケシステムで差別化してきた。飲食、美容など別事業もあるが今回はカラオケを対象とする。",
+      "source": "https://www.tetsujin.ne.jp/business/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": []
+    },
+    {
+      "id": "cosmo-karaoke",
+      "name": "コスモコーポレーション（カラオケレインボー）",
+      "company": "株式会社コスモコーポレーション",
+      "summary": "カラオケレインボーを運営。ボウリングなど複合娯楽施設も展開。現在の詳細な上位資本関係は今回未確認。",
+      "source": "https://karaokerainbow.com/会社概要/",
+      "accent": "#766C9C",
+      "checked": "2026-12-17",
+      "events": []
     }
   ],
   "brands": [
@@ -24697,6 +24830,367 @@
         "カレーショップ C&C"
       ],
       "source": "https://www.res-keio.co.jp/about/index.html"
+    },
+    {
+      "name": "ビッグエコー",
+      "group": "daiichi-kosho",
+      "operator": "株式会社第一興商・グループ各社",
+      "category": "カラオケ",
+      "aliases": [
+        "BIG ECHO",
+        "BIGECHO"
+      ],
+      "source": "https://www.dkkaraoke.co.jp/business/karaoke_box/"
+    },
+    {
+      "name": "カラオケCLUB DAM",
+      "group": "daiichi-kosho",
+      "operator": "第一興商（FC本部。店舗運営法人は個別に異なる）",
+      "category": "カラオケ",
+      "aliases": [
+        "カラオケクラブダム",
+        "CLUB DAM"
+      ],
+      "source": "https://www.dkkaraoke.co.jp/business/karaoke_box/"
+    },
+    {
+      "name": "カラオケマック",
+      "group": "daiichi-kosho",
+      "operator": "第一興商グループ",
+      "category": "カラオケ",
+      "aliases": [],
+      "source": "https://www.dkkaraoke.co.jp/business/karaoke_box/"
+    },
+    {
+      "name": "カラオケメガビッグ",
+      "group": "daiichi-kosho",
+      "operator": "第一興商グループ",
+      "category": "カラオケ",
+      "aliases": [
+        "メガビッグ"
+      ],
+      "source": "https://www.dkkaraoke.co.jp/news/?tab=2"
+    },
+    {
+      "name": "カラオケまねきねこ",
+      "group": "koshidaka",
+      "operator": "株式会社コシダカ",
+      "category": "カラオケ",
+      "aliases": [
+        "まねきねこ",
+        "カラオケ本舗まねきねこ"
+      ],
+      "source": "https://www.koshidakaholdings.co.jp/ja/business.html"
+    },
+    {
+      "name": "ワンカラ",
+      "group": "koshidaka",
+      "operator": "株式会社コシダカ",
+      "category": "カラオケ",
+      "aliases": [
+        "ひとりカラオケ専門店ワンカラ"
+      ],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "カラオケショップ JOYSOUND",
+      "group": "koshidaka",
+      "operator": "株式会社スタンダード（コシダカグループ。機器提供元エクシングとは別会社・別系列）",
+      "category": "カラオケ",
+      "aliases": [
+        "JOYSOUND",
+        "ジョイサウンド",
+        "JOYSOUND直営店"
+      ],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "カラオケ GLANZA",
+      "group": "koshidaka",
+      "operator": "株式会社スタンダード",
+      "category": "カラオケ",
+      "aliases": [
+        "GLANZA",
+        "グランザ"
+      ],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "CLUB Joy",
+      "group": "koshidaka",
+      "operator": "株式会社スタンダード",
+      "category": "カラオケ",
+      "aliases": [
+        "クラブジョイ"
+      ],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "ゆう遊空間",
+      "group": "koshidaka",
+      "operator": "株式会社スタンダード",
+      "category": "娯楽",
+      "aliases": [],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "NET-CUBE",
+      "group": "koshidaka",
+      "operator": "株式会社スタンダード",
+      "category": "娯楽",
+      "aliases": [
+        "ネットキューブ"
+      ],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "しゃぶしゃぶすきやきダイニング天空",
+      "group": "koshidaka",
+      "operator": "株式会社スタンダード",
+      "category": "飲食",
+      "aliases": [
+        "ダイニング天空"
+      ],
+      "source": "https://www.standard-k.co.jp/shareholder-benefit/"
+    },
+    {
+      "name": "CAFÉ ECLA",
+      "group": "koshidaka",
+      "operator": "コシダカグループ",
+      "category": "飲食",
+      "aliases": [
+        "CAFE ECLA",
+        "カフェエクラ"
+      ],
+      "source": "https://www.koshidakaholdings.co.jp/ja/business.html"
+    },
+    {
+      "name": "カラオケBanBan",
+      "group": "genda",
+      "operator": "株式会社シン・コーポレーション",
+      "category": "カラオケ",
+      "aliases": [
+        "BanBan",
+        "バンバン",
+        "カラオケバンバン"
+      ],
+      "source": "https://genda.jp/2026/03/27/genda-shin-corporation-and-melo-works-merge/"
+    },
+    {
+      "name": "カラオケALL",
+      "group": "genda",
+      "operator": "株式会社シン・コーポレーション（旧メロ・ワークス）",
+      "category": "カラオケ",
+      "aliases": [
+        "カラオケオール"
+      ],
+      "source": "https://prtimes.jp/main/html/rd/p/000000024.000166479.html"
+    },
+    {
+      "name": "GiGO",
+      "group": "genda",
+      "operator": "株式会社GENDA GiGO Entertainment",
+      "category": "娯楽",
+      "aliases": [
+        "ギーゴ"
+      ],
+      "source": "https://genda.jp/ir/faq/"
+    },
+    {
+      "name": "カラオケ館",
+      "group": "bv-karaoke",
+      "operator": "株式会社B&V・グループ各社",
+      "category": "カラオケ",
+      "aliases": [
+        "カラ館"
+      ],
+      "source": "https://karaokekan.jp/company"
+    },
+    {
+      "name": "ジャンカラ",
+      "group": "toai",
+      "operator": "株式会社TOAI",
+      "category": "カラオケ",
+      "aliases": [
+        "ジャンボカラオケ広場"
+      ],
+      "source": "https://jankara.ne.jp/info/company/"
+    },
+    {
+      "name": "AOKI",
+      "group": "aoki-hd",
+      "operator": "株式会社AOKI",
+      "category": "専門店",
+      "aliases": [
+        "紳士服のアオキ",
+        "洋服のAOKI"
+      ],
+      "source": "https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html"
+    },
+    {
+      "name": "ORIHICA",
+      "group": "aoki-hd",
+      "operator": "株式会社AOKI",
+      "category": "専門店",
+      "aliases": [
+        "オリヒカ"
+      ],
+      "source": "https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html"
+    },
+    {
+      "name": "快活CLUB",
+      "group": "aoki-hd",
+      "operator": "株式会社快活フロンティア",
+      "category": "娯楽",
+      "aliases": [
+        "快活クラブ"
+      ],
+      "source": "https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html"
+    },
+    {
+      "name": "コート・ダジュール",
+      "group": "aoki-hd",
+      "operator": "株式会社快活フロンティア",
+      "category": "カラオケ",
+      "aliases": [
+        "コートダジュール"
+      ],
+      "source": "https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html"
+    },
+    {
+      "name": "FiT24",
+      "group": "aoki-hd",
+      "operator": "株式会社快活フロンティア",
+      "category": "娯楽",
+      "aliases": [
+        "フィット24"
+      ],
+      "source": "https://ir.aoki-hd.co.jp/ja/webprivacypolicy/group.html"
+    },
+    {
+      "name": "カラオケルーム歌広場",
+      "group": "criax",
+      "operator": "株式会社歌広場",
+      "category": "カラオケ",
+      "aliases": [
+        "歌広場",
+        "ウタヒロ"
+      ],
+      "source": "https://www.criax.jp/about/"
+    },
+    {
+      "name": "伊東園ホテルズ",
+      "group": "criax",
+      "operator": "株式会社伊東園ホテルズ",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "伊東園ホテル"
+      ],
+      "source": "https://www.criax.jp/about/"
+    },
+    {
+      "name": "カラオケパセラ",
+      "group": "ns-group",
+      "operator": "株式会社ニュートン",
+      "category": "カラオケ",
+      "aliases": [
+        "パセラ",
+        "PASELA"
+      ],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "べるべるパーク",
+      "group": "ns-group",
+      "operator": "株式会社ニュートン",
+      "category": "娯楽",
+      "aliases": [],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "ホテルバリアンリゾート",
+      "group": "ns-group",
+      "operator": "株式会社サンザ",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "バリアン",
+        "バリアンリゾート"
+      ],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "安心お宿",
+      "group": "ns-group",
+      "operator": "株式会社サンザ",
+      "category": "ホテル・旅館",
+      "aliases": [],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "アンダの森",
+      "group": "ns-group",
+      "operator": "株式会社サンザ",
+      "category": "ホテル・旅館",
+      "aliases": [],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "ウブドの森",
+      "group": "ns-group",
+      "operator": "株式会社サンザ",
+      "category": "ホテル・旅館",
+      "aliases": [],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "愛犬お宿",
+      "group": "ns-group",
+      "operator": "株式会社サンザ",
+      "category": "ホテル・旅館",
+      "aliases": [],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "マームガーデンリゾート",
+      "group": "ns-group",
+      "operator": "株式会社サンザ",
+      "category": "ホテル・旅館",
+      "aliases": [
+        "マームガーデン"
+      ],
+      "source": "https://www.nsgrp.co.jp/company/"
+    },
+    {
+      "name": "カラオケの鉄人",
+      "group": "tetsujin-hd",
+      "operator": "株式会社鉄人エンタープライズ",
+      "category": "カラオケ",
+      "aliases": [
+        "カラ鉄"
+      ],
+      "source": "https://www.tetsujin.ne.jp/business/"
+    },
+    {
+      "name": "カラオケの鉄人コラボミックス",
+      "group": "tetsujin-hd",
+      "operator": "株式会社鉄人エンタープライズ",
+      "category": "カラオケ",
+      "aliases": [
+        "カラ鉄コラボミックス",
+        "コラボミックス"
+      ],
+      "source": "https://www.tetsujin.ne.jp/ir/"
+    },
+    {
+      "name": "カラオケレインボー",
+      "group": "cosmo-karaoke",
+      "operator": "株式会社コスモコーポレーション",
+      "category": "カラオケ",
+      "aliases": [
+        "レインボー",
+        "カラオケRAINBOW"
+      ],
+      "source": "https://karaokerainbow.com/会社概要/"
     }
   ]
 }
