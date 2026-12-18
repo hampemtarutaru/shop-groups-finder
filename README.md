@@ -4,7 +4,7 @@
 
 Cloudflare PagesのMetrics → Web Analyticsで計測を有効化。Cloudflareの自動スクリプト挿入を利用し、HTMLには手動の計測タグを追加しない。計測反映は次回本番デプロイ後、受信状況をCloudflare管理画面で確認する。
 
-スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-17現在、271グループ・1809ブランド）。
+スマホで店名を検索すると、どの企業グループに属するかがすぐわかる静的サイト。公式企業情報に基づく抜粋データを随時追加しています（2026-12-18現在、282グループ・1860ブランド）。
 
 ## UI改善メモ（2026-11-06）
 
@@ -1699,3 +1699,49 @@ Genki Global Dining Concepts（旧元気寿司、神明HD子会社）を1グル�
 - https://karaokerainbow.com/会社概要/
 
 読み物候補（未執筆・追加検証前）：『同じJOYSOUNDなのに、親会社が違う。――通信カラオケと店舗の再編』／『紳士服屋はなぜカラオケを始めたのか。――AOKIと快活フロンティア』／『歌広場と温泉ホテル。――クリアックスの事業のつながり』／『ゲームセンターとカラオケが同じ会社に。――GENDAのエンタメ再編』／『カラオケ機器メーカーが居酒屋と駐車場を経営する理由。――第一興商』。
+
+## 出典・更新メモ（2026-12-18 ハンバーグレストラン）
+
+11グループ・51ブランド／業態追加（282グループ・1860ブランド）。アレフ、フライングガーデン、きちりHD、つばめ、テンポスHD、ORES COMPANY、わっはっは、RDC、サン・チャレンジ、万世、STPDファーストゲートを新設。既存ドトール・日レスHDに俵屋を追加。さわやか、ブロンコビリー、ハングリータイガー、ビッグボーイ、ヴィクトリアステーション、ステーキガスト、ステーキ宮、フォルクス、トマト＆オニオン、武蔵ハンバーグ、ロックスハンバーグは既登録のため重複追加なし。飲食・居酒屋・専門店の既存カテゴリを使用し、ハンバーグの新カテゴリは設けない。
+
+アレフのゴンチャはFC加盟のためゴンチャ全体を移籍・重複登録しない。カールスジュニアは2024年7月の国内事業承継に限定し米国ブランドの資本所有とは区別。ベル大通店はびっくりドンキーの公式店舗検索掲載のため検索別名。爆弾ハンバーグ等のメニューを別のブランド数に含めない。アレフの観光施設と牧家等の関連会社の店舗、きちりの協業・グループ全業態、RDCの全業態、テンポスグループの他事業・マルシェ（関連会社）の詳細は今回未網羅。ORES COMPANYと挽肉と米、わっはっはと新日本ダイニングは公式情報に基づく事業上の関係を記載し、持株比率・親子会社関係は未確認。万世のレストラン公式サイトは直接確認できず同社公式通販の会社情報と旧本店閉店・新店開業の当時報道により登録し、現役店舗の個別営業状況は未確認。ハンバーグウィルは渋谷店のみ運営法人確認。ゴールドラッシュは公式店舗サイトで営業ブランドは確認できたが運営法人を確定できず保留。
+
+読み物候補（未執筆・追加検証前）：『ハンバーガー屋から木皿のハンバーグへ。――びっくりドンキーと小樽ビール』／『ピザ・クレープ屋から爆弾ハンバーグへ。――フライングガーデンの50年』／『厨房機器屋はなぜステーキ屋を傘下に収めたのか。――テンポスとあさくま』／『ハンバーグ屋と回転寿司。――熊谷発のRDCグループ』／『包み焼きのハンブルグステーキ。――つばめグリル』。
+
+主な参照（2026-12-18）：
+- https://www.aleph-inc.co.jp/company/overview/
+- https://www.aleph-inc.co.jp/company/history/
+- https://www.aleph-inc.co.jp/business/detail/
+- https://www.bikkuri-donkey.com/shop/shop_101/?from=menu
+- https://prtimes.com/main/html/rd/p/000000215.000043540.html
+- https://www.fgarden.co.jp/about/
+- https://www.fgarden.co.jp/50th/history/
+- https://www.kichiri.co.jp/company/
+- https://www.kichiri.co.jp/business/
+- https://kichiri.jp/
+- https://www.tsubame-grill.co.jp/company/
+- https://www.tsubame-grill.co.jp/storeinfo/
+- https://www.tsubame-grill.co.jp/history/
+- https://tenpos.co.jp/business/
+- https://tenpos.co.jp/company/group.html
+- https://www.asakuma.co.jp/company.html
+- https://www.asakuma.co.jp/shoplist.html
+- https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20260423/20260330593154.pdf （2026年4月23日開示、本文抽出確認）
+- https://ore-company.com/about
+- https://ore-company.com/business01/
+- https://hikinikutocome.com/corporate/
+- https://kiwamiya.com/company/
+- https://wahhahha.co.jp/about/
+- https://kiwamiya.com/
+- https://www.rdcgroup.co.jp/company/group/
+- https://www.rdcgroup.co.jp/brand/hamburg/
+- https://www.rdcgroup.co.jp/brand/
+- https://kuishinbo.jp/company/company2.html
+- https://kuishinbo.jp/company/company3.html
+- https://www.rakuten.co.jp/niku-mansei/info.html
+- https://akiba-pc.watch.impress.co.jp/docs/news/news/1579318.html
+- https://prtimes.jp/main/html/rd/p/000000001.000194556.html
+- https://firstgate-1995.com/
+- https://www.dnh.co.jp/group_outline/
+- https://www.n-rs.co.jp/brand/
+- https://www.gold-rush.jp/ （法人確認保留）
