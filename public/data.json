@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -5688,6 +5688,271 @@
       "accent": "#766C9C",
       "checked": "2026-12-17",
       "events": []
+    },
+    {
+      "id": "aleph-restaurant",
+      "name": "アレフ（びっくりドンキー・Dishers・小樽倉庫No.1）",
+      "company": "株式会社アレフ",
+      "summary": "1968年に岩手県盛岡市のハンバーガー店「べる」から創業し、札幌市に本社を置く。公式会社概要では2026年11月30日時点でびっくりドンキー349店（直営129・FC220）、その他飲食14店。ハンバーグを自由に組み合わせるDishers、ビアパブ、らくだ軒も展開。2024年7月に米国ブランドCarl’s Jr.の国内バーガーレストラン事業を承継。ゴンチャはFC加盟であり、ブランド全体は既存ゴンチャグループに掲載。えこりん村の観光施設や関連会社もあるが、今回は飲食店舗に限定。現存するハンバーグのベル大通店は公式びっくりドンキー店舗検索にも掲載される創業ゆかりの屋号であり、検索別名とし重複計上しない。同名の宗教団体とは無関係。",
+      "accent": "#A57841",
+      "source": "https://www.aleph-inc.co.jp/company/overview/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1968",
+          "text": "盛岡でハンバーガーとサラダの店「べる」を創業。"
+        },
+        {
+          "year": "1972",
+          "text": "ベル大通店開業。"
+        },
+        {
+          "year": "1973",
+          "text": "木皿のハンバーグディッシュの原型が誕生。"
+        },
+        {
+          "year": "1976",
+          "text": "カウベルカンパニー株式会社を設立。"
+        },
+        {
+          "year": "1987",
+          "text": "株式会社アレフに商号変更。"
+        },
+        {
+          "year": "1995",
+          "text": "小樽ビール醸造を開始、小樽倉庫No.1開店。"
+        },
+        {
+          "year": "2020",
+          "text": "Dishers開店、ゴンチャのFCに加盟。"
+        },
+        {
+          "year": "2024",
+          "text": "7月、カールスジュニア国内事業を承継。"
+        }
+      ]
+    },
+    {
+      "id": "flying-garden",
+      "name": "フライングガーデン（爆弾ハンバーグ）",
+      "company": "株式会社フライングガーデン",
+      "summary": "栃木県小山市に本社を置く東証スタンダード上場のレストランチェーン。1976年群馬県桐生市のピザ・クレープ店「ノザワ」に始まり、1984年に郊外型レストラン1号店を開業。爆弾ハンバーグは同店の看板メニューであり独立した店舗ブランドではない。上位資本関係は今回未確認。",
+      "accent": "#9A6E50",
+      "source": "https://www.fgarden.co.jp/about/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1976",
+          "text": "ピザ・クレープ店「ノザワ」創業。"
+        },
+        {
+          "year": "1981",
+          "text": "法人設立。"
+        },
+        {
+          "year": "1984",
+          "text": "フライングガーデン新桐生店開業。"
+        },
+        {
+          "year": "1996",
+          "text": "株式会社フライングガーデンに改称。"
+        },
+        {
+          "year": "2026",
+          "text": "創業50周年を迎える。"
+        }
+      ]
+    },
+    {
+      "id": "kichiri-holdings",
+      "name": "きちりホールディングス（いしがまや・KICHIRI）",
+      "company": "株式会社きちりホールディングス",
+      "summary": "1998年設立の外食グループ。石窯で焼くハンバーグ専門店を2011年に立ち上げ、KICHIRIのダイニングとともに主力とする。韓国料理VEGEGO、焼肉の肉の満牛萬、とん久なども公式ブランド一覧に掲載。協業ブランドの相手企業自体は資本系列と混同しない。個別の店舗運営法人は未確認の場合があり、グループ掲載として表示。",
+      "accent": "#9A6E50",
+      "source": "https://www.kichiri.co.jp/company/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1998",
+          "text": "株式会社きちりホールディングスの前身を設立。"
+        },
+        {
+          "year": "2011",
+          "text": "いしがまやハンバーグが誕生。"
+        }
+      ]
+    },
+    {
+      "id": "tsubame-grill",
+      "name": "つばめ（つばめグリル・KITCHEN・DELI）",
+      "company": "株式会社つばめ",
+      "summary": "1930年設立の洋食レストラン企業。国産の牛肉・豚肉を一頭単位で仕入れ、店で挽肉・成形を行うハンブルグステーキが主力。1974年にビーフシチューと組み合わせた包み焼き「つばめ風ハンブルグステーキ」が誕生。公式店舗一覧にレストランの派生業態、デリカ、駅弁店も掲載。つばめエンタープライズ株式会社は管理部門を担う関連会社。上位資本関係は未確認。",
+      "accent": "#9A6E50",
+      "source": "https://www.tsubame-grill.co.jp/company/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1930",
+          "text": "株式会社つばめ設立。"
+        },
+        {
+          "year": "1974",
+          "text": "つばめ風ハンブルグステーキが誕生。"
+        }
+      ]
+    },
+    {
+      "id": "tenpos-holdings",
+      "name": "テンポスホールディングス（あさくま・やまと寿司・つきじ海賓）",
+      "company": "株式会社テンポスホールディングス",
+      "summary": "飲食店向け厨房機器・店舗支援事業を展開する企業グループ。ステーキ・ハンバーグのあさくまは同社の子会社（2026年1月31日現在の議決権62.18%をあさくま開示で確認）。魚卸・寿司店のヤマトサカナ、宅配寿司のサンライズサービスもグループ。マルシェは関連会社であり子会社とは区別し、八剣伝等の詳細登録は保留。厨房機器店舗や他事業の全ブランドは未網羅。",
+      "accent": "#9A6E50",
+      "source": "https://tenpos.co.jp/business/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1948",
+          "text": "あさくま創業。"
+        },
+        {
+          "year": "2006",
+          "text": "あさくまがテンポスバスターズと資本・業務提携。"
+        },
+        {
+          "year": "2019",
+          "text": "あさくまがJASDAQに上場。"
+        },
+        {
+          "year": "2023",
+          "text": "ヤマトサカナ（当時ヤマト）の株式取得。"
+        },
+        {
+          "year": "2025",
+          "text": "サンライズサービスの株式取得、マルシェに出資。"
+        }
+      ]
+    },
+    {
+      "id": "ores-company",
+      "name": "ORES COMPANY（山本のハンバーグ・挽肉と米）",
+      "company": "ORES COMPANY inc.／株式会社挽肉と米",
+      "summary": "2005年創業のハンバーグ専門店「山本のハンバーグ」を展開する事業体。公式直営事業ページに2020年開始の「挽肉と米」も掲げる。挽肉と米は2019年設立の別法人で、両社の公式会社概要は代表者・本社所在地が一致する。確認できる事業上のつながりを掲載し、直接の持株比率・親子会社関係は断定しない。直営・ライセンス店舗は区別。",
+      "accent": "#9A6E50",
+      "source": "https://ore-company.com/business01/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "2005",
+          "text": "山本のハンバーグの事業を創業。"
+        },
+        {
+          "year": "2007",
+          "text": "ORES COMPANY設立。"
+        },
+        {
+          "year": "2019",
+          "text": "株式会社挽肉と米設立。"
+        },
+        {
+          "year": "2020",
+          "text": "挽肉と米の業態を開始。"
+        }
+      ]
+    },
+    {
+      "id": "wahhahha-kiwamiya",
+      "name": "わっはっは（極味や）",
+      "company": "株式会社わっはっは／株式会社新日本ダイニング",
+      "summary": "福岡発の肉料理ブランド。2003年に焼肉店として創業し、2009年にもつ鍋、2010年にハンバーグ業態へ進出。極味や公式会社概要に、わっはっはと新日本ダイニングの運営店舗が区別して掲載される。博多店は後者の運営。両社の代表者・本社住所は一致するが直接の持株関係は未確認。業態別に3件掲載。会社サイトとブランドサイトの店舗数に差があるため店舗数は断定しない。",
+      "accent": "#9A6E50",
+      "source": "https://kiwamiya.com/company/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "2003",
+          "text": "福岡で創業。"
+        },
+        {
+          "year": "2006",
+          "text": "株式会社わっはっは設立。"
+        },
+        {
+          "year": "2009",
+          "text": "もつ鍋業態に進出。"
+        },
+        {
+          "year": "2010",
+          "text": "ハンバーグ業態に進出。"
+        }
+      ]
+    },
+    {
+      "id": "rdc-group",
+      "name": "RDCグループ（がってん寿司・ハンバーグ工房・かつ敏）",
+      "company": "株式会社RDCホールディングス／株式会社アールディーシー",
+      "summary": "1986年創業、埼玉県熊谷市に本社を構える外食グループ。回転寿司を主力に、とんかつ、食堂、ハンバーグ、ラーメン等を展開。グループの会社一覧にジーエスアール、ケイディーアール、エイチケイアール、優勝軒、シコー・トレード等を掲載。今回の登録はハンバーグ工房と代表的な関連業態の抜粋。ハンバーグ工房の個別運営法人の特定は未確認。",
+      "accent": "#9A6E50",
+      "source": "https://www.rdcgroup.co.jp/company/group/",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1986",
+          "text": "アールディーシー創業。"
+        },
+        {
+          "year": "2017",
+          "text": "ジーエスアール、ケイディーアール設立。"
+        }
+      ]
+    },
+    {
+      "id": "sun-challenge",
+      "name": "サン・チャレンジ（くいしんぼ・グリム・さんかく山）",
+      "company": "株式会社サン・チャレンジ",
+      "summary": "1980年設立。ステーキ・ハンバーグ店「くいしんぼ」を関東中心に展開。公式業態紹介にはグリム原宿店、おにぎり・惣菜店のさんかく山も掲載。上位資本関係は未確認。",
+      "accent": "#9A6E50",
+      "source": "https://kuishinbo.jp/company/company2.html",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1980",
+          "text": "株式会社サン・チャレンジ設立。"
+        }
+      ]
+    },
+    {
+      "id": "mansei",
+      "name": "肉の万世",
+      "company": "株式会社万世",
+      "summary": "関東を中心に肉料理レストランを展開する企業。株式会社万世の公式通販会社情報でハンバーグ、ステーキ、焼肉等の事業を確認。秋葉原の旧本店ビルは2024年3月末で閉店し、新店舗が同月開業したことを当時の報道で確認。公式レストランサイトに直接アクセスできなかったため、店舗数や現時点での個別屋号の営業状況、上位資本関係は未確認。",
+      "accent": "#9A6E50",
+      "source": "https://www.rakuten.co.jp/niku-mansei/info.html",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "2024",
+          "text": "3月、旧秋葉原本店ビルから撤退し、アキバプレイス店開業。"
+        }
+      ]
+    },
+    {
+      "id": "stpd-firstgate",
+      "name": "STPDファーストゲート（ハンバーグウィル）",
+      "company": "有限会社STPDファーストゲート",
+      "summary": "小規模飲食店の経営を行う会社。2026年11月の同社発表で渋谷ハンバーグウィルの運営会社を確認。新宿等の別店舗は個別運営法人を確認していないため今回の登録対象は渋谷店に限定。上位資本関係未確認。",
+      "accent": "#9A6E50",
+      "source": "https://prtimes.jp/main/html/rd/p/000000001.000194556.html",
+      "checked": "2026-12-18",
+      "events": [
+        {
+          "year": "1995",
+          "text": "有限会社STPDファーストゲート設立。"
+        },
+        {
+          "year": "2025",
+          "text": "11月25日、渋谷ハンバーグウィル開業。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -25191,6 +25456,566 @@
         "カラオケRAINBOW"
       ],
       "source": "https://karaokerainbow.com/会社概要/"
+    },
+    {
+      "name": "びっくりドンキー",
+      "group": "aleph-restaurant",
+      "operator": "株式会社アレフ（FC店は別法人が運営する場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "びっくりどんきー",
+        "Bikkuri Donkey",
+        "ドンキー",
+        "ハンバーグのベル大通店",
+        "ベル大通店",
+        "びっくりドンキーポケットキッチン"
+      ],
+      "source": "https://www.aleph-inc.co.jp/company/overview/"
+    },
+    {
+      "name": "Dishers",
+      "group": "aleph-restaurant",
+      "operator": "株式会社アレフ",
+      "category": "飲食",
+      "aliases": [
+        "ディッシャーズ",
+        "ディッシャーズ ハンバーグ"
+      ],
+      "source": "https://www.aleph-inc.co.jp/business/detail/"
+    },
+    {
+      "name": "小樽倉庫No.1",
+      "group": "aleph-restaurant",
+      "operator": "株式会社アレフ",
+      "category": "居酒屋",
+      "aliases": [
+        "小樽倉庫 No.1",
+        "小樽ビール 小樽倉庫",
+        "小樽倉庫ナンバーワン"
+      ],
+      "source": "https://www.aleph-inc.co.jp/business/detail/"
+    },
+    {
+      "name": "らくだ軒",
+      "group": "aleph-restaurant",
+      "operator": "株式会社アレフ（公式事業一覧掲載）",
+      "category": "飲食",
+      "aliases": [
+        "らくだけん",
+        "えこりん村 らくだ軒"
+      ],
+      "source": "https://www.aleph-inc.co.jp/business/detail/"
+    },
+    {
+      "name": "カールスジュニア",
+      "group": "aleph-restaurant",
+      "operator": "株式会社アレフ（日本国内事業）",
+      "category": "飲食",
+      "aliases": [
+        "Carl's Jr.",
+        "カールスジュニア®",
+        "カールス ジュニア"
+      ],
+      "source": "https://prtimes.com/main/html/rd/p/000000215.000043540.html"
+    },
+    {
+      "name": "フライングガーデン",
+      "group": "flying-garden",
+      "operator": "株式会社フライングガーデン",
+      "category": "飲食",
+      "aliases": [
+        "THE FLYING GARDEN",
+        "爆弾ハンバーグ",
+        "フラガ"
+      ],
+      "source": "https://www.fgarden.co.jp/about/"
+    },
+    {
+      "name": "いしがまやハンバーグ",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "石窯ハンバーグ",
+        "いしがまや",
+        "ISHIGAMAYA"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "KICHIRI",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "居酒屋",
+      "aliases": [
+        "きちり",
+        "キチリ",
+        "KICHIRI 新日本様式",
+        "KICHIRI カジュアルダイニング"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "VEGEGO",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "ベジゴ",
+        "VEGEGO オヌレシクタン"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "肉の満牛萬",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "まんぎゅうまん"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "igu＆peace",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "居酒屋",
+      "aliases": [
+        "igu&peace",
+        "イグアンドピース"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "とん久",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "とんきゅう とんかつ"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "3 Little Eggs",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "スリーリトルエッグス"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "GOOD MEAT STOCK",
+      "group": "kichiri-holdings",
+      "operator": "きちりホールディングスグループ（個別運営法人未確認）",
+      "category": "居酒屋",
+      "aliases": [
+        "グッドミートストック",
+        "GOOD MEAT STOCK〜肉屋バル〜"
+      ],
+      "source": "https://kichiri.jp/"
+    },
+    {
+      "name": "つばめグリル",
+      "group": "tsubame-grill",
+      "operator": "株式会社つばめ",
+      "category": "飲食",
+      "aliases": [
+        "燕グリル",
+        "つばめ風ハンブルグステーキ"
+      ],
+      "source": "https://www.tsubame-grill.co.jp/storeinfo/"
+    },
+    {
+      "name": "つばめKITCHEN",
+      "group": "tsubame-grill",
+      "operator": "株式会社つばめ",
+      "category": "飲食",
+      "aliases": [
+        "つばめキッチン"
+      ],
+      "source": "https://www.tsubame-grill.co.jp/storeinfo/"
+    },
+    {
+      "name": "GRILL1930 つばめグリル",
+      "group": "tsubame-grill",
+      "operator": "株式会社つばめ",
+      "category": "飲食",
+      "aliases": [
+        "GRILL 1930",
+        "グリル1930"
+      ],
+      "source": "https://www.tsubame-grill.co.jp/storeinfo/"
+    },
+    {
+      "name": "つばめグリル DELI",
+      "group": "tsubame-grill",
+      "operator": "株式会社つばめ",
+      "category": "専門店",
+      "aliases": [
+        "つばめグリルデリ",
+        "つばめグリルDELI"
+      ],
+      "source": "https://www.tsubame-grill.co.jp/storeinfo/"
+    },
+    {
+      "name": "駅弁つばめグリル",
+      "group": "tsubame-grill",
+      "operator": "株式会社つばめ",
+      "category": "専門店",
+      "aliases": [
+        "駅弁 つばめグリル"
+      ],
+      "source": "https://www.tsubame-grill.co.jp/storeinfo/"
+    },
+    {
+      "name": "ステーキのあさくま",
+      "group": "tenpos-holdings",
+      "operator": "株式会社あさくま（FC店は別運営の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "あさくま",
+        "ASAKUMA",
+        "あさくまハンバーグ"
+      ],
+      "source": "https://www.asakuma.co.jp/company.html"
+    },
+    {
+      "name": "カレーのあさくま",
+      "group": "tenpos-holdings",
+      "operator": "株式会社あさくま",
+      "category": "飲食",
+      "aliases": [
+        "あさくまカレー"
+      ],
+      "source": "https://www.asakuma.co.jp/shoplist.html"
+    },
+    {
+      "name": "厳選もつ酒場エビス参",
+      "group": "tenpos-holdings",
+      "operator": "あさくまグループ（公式店舗案内掲載）",
+      "category": "居酒屋",
+      "aliases": [
+        "エビス参",
+        "えびすさん"
+      ],
+      "source": "https://www.asakuma.co.jp/shoplist.html"
+    },
+    {
+      "name": "南房総 やまと寿司",
+      "group": "tenpos-holdings",
+      "operator": "ヤマトサカナ株式会社",
+      "category": "飲食",
+      "aliases": [
+        "やまと寿司",
+        "南房総やまと寿司"
+      ],
+      "source": "https://tenpos.co.jp/business/"
+    },
+    {
+      "name": "つきじ海賓",
+      "group": "tenpos-holdings",
+      "operator": "株式会社サンライズサービス",
+      "category": "飲食",
+      "aliases": [
+        "築地海賓",
+        "つきじかいひん"
+      ],
+      "source": "https://tenpos.co.jp/business/"
+    },
+    {
+      "name": "テンポスバスターズ",
+      "group": "tenpos-holdings",
+      "operator": "株式会社テンポスバスターズ",
+      "category": "専門店",
+      "aliases": [
+        "テンポス",
+        "TENPOS"
+      ],
+      "source": "https://tenpos.co.jp/business/"
+    },
+    {
+      "name": "山本のハンバーグ",
+      "group": "ores-company",
+      "operator": "ORES COMPANY inc.（ライセンス店舗等は別運営の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "俺のハンバーグ山本",
+        "山本ハンバーグ",
+        "ヤマモトのハンバーグ"
+      ],
+      "source": "https://ore-company.com/business01/"
+    },
+    {
+      "name": "挽肉と米",
+      "group": "ores-company",
+      "operator": "株式会社挽肉と米（海外等の個別運営主体は未確認）",
+      "category": "飲食",
+      "aliases": [
+        "ひき肉と米",
+        "ひきにくとこめ",
+        "Hikiniku to Come"
+      ],
+      "source": "https://hikinikutocome.com/corporate/"
+    },
+    {
+      "name": "つくね山本",
+      "group": "ores-company",
+      "operator": "ORES COMPANYの公式直営事業掲載（個別法人未確認）",
+      "category": "居酒屋",
+      "aliases": [
+        "つくねやまもと"
+      ],
+      "source": "https://ore-company.com/business01/"
+    },
+    {
+      "name": "上の山本",
+      "group": "ores-company",
+      "operator": "ORES COMPANYの公式直営事業掲載（個別法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "うえのやまもと"
+      ],
+      "source": "https://ore-company.com/business01/"
+    },
+    {
+      "name": "醤油そば山本",
+      "group": "ores-company",
+      "operator": "ORES COMPANYの公式直営事業掲載（個別法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "しょうゆそば山本"
+      ],
+      "source": "https://ore-company.com/business01/"
+    },
+    {
+      "name": "極味や ハンバーグ",
+      "group": "wahhahha-kiwamiya",
+      "operator": "株式会社わっはっは／株式会社新日本ダイニング（博多店）",
+      "category": "飲食",
+      "aliases": [
+        "極味や",
+        "きわみや",
+        "極味やハンバーグ"
+      ],
+      "source": "https://kiwamiya.com/company/"
+    },
+    {
+      "name": "焼肉 極味や",
+      "group": "wahhahha-kiwamiya",
+      "operator": "株式会社わっはっは",
+      "category": "飲食",
+      "aliases": [
+        "極味や 焼肉"
+      ],
+      "source": "https://kiwamiya.com/company/"
+    },
+    {
+      "name": "もつ鍋 極味や",
+      "group": "wahhahha-kiwamiya",
+      "operator": "株式会社わっはっは",
+      "category": "飲食",
+      "aliases": [
+        "極味や もつ鍋"
+      ],
+      "source": "https://kiwamiya.com/company/"
+    },
+    {
+      "name": "ハンバーグ工房",
+      "group": "rdc-group",
+      "operator": "RDCグループ（個別運営法人未確認）",
+      "category": "飲食",
+      "aliases": [
+        "ハンバーグこうぼう",
+        "三ツ星ハンバーグ"
+      ],
+      "source": "https://www.rdcgroup.co.jp/brand/hamburg/"
+    },
+    {
+      "name": "がってん寿司",
+      "group": "rdc-group",
+      "operator": "株式会社ジーエスアール",
+      "category": "飲食",
+      "aliases": [
+        "合点寿司",
+        "がってんずし"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "承知の助",
+      "group": "rdc-group",
+      "operator": "株式会社ジーエスアール",
+      "category": "飲食",
+      "aliases": [
+        "しょうちのすけ",
+        "がってん寿司承知の助"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "かつ敏",
+      "group": "rdc-group",
+      "operator": "株式会社ケイディーアール",
+      "category": "飲食",
+      "aliases": [
+        "かつとし"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "かつはな亭",
+      "group": "rdc-group",
+      "operator": "株式会社ケイディーアール",
+      "category": "飲食",
+      "aliases": [
+        "かつはなてい"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "旬菜食健 ひな野",
+      "group": "rdc-group",
+      "operator": "株式会社ケイディーアール",
+      "category": "飲食",
+      "aliases": [
+        "ひな野",
+        "ひなの"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "がってん食堂大島屋",
+      "group": "rdc-group",
+      "operator": "株式会社ケイディーアール",
+      "category": "飲食",
+      "aliases": [
+        "大島屋",
+        "がってん食堂"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "函太郎",
+      "group": "rdc-group",
+      "operator": "株式会社エイチケイアール",
+      "category": "飲食",
+      "aliases": [
+        "かんたろう",
+        "グルメ回転寿司 函太郎"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "かつきち",
+      "group": "rdc-group",
+      "operator": "株式会社エイチケイアール",
+      "category": "飲食",
+      "aliases": [],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "Pizzeria AMORINO",
+      "group": "rdc-group",
+      "operator": "株式会社エイチケイアール",
+      "category": "飲食",
+      "aliases": [
+        "アモリーノ"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "優勝軒",
+      "group": "rdc-group",
+      "operator": "株式会社優勝軒",
+      "category": "飲食",
+      "aliases": [
+        "ゆうしょうけん"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "老辺餃子舘",
+      "group": "rdc-group",
+      "operator": "シコー・トレード株式会社",
+      "category": "飲食",
+      "aliases": [
+        "老辺餃子館",
+        "ろうべんぎょうざかん"
+      ],
+      "source": "https://www.rdcgroup.co.jp/company/group/"
+    },
+    {
+      "name": "ステーキ＆ハンバーグのくいしんぼ",
+      "group": "sun-challenge",
+      "operator": "株式会社サン・チャレンジ（FC店舗は別運営の場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "くいしんぼ",
+        "ステーキのくいしんぼ",
+        "KUISHINBO"
+      ],
+      "source": "https://kuishinbo.jp/company/company3.html"
+    },
+    {
+      "name": "グリム",
+      "group": "sun-challenge",
+      "operator": "株式会社サン・チャレンジ",
+      "category": "飲食",
+      "aliases": [
+        "グリム原宿店",
+        "GRIMM ハンバーグ"
+      ],
+      "source": "https://kuishinbo.jp/company/company3.html"
+    },
+    {
+      "name": "おにぎりの さんかく山",
+      "group": "sun-challenge",
+      "operator": "株式会社サン・チャレンジ",
+      "category": "専門店",
+      "aliases": [
+        "さんかく山",
+        "おにぎりのさんかく山"
+      ],
+      "source": "https://kuishinbo.jp/company/company3.html"
+    },
+    {
+      "name": "肉の万世",
+      "group": "mansei",
+      "operator": "株式会社万世",
+      "category": "飲食",
+      "aliases": [
+        "万世",
+        "にくのまんせい",
+        "肉の万世 アキバプレイス"
+      ],
+      "source": "https://www.rakuten.co.jp/niku-mansei/info.html"
+    },
+    {
+      "name": "渋谷ハンバーグウィル",
+      "group": "stpd-firstgate",
+      "operator": "有限会社STPDファーストゲート（渋谷店のみ確認）",
+      "category": "飲食",
+      "aliases": [
+        "ハンバーグウィル",
+        "Hamburg Will",
+        "ハンバーグ Will"
+      ],
+      "source": "https://prtimes.jp/main/html/rd/p/000000001.000194556.html"
+    },
+    {
+      "name": "俵屋",
+      "group": "doutornichires",
+      "operator": "日本レストランシステム株式会社",
+      "category": "飲食",
+      "aliases": [
+        "TAWARA-YA",
+        "俵屋ハンバーグ"
+      ],
+      "source": "https://www.dnh.co.jp/group_outline/"
     }
   ]
 }
