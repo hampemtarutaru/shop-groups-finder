@@ -3019,6 +3019,6 @@
       "reason": "2026-12-17再編時の基準。2026-12-20に現行全登録IDを再照合、既存割当・監査進捗を維持して21件の既存未割当と7新規を増補。"
     }
   ],
-  "source_data_blob_sha": "9bee3c3fd946b6cc42f52367a3f5de313202de7b",
+  "source_data_blob_sha": "6230d79521cadc969dc791e86cb12fcca8bd1d6b",
   "rebalanced_at": "2026-12-20"
 }
