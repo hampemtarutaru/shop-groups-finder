@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -1972,10 +1972,10 @@
       "id": "beisia-family",
       "name": "ベイシアグループ（カインズ・ワークマン・ハンズ）",
       "company": "株式会社ベイシア／株式会社カインズ／株式会社ワークマンほかベイシアグループ各社",
-      "summary": "群馬発祥『いせや』を起点とする35社の企業集団。食品スーパー『ベイシア』、ホームセンター『カインズ』、作業服『ワークマン』、生活雑貨『ハンズ』、カー用品『オートアールズ』、家電『ベイシア電器』、食品スーパー『トップワン』『スーパー三心』などが同じ企業グループに属する。ただしワークマン公式は『親会社及び子会社を有しておりません』と説明しており、単一の持株会社が全社を連結子会社として統括するという意味ではない。 『カインズ』はホームセンター業態で、株式会社カインズが運営。ベイシアグループは同族系企業集団であり、ワークマンをカインズの100％子会社とは扱わない。",
+      "summary": "群馬発祥『いせや』を起点とする35社の企業集団。食品スーパー『ベイシア』、ホームセンター『カインズ』、作業服『ワークマン』、生活雑貨『ハンズ』、カー用品『オートアールズ』、家電『ベイシア電器』、食品スーパー『トップワン』『スーパー三心』などが同じ企業グループに属する。ただしワークマン公式は『親会社及び子会社を有しておりません』と説明しており、単一の持株会社が全社を連結子会社として統括するという意味ではない。 『カインズ』はホームセンター業態で、株式会社カインズが運営。ベイシアグループは同族系企業集団であり、ワークマンをカインズの100％子会社とは扱わない。 ワークマンはWORKMAN Plus、WORKMAN Pro、WORKMAN Plus 2、#ワークマン女子、Workman Colorsも展開。ワークマン女子とColorsは現行公式サイトに両屋号が掲載されている。",
       "source": "https://www.cainz.co.jp/corporate/group/",
       "accent": "#6F8C52",
-      "checked": "2026-11-12",
+      "checked": "2026-12-20",
       "events": [
         {
           "year": "1958",
@@ -5951,6 +5951,147 @@
         {
           "year": "2025",
           "text": "11月25日、渋谷ハンバーグウィル開業。"
+        }
+      ]
+    },
+    {
+      "id": "fast-retailing",
+      "name": "ファーストリテイリンググループ",
+      "company": "株式会社ファーストリテイリング",
+      "summary": "ユニクロ、GU、セオリー、プラステなどを展開。ユニクロ、ジーユー、リンク・セオリー・ジャパン、プラステはいずれも公式事業紹介で100%連結子会社。国内の主要店舗ブランドを登録し、海外事業や商品ブランドの全件は未網羅。",
+      "accent": "#B65454",
+      "source": "https://www.fastretailing.com/jp/group/",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "2006",
+          "text": "GUの初店舗開業。"
+        },
+        {
+          "year": "2018",
+          "text": "株式会社プラステ設立。"
+        }
+      ]
+    },
+    {
+      "id": "nishimatsuya",
+      "name": "西松屋チェーン",
+      "company": "株式会社西松屋チェーン",
+      "summary": "兵庫県姫路市に本社を置くベビー・子ども用品専門チェーン。子ども服・育児用品を扱い、台湾にも連結子会社を持つ。しまむらのバースデイやアカチャンホンポとは別系列。",
+      "accent": "#A35F78",
+      "source": "https://www.24028.jp/company/outline",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "1956",
+          "text": "株式会社西松屋チェーン設立。"
+        }
+      ]
+    },
+    {
+      "id": "shimamura",
+      "name": "しまむらグループ",
+      "company": "株式会社しまむら",
+      "summary": "埼玉県さいたま市大宮区に本社を置く総合衣料小売企業。しまむら、アベイル、バースデイ、シャンブル、ディバロを国内展開。台湾では子会社の思夢樂が営業。",
+      "accent": "#B55D70",
+      "source": "https://www.shimamura.gr.jp/company/business/business.html",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "1953",
+          "text": "株式会社しまむら設立。"
+        },
+        {
+          "year": "2000",
+          "text": "バースデイ、シャンブル事業開始。"
+        }
+      ]
+    },
+    {
+      "id": "tawaraya",
+      "name": "田原屋（パシオス）",
+      "company": "株式会社田原屋",
+      "summary": "1879年に川崎で綿糸商として創業し、1948年に衣料品小売業へ。1997年にパシオスがスタート。衣料・服飾雑貨・肌着・リビング用品を扱う総合衣料専門店。別の大手系列との親子関係は公式会社概要で確認できず、田原屋単位で登録。",
+      "accent": "#9F6E52",
+      "source": "https://tawaraya-gr.jp/company.html",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "1879",
+          "text": "川崎で綿糸業創業。"
+        },
+        {
+          "year": "1948",
+          "text": "衣料品小売業へ。"
+        },
+        {
+          "year": "1997",
+          "text": "パシオスがスタート。"
+        }
+      ]
+    },
+    {
+      "id": "gyet",
+      "name": "ジーイエットグループ（旧マックハウス）",
+      "company": "ジーイエット株式会社／株式会社コーエン",
+      "summary": "1990年にチヨダの100%出資子会社として発足した旧マックハウス。2009年に旧ゴールウェイを運営していた株式会社レオを合併。2024年11月の公開買付けでG Future Fund1号投資事業有限責任組合が筆頭株主となり、2026年11月の開示では同組合を親会社と記載。2025年9月18日にジーイエットへ商号変更、マックハウスの店舗屋号は継続。2026年3月2日、ユナイテッドアローズから株式会社コーエン全株を取得。ゴールウェイは旧業態として検索できるようにするが現役店舗の有無は未確認。",
+      "accent": "#637E9D",
+      "source": "https://gyet.co.jp/company/",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "1990",
+          "text": "チヨダの100%出資子会社として設立。"
+        },
+        {
+          "year": "2009",
+          "text": "株式会社レオと合併。"
+        },
+        {
+          "year": "2024",
+          "text": "公開買付けにより筆頭株主が変更。"
+        },
+        {
+          "year": "2025",
+          "text": "ジーイエットへ商号変更。"
+        },
+        {
+          "year": "2026",
+          "text": "3月2日、コーエンを完全子会社化。"
+        }
+      ]
+    },
+    {
+      "id": "rizap-group",
+      "name": "RIZAPグループ（REXT・ジーンズメイト）",
+      "company": "RIZAPグループ株式会社／REXT Holdings株式会社／REXT株式会社／RIZAP株式会社",
+      "summary": "フィットネスのRIZAP・chocoZAPに加え、小売のREXT Holdingsを傘下に持つ。2021年にジーンズメイト、ワンダーコーポレーション、HAPiNSの共同持株会社を設立、2022年にRIZAPグループの100%子会社化と再編を経て、REXT株式会社がジーンズメイト、WonderGOO、WonderREX、新星堂、HAPiNSを運営。",
+      "accent": "#716B96",
+      "source": "https://www.rizapgroup.com/about/group",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "2021",
+          "text": "旧REXT設立。"
+        },
+        {
+          "year": "2022",
+          "text": "REXTの完全子会社化・事業再編。chocoZAP本格展開。"
+        }
+      ]
+    },
+    {
+      "id": "world-apparel",
+      "name": "ワールドグループ（ライトオン）",
+      "company": "株式会社ワールド／株式会社ライトオン／株式会社アルカスインターナショナルほか",
+      "summary": "アパレル各社を展開するワールド。2026年3月にライトオンを完全子会社化。シューラルー、オペーク ドット クリップ、ザ ショップ ティーケーなどもグループの店舗ブランド。グループ全ブランドは今回未網羅。",
+      "accent": "#59848E",
+      "source": "https://corp.world.co.jp/news/company/2026/15435/",
+      "checked": "2026-12-20",
+      "events": [
+        {
+          "year": "2026",
+          "text": "3月、ライトオンを完全子会社化。"
         }
       ]
     }
@@ -26016,6 +26157,334 @@
         "俵屋ハンバーグ"
       ],
       "source": "https://www.dnh.co.jp/group_outline/"
+    },
+    {
+      "name": "ユニクロ",
+      "group": "fast-retailing",
+      "operator": "株式会社ユニクロ",
+      "category": "専門店",
+      "aliases": [
+        "UNIQLO"
+      ],
+      "source": "https://www.fastretailing.com/jp/group/strategy/japan.html"
+    },
+    {
+      "name": "GU",
+      "group": "fast-retailing",
+      "operator": "株式会社ジーユー",
+      "category": "専門店",
+      "aliases": [
+        "ジーユー",
+        "ジー・ユー"
+      ],
+      "source": "https://www.fastretailing.com/jp/group/gov/"
+    },
+    {
+      "name": "Theory",
+      "group": "fast-retailing",
+      "operator": "株式会社リンク・セオリー・ジャパン",
+      "category": "専門店",
+      "aliases": [
+        "セオリー"
+      ],
+      "source": "https://www.fastretailing.com/jp/group/theory/"
+    },
+    {
+      "name": "PLST",
+      "group": "fast-retailing",
+      "operator": "株式会社プラステ",
+      "category": "専門店",
+      "aliases": [
+        "プラステ"
+      ],
+      "source": "https://www.fastretailing.com/jp/group/plst/"
+    },
+    {
+      "name": "西松屋",
+      "group": "nishimatsuya",
+      "operator": "株式会社西松屋チェーン",
+      "category": "専門店",
+      "aliases": [
+        "にしまつや",
+        "西松屋チェーン"
+      ],
+      "source": "https://www.24028.jp/company/outline"
+    },
+    {
+      "name": "しまむら",
+      "group": "shimamura",
+      "operator": "株式会社しまむら",
+      "category": "専門店",
+      "aliases": [
+        "ファッションセンターしまむら",
+        "SHIMAMURA"
+      ],
+      "source": "https://www.shimamura.gr.jp/company/business/business.html"
+    },
+    {
+      "name": "アベイル",
+      "group": "shimamura",
+      "operator": "株式会社しまむら",
+      "category": "専門店",
+      "aliases": [
+        "Avail",
+        "AVAIL"
+      ],
+      "source": "https://www.shimamura.gr.jp/company/business/business.html"
+    },
+    {
+      "name": "バースデイ",
+      "group": "shimamura",
+      "operator": "株式会社しまむら",
+      "category": "専門店",
+      "aliases": [
+        "Birthday",
+        "バースデー"
+      ],
+      "source": "https://www.shimamura.gr.jp/company/business/business.html"
+    },
+    {
+      "name": "シャンブル",
+      "group": "shimamura",
+      "operator": "株式会社しまむら",
+      "category": "雑貨",
+      "aliases": [
+        "Chambre"
+      ],
+      "source": "https://www.shimamura.gr.jp/company/business/business.html"
+    },
+    {
+      "name": "ディバロ",
+      "group": "shimamura",
+      "operator": "株式会社しまむら",
+      "category": "専門店",
+      "aliases": [
+        "Divaro"
+      ],
+      "source": "https://www.shimamura.gr.jp/company/business/business.html"
+    },
+    {
+      "name": "パシオス",
+      "group": "tawaraya",
+      "operator": "株式会社田原屋",
+      "category": "専門店",
+      "aliases": [
+        "Paseos",
+        "ファッションプラザ パシオス",
+        "ファッションプラザパシオス"
+      ],
+      "source": "https://tawaraya-gr.jp/business.html"
+    },
+    {
+      "name": "マックハウス",
+      "group": "gyet",
+      "operator": "ジーイエット株式会社（旧株式会社マックハウス。ゴールウェイは旧業態）",
+      "category": "専門店",
+      "aliases": [
+        "Mac-House",
+        "MAC HOUSE",
+        "ゴールウェイ",
+        "GALWAY"
+      ],
+      "source": "https://www.mac-house.co.jp/p/about/terms"
+    },
+    {
+      "name": "coen",
+      "group": "gyet",
+      "operator": "株式会社コーエン（2026年3月からジーイエット完全子会社）",
+      "category": "専門店",
+      "aliases": [
+        "コーエン"
+      ],
+      "source": "https://gyet.co.jp/wp/wp-content/uploads/2026/03/ir260302.pdf"
+    },
+    {
+      "name": "ジーンズメイト",
+      "group": "rizap-group",
+      "operator": "REXT株式会社（RIZAPグループ）",
+      "category": "専門店",
+      "aliases": [
+        "JEANS MATE",
+        "JEANSMATE"
+      ],
+      "source": "https://www.rext.jp/company/outline.html"
+    },
+    {
+      "name": "WonderGOO",
+      "group": "rizap-group",
+      "operator": "REXT株式会社（RIZAPグループ）",
+      "category": "専門店",
+      "aliases": [
+        "ワンダーグー"
+      ],
+      "source": "https://www.rext.jp/company/outline.html"
+    },
+    {
+      "name": "WonderREX",
+      "group": "rizap-group",
+      "operator": "REXT株式会社（RIZAPグループ）",
+      "category": "専門店",
+      "aliases": [
+        "ワンダーレックス"
+      ],
+      "source": "https://www.rext.jp/company/outline.html"
+    },
+    {
+      "name": "新星堂",
+      "group": "rizap-group",
+      "operator": "REXT株式会社（RIZAPグループ）",
+      "category": "専門店",
+      "aliases": [
+        "しんせいどう"
+      ],
+      "source": "https://www.rext.jp/company/outline.html"
+    },
+    {
+      "name": "HAPiNS",
+      "group": "rizap-group",
+      "operator": "REXT株式会社（RIZAPグループ）",
+      "category": "雑貨",
+      "aliases": [
+        "ハピンズ"
+      ],
+      "source": "https://www.rext.jp/company/outline.html"
+    },
+    {
+      "name": "RIZAP",
+      "group": "rizap-group",
+      "operator": "RIZAP株式会社",
+      "category": "娯楽",
+      "aliases": [
+        "ライザップ"
+      ],
+      "source": "https://www.rizapgroup.com/"
+    },
+    {
+      "name": "chocoZAP",
+      "group": "rizap-group",
+      "operator": "RIZAP株式会社（FC加盟企業による運営を含む）",
+      "category": "娯楽",
+      "aliases": [
+        "チョコザップ",
+        "ちょこざっぷ"
+      ],
+      "source": "https://www.rizapgroup.com/"
+    },
+    {
+      "name": "ライトオン",
+      "group": "world-apparel",
+      "operator": "株式会社ライトオン（2026年3月からワールド完全子会社）",
+      "category": "専門店",
+      "aliases": [
+        "Right-on",
+        "Right on"
+      ],
+      "source": "https://corp.world.co.jp/news/company/2026/15435/"
+    },
+    {
+      "name": "シューラルー",
+      "group": "world-apparel",
+      "operator": "株式会社アルカスインターナショナル（ワールドグループ。店舗によりFC運営あり）",
+      "category": "専門店",
+      "aliases": [
+        "SHOO・LA・RUE",
+        "SHOO LA RUE"
+      ],
+      "source": "https://corp.world.co.jp/business/b2c/"
+    },
+    {
+      "name": "OPAQUE.CLIP",
+      "group": "world-apparel",
+      "operator": "株式会社アルカスインターナショナル（ワールドグループ。店舗によりFC運営あり）",
+      "category": "専門店",
+      "aliases": [
+        "オペーク ドット クリップ",
+        "オペークドットクリップ"
+      ],
+      "source": "https://corp.world.co.jp/business/b2c/"
+    },
+    {
+      "name": "THE SHOP TK",
+      "group": "world-apparel",
+      "operator": "株式会社アルカスインターナショナル（ワールドグループ。店舗によりFC運営あり）",
+      "category": "専門店",
+      "aliases": [
+        "ザ ショップ ティーケー",
+        "ザショップティーケー"
+      ],
+      "source": "https://corp.world.co.jp/business/b2c/"
+    },
+    {
+      "name": "grove",
+      "group": "world-apparel",
+      "operator": "株式会社アルカスインターナショナル（ワールドグループ。店舗によりFC運営あり）",
+      "category": "専門店",
+      "aliases": [
+        "グローブ"
+      ],
+      "source": "https://corp.world.co.jp/business/b2c/"
+    },
+    {
+      "name": "インデックス",
+      "group": "world-apparel",
+      "operator": "株式会社アルカスインターナショナル（ワールドグループ。店舗によりFC運営あり）",
+      "category": "専門店",
+      "aliases": [
+        "index"
+      ],
+      "source": "https://corp.world.co.jp/business/b2c/"
+    },
+    {
+      "name": "クチュール ブローチ",
+      "group": "world-apparel",
+      "operator": "株式会社アルカスインターナショナル（ワールドグループ。店舗によりFC運営あり）",
+      "category": "専門店",
+      "aliases": [
+        "Couture Brooch",
+        "クチュールブローチ"
+      ],
+      "source": "https://corp.world.co.jp/business/b2c/"
+    },
+    {
+      "name": "Workman Colors",
+      "group": "beisia-family",
+      "operator": "株式会社ワークマン（ベイシアグループ所属、独立上場。FC店舗を含む）",
+      "category": "専門店",
+      "aliases": [
+        "ワークマンカラーズ",
+        "ワークマンColors"
+      ],
+      "source": "https://www.workman.co.jp/brand"
+    },
+    {
+      "name": "#ワークマン女子",
+      "group": "beisia-family",
+      "operator": "株式会社ワークマン（ベイシアグループ所属、独立上場。FC店舗を含む）",
+      "category": "専門店",
+      "aliases": [
+        "ワークマン女子"
+      ],
+      "source": "https://www.workman.co.jp/brand"
+    },
+    {
+      "name": "WORKMAN Pro",
+      "group": "beisia-family",
+      "operator": "株式会社ワークマン（ベイシアグループ所属、独立上場。FC店舗を含む）",
+      "category": "専門店",
+      "aliases": [
+        "ワークマンプロ"
+      ],
+      "source": "https://www.workman.co.jp/brand"
+    },
+    {
+      "name": "WORKMAN Plus 2",
+      "group": "beisia-family",
+      "operator": "株式会社ワークマン（ベイシアグループ所属、独立上場。FC店舗を含む）",
+      "category": "専門店",
+      "aliases": [
+        "ワークマンプラス2"
+      ],
+      "source": "https://www.workman.co.jp/brand"
     }
   ]
 }
