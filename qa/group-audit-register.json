@@ -5,9 +5,9 @@
   "source_file": "public/data.json",
   "created_at": "2026-11-16",
   "baseline": {
-    "groups": 289,
-    "brands": 1891,
-    "as_of": "2026-12-20"
+    "groups": 291,
+    "brands": 1902,
+    "as_of": "2026-12-22"
   },
   "policy": {
     "cycle": "6か月で全件巡回",
@@ -96,8 +96,8 @@
       {
         "month": 2,
         "start": "2027-01-13",
-        "group_count": 47,
-        "planned_brand_count": 312,
+        "group_count": 48,
+        "planned_brand_count": 318,
         "group_ids": [
           "albis-pending",
           "bronco-billy",
@@ -145,14 +145,15 @@
           "bv-karaoke",
           "gyet",
           "sun-challenge",
-          "tsubame-grill"
+          "tsubame-grill",
+          "shinwa-holdings"
         ]
       },
       {
         "month": 3,
         "start": "2027-02-10",
-        "group_count": 47,
-        "planned_brand_count": 313,
+        "group_count": 48,
+        "planned_brand_count": 318,
         "group_ids": [
           "ap-holdings",
           "arclands",
@@ -200,7 +201,8 @@
           "fast-retailing",
           "flying-garden",
           "mansei",
-          "tenpos-holdings"
+          "tenpos-holdings",
+          "gotoken"
         ]
       },
       {
@@ -2991,6 +2993,24 @@
       "status": "未着手",
       "evidence": [],
       "notes": ""
+    },
+    {
+      "group_id": "shinwa-holdings",
+      "initial_source_checked": "2026-12-22",
+      "planned_month": 2,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
+    },
+    {
+      "group_id": "gotoken",
+      "initial_source_checked": "2026-12-22",
+      "planned_month": 3,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
     }
   ],
   "baseline_history": [
@@ -3017,8 +3037,14 @@
       "brands": 1773,
       "as_of": "2026-12-13",
       "reason": "2026-12-17再編時の基準。2026-12-20に現行全登録IDを再照合、既存割当・監査進捗を維持して21件の既存未割当と7新規を増補。"
+    },
+    {
+      "groups": 289,
+      "brands": 1891,
+      "as_of": "2026-12-20",
+      "reason": "2026-12-22 五島軒・伸和ホールディングスを増補。既存割当・監査進捗維持。"
     }
   ],
-  "source_data_blob_sha": "6230d79521cadc969dc791e86cb12fcca8bd1d6b",
-  "rebalanced_at": "2026-12-20"
+  "source_data_blob_sha": "4590ef5b549ab250a461d013aaa38fe0ad253caf",
+  "rebalanced_at": "2026-12-22"
 }
