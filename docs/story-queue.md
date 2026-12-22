@@ -62,4 +62,6 @@
 
 - 第10回 [消えた看板の先に、コーエンがいた。――ゴールウェイとマックハウスの物語](https://groups.hampemtarutaru.com/guide/golway-mac-house.html)
 
+- 第11回 [武士の名前をつけた洋食屋。――五島軒と、大宮までつながったカレー](https://groups.hampemtarutaru.com/guide/gotoken-shinwa.html)
+
 旧候補：赤門・凱旋門→第08回、グルメ杵屋・水間鉄道→第07回、南京亭・東京亭→第05回、フライングガーデンの50年→第09回。第03・04回等も公開済み。現行の公開一覧は [guide/index.html](../public/guide/index.html) を正とする。
