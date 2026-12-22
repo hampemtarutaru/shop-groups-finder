@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -6092,6 +6092,84 @@
         {
           "year": "2026",
           "text": "3月、ライトオンを完全子会社化。"
+        }
+      ]
+    },
+    {
+      "id": "gotoken",
+      "name": "五島軒",
+      "company": "株式会社五島軒",
+      "summary": "1879年函館創業。若山惣太郎と初代料理長・五島英吉のロシア料理・パンの店に始まり、洋食・カレー・洋菓子・食品製造販売を展開。1984年法人化、2021年に五代目の若山豪が社長就任。本店、函館カレーEXPRESS、新千歳空港店などを運営。洋食バル函館五島軒（ルミネ大宮）は伸和ホールディングスのFC運営であり、資本系列と区別する。",
+      "accent": "#965D47",
+      "source": "https://gotoken1879.jp/shop/",
+      "checked": "2026-12-22",
+      "events": [
+        {
+          "year": "1879",
+          "text": "函館で創業。"
+        },
+        {
+          "year": "1984",
+          "text": "株式会社五島軒に法人化。"
+        },
+        {
+          "year": "1993",
+          "text": "上磯第一工場稼働。"
+        },
+        {
+          "year": "2007",
+          "text": "函館カレーEXPRESSを五稜郭タワーへ出店。"
+        },
+        {
+          "year": "2017",
+          "text": "提携の洋食バルがルミネ大宮に出店。"
+        },
+        {
+          "year": "2021",
+          "text": "新千歳空港に直営店出店、五代目社長就任。"
+        }
+      ]
+    },
+    {
+      "id": "shinwa-holdings",
+      "name": "伸和ホールディングス",
+      "company": "株式会社伸和ホールディングス／株式会社エイチビーフーズ",
+      "summary": "北海道を中心に外食・惣菜・冷凍食品卸を展開。2004年に冷凍「函館五島軒 生ハンバーグ」を発売、2005年に炭火居酒屋 炎1号店。洋食バル 函館五島軒（ルミネ大宮）は株式会社五島軒とのフランチャイズ・提携による運営であり、五島軒本店の資本系列とは区別する。2026年3月期有報の6現行業態を登録。",
+      "accent": "#AC563A",
+      "source": "https://shinwa-holdings.co.jp/about/",
+      "checked": "2026-12-22",
+      "events": [
+        {
+          "year": "2004",
+          "text": "冷凍食品卸売事業を開始、函館五島軒 生ハンバーグを発売。"
+        },
+        {
+          "year": "2005",
+          "text": "炭火居酒屋 炎1号店開店。"
+        },
+        {
+          "year": "2006",
+          "text": "現法人の前身設立。"
+        },
+        {
+          "year": "2015",
+          "text": "洋食バル 函館五島軒1号店開店。"
+        },
+        {
+          "year": "2016",
+          "text": "ベストフーズ等を吸収合併。"
+        },
+        {
+          "year": "2017",
+          "text": "大宮事務所開設、洋食バルが大宮へ出店。"
+        },
+        {
+          "year": "2024",
+          "text": "札幌証券取引所アンビシャスに上場。"
+        },
+        {
+          "year": "2026",
+          "text": "名古屋証券取引所ネクスト市場に上場。"
         }
       ]
     }
@@ -26486,6 +26564,141 @@
         "ワークマンプラス2"
       ],
       "source": "https://www.workman.co.jp/brand"
+    },
+    {
+      "name": "五島軒",
+      "group": "gotoken",
+      "operator": "株式会社五島軒",
+      "category": "飲食",
+      "aliases": [
+        "函館五島軒",
+        "函館 五島軒",
+        "五島軒本店",
+        "レストラン雪河亭",
+        "雪河亭",
+        "五島軒 新千歳空港店",
+        "Gotoken"
+      ],
+      "source": "https://gotoken1879.jp/shop/"
+    },
+    {
+      "name": "函館カレーEXPRESS",
+      "group": "gotoken",
+      "operator": "株式会社五島軒",
+      "category": "飲食",
+      "aliases": [
+        "函館カレーエクスプレス",
+        "五島軒 五稜郭タワー店"
+      ],
+      "source": "https://gotoken1879.jp/goryokaku/"
+    },
+    {
+      "name": "スイーツ&デリカショップ Ashibino",
+      "group": "gotoken",
+      "operator": "株式会社五島軒",
+      "category": "専門店",
+      "aliases": [
+        "Ashibino",
+        "あしびの",
+        "蘆火野"
+      ],
+      "source": "https://gotoken1879.jp/shop/"
+    },
+    {
+      "name": "カフェテラス Brunet&Elizabeth",
+      "group": "gotoken",
+      "operator": "株式会社五島軒",
+      "category": "飲食",
+      "aliases": [
+        "Brunet&Elizabeth"
+      ],
+      "source": "https://gotoken1879.jp/shop/"
+    },
+    {
+      "name": "五島軒 カレーパンマルシェ",
+      "group": "gotoken",
+      "operator": "株式会社五島軒",
+      "category": "飲食",
+      "aliases": [
+        "五島軒カレーパンマルシェ",
+        "カレーパンマルシェ"
+      ],
+      "source": "https://gotoken1879.jp/shop/"
+    },
+    {
+      "name": "炭火居酒屋 炎",
+      "group": "shinwa-holdings",
+      "operator": "株式会社伸和ホールディングス",
+      "category": "居酒屋",
+      "aliases": [
+        "炭火居酒屋炎",
+        "炎",
+        "えん"
+      ],
+      "source": "https://shinwa-holdings.co.jp/food/"
+    },
+    {
+      "name": "ホルモン一頭買い 牛乃家",
+      "group": "shinwa-holdings",
+      "operator": "株式会社伸和ホールディングス",
+      "category": "飲食",
+      "aliases": [
+        "牛乃家",
+        "ホルモン一頭買い牛乃家"
+      ],
+      "source": "https://shinwa-holdings.co.jp/food/"
+    },
+    {
+      "name": "洋食バル 函館五島軒",
+      "group": "shinwa-holdings",
+      "operator": "株式会社伸和ホールディングス（株式会社五島軒とのFC提携。大宮店）",
+      "category": "飲食",
+      "aliases": [
+        "五島軒",
+        "函館五島軒",
+        "函館 五島軒",
+        "洋食バル・函館五島軒",
+        "洋食バル五島軒",
+        "五島軒 ルミネ大宮"
+      ],
+      "source": "https://hakodate-gotoken.com/shop/"
+    },
+    {
+      "name": "生ソーセージバル レッカー",
+      "group": "shinwa-holdings",
+      "operator": "株式会社伸和ホールディングス",
+      "category": "飲食",
+      "aliases": [
+        "レッカー",
+        "LECKER",
+        "生ソーセージバルLECKER"
+      ],
+      "source": "https://shinwa-holdings.co.jp/food/"
+    },
+    {
+      "name": "美唄焼鳥・惣菜 炎",
+      "group": "shinwa-holdings",
+      "operator": "株式会社伸和ホールディングス",
+      "category": "専門店",
+      "aliases": [
+        "美唄焼鳥惣菜炎",
+        "お持ち帰り専門店 炎",
+        "持ち帰り専門店 炎",
+        "北海道塩ザンギ 炎",
+        "塩ザンギ炎"
+      ],
+      "source": "https://shinwa-holdings.co.jp/deli/"
+    },
+    {
+      "name": "カレーハウス レッツゴーカレー",
+      "group": "shinwa-holdings",
+      "operator": "株式会社伸和ホールディングス",
+      "category": "飲食",
+      "aliases": [
+        "レッツゴーカレー",
+        "Let's Go Curry"
+      ],
+      "source": "https://shinwa-holdings.co.jp/letsgo_curry/"
     }
   ]
 }
