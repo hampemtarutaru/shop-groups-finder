@@ -5,8 +5,8 @@
   "source_file": "public/data.json",
   "created_at": "2026-11-16",
   "baseline": {
-    "groups": 291,
-    "brands": 1902,
+    "groups": 292,
+    "brands": 1904,
     "as_of": "2026-12-22"
   },
   "policy": {
@@ -208,8 +208,8 @@
       {
         "month": 4,
         "start": "2027-03-10",
-        "group_count": 48,
-        "planned_brand_count": 314,
+        "group_count": 49,
+        "planned_brand_count": 316,
         "group_ids": [
           "andersen-group",
           "bluezones",
@@ -258,7 +258,8 @@
           "daiichi-kosho",
           "kichiri-holdings",
           "shimamura",
-          "tetsujin-hd"
+          "tetsujin-hd",
+          "kanmonkai"
         ]
       },
       {
@@ -3011,6 +3012,15 @@
       "status": "未着手",
       "evidence": [],
       "notes": ""
+    },
+    {
+      "group_id": "kanmonkai",
+      "initial_source_checked": "2026-12-22",
+      "planned_month": 4,
+      "full_audit_checked": null,
+      "status": "未着手",
+      "evidence": [],
+      "notes": ""
     }
   ],
   "baseline_history": [
@@ -3043,8 +3053,14 @@
       "brands": 1891,
       "as_of": "2026-12-20",
       "reason": "2026-12-22 五島軒・伸和ホールディングスを増補。既存割当・監査進捗維持。"
+    },
+    {
+      "groups": 291,
+      "brands": 1902,
+      "as_of": "2026-12-22",
+      "reason": "2026-12-22 関門海グループ（玄品・焼き福）増補前。既存割当・監査進捗維持。"
     }
   ],
-  "source_data_blob_sha": "4590ef5b549ab250a461d013aaa38fe0ad253caf",
+  "source_data_blob_sha": "86ebee21078620aa0b83ad694e3029736f8a75ac",
   "rebalanced_at": "2026-12-22"
 }
