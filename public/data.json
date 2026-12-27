@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "notice": "掲載対象は一部のブランドです。企業の資本・運営関係は変わることがあります。",
   "groups": [
     {
@@ -44,11 +44,15 @@
       "id": "aeon",
       "name": "イオングループ",
       "company": "イオン株式会社",
-      "summary": "総合スーパー・食品スーパー・コンビニからヘルス＆ウエルネスまで展開。2026年1月14日にツルハホールディングスを連結子会社化し、その完全子会社ウエルシアホールディングスと合わせて国内最大級のドラッグストア網を持つ。ツルハ・ウエルシアは本図鑑では子グループとして独立表示し、資本上はイオン傘下であることを明記。 2026年時点で首都圏食品スーパーの中間持株会社U.S.M.Hがマルエツ、カスミ、いなげや、イオンフードスタイルを統括。本図鑑ではこの4社のブランドを独立サブグループ『usmh』に掲載。各地のマックスバリュはエリアによって運営会社が異なるため全国一括でU.S.M.Hに移さない。",
+      "summary": "総合スーパー・食品スーパー・コンビニからヘルス＆ウエルネスまで展開。2026年1月14日にツルハホールディングスを連結子会社化し、その完全子会社ウエルシアホールディングスと合わせて国内最大級のドラッグストア網を持つ。ツルハ・ウエルシアは本図鑑では子グループとして独立表示し、資本上はイオン傘下であることを明記。 2026年時点で首都圏食品スーパーの中間持株会社U.S.M.Hがマルエツ、カスミ、いなげや、イオンフードスタイルを統括。本図鑑ではこの4社のブランドを独立サブグループ『usmh』に掲載。各地のマックスバリュはエリアによって運営会社が異なるため全国一括でU.S.M.Hに移さない。 2022年1月5日に100円ショップの株式会社キャンドゥを子会社化。キャンドゥは別法人が運営する店舗ブランドとして掲載。",
       "accent": "#9A588E",
       "source": "https://www.aeon.info/group/",
       "checked": "2026-11-07",
       "events": [
+        {
+          "year": "2022",
+          "text": "1月5日、キャンドゥを子会社化。"
+        },
         {
           "year": "2025",
           "text": "12月1日、ツルハHDがウエルシアHDを株式交換で完全子会社化。"
@@ -2094,11 +2098,15 @@
       "id": "daikokuten",
       "name": "大黒天物産（ラ・ムー・ディオ）",
       "company": "大黒天物産株式会社",
-      "summary": "岡山県を中心に西日本・中部などでディスカウントスーパー『ラ・ムー』『ディオ』『ザ・大黒天』『ディオマート』、小型店『ら・む～マート』等を運営。大黒天物産の公式サイト掲載屋号に限定し、屋号が似る別会社や未確認の海外業態を含めない。",
+      "summary": "岡山県を中心に西日本・中部などでディスカウントスーパー『ラ・ムー』『ディオ』『ザ・大黒天』『ディオマート』、小型店『ら・む～マート』等を運営。大黒天物産の公式サイト掲載屋号に限定し、屋号が似る別会社や未確認の海外業態を含めない。 生鮮を扱う100円ショップ『バリュー100』は、2006年に大黒天物産とワッツの共同出資で設立された株式会社バリュー100が運営（ワッツの現在の出資比率40％）。ワッツ側にも共同事業と明記し、屋号は本グループで一度だけ数える。",
       "source": "https://www.e-dkt.co.jp/",
       "accent": "#9E6B52",
       "checked": "2026-11-07",
       "events": [
+        {
+          "year": "2006",
+          "text": "5月、ワッツとの合弁会社バリュー100を設立（設立時大黒天物産出資60％）。"
+        },
         {
           "year": "2026",
           "text": "公式会社紹介にラ・ムー、ディオ、ザ・大黒天、ディオマート、バリュー100、ら・む～マートを掲載。"
@@ -6221,6 +6229,105 @@
         {
           "year": "2025",
           "text": "焼きふぐ業態2店舗目を出店。"
+        }
+      ]
+    },
+    {
+      "id": "daiso-sangyo",
+      "name": "大創産業（ダイソー）",
+      "company": "株式会社大創産業",
+      "summary": "広島県東広島市に本社を置く均一価格ショップの運営企業。創業の原点は1972年の移動販売。現在の国内店舗ブランドは100円ショップDAISO、生活雑貨のStandard Products、300円を中心とするTHREEPPYの3つ。2026年2月末の国内4,784店には直営店と代理店を含む。過去にはCouCou・Plus Heartも展開したが、現行の会社概要では3ブランドを集計している。個別の代理店運営は店舗ごとに異なる。",
+      "accent": "#C84C81",
+      "source": "https://www.daiso-sangyo.co.jp/company/prof_hist",
+      "checked": "2026-12-27",
+      "events": [
+        {
+          "year": "1972",
+          "text": "移動販売から創業。"
+        },
+        {
+          "year": "1977",
+          "text": "株式会社大創産業を設立。"
+        },
+        {
+          "year": "1991",
+          "text": "直営1号店の高松店を開店。"
+        },
+        {
+          "year": "2020",
+          "text": "5月1日付でビルジャンのCouCou事業を譲受。"
+        },
+        {
+          "year": "2022",
+          "text": "銀座に3ブランドのグローバル旗艦店を同時開店。"
+        }
+      ]
+    },
+    {
+      "id": "seria",
+      "name": "セリア",
+      "company": "株式会社セリア",
+      "summary": "岐阜県大垣市に本社を置く100円ショップの運営会社。100円ショップ事業を専業とし、100円均一を基本に生活雑貨を展開する。2026年3月末時点の店舗は2,134店（直営2,101、FC33）。大手他社の系列にはまとめず、独立項目として掲載。個別FCの運営法人は未網羅。",
+      "accent": "#5C9175",
+      "source": "https://seria-recruit.net/initiatives/company/",
+      "checked": "2026-12-27",
+      "events": [
+        {
+          "year": "1987",
+          "text": "岐阜県大垣市で法人設立。"
+        }
+      ]
+    },
+    {
+      "id": "watts",
+      "name": "ワッツグループ",
+      "company": "株式会社ワッツ／株式会社ワッツ東日本販売／株式会社ワッツ西日本販売／有限会社リアル",
+      "summary": "大阪市に本社を置く100円ショップグループ。ワッツ・ワッツウィズ・ミーツ・シルク・FLET'S・百圓領事館の各屋号を展開し、生活雑貨店Buona Vita、ディスカウント店リアルもグループ事業。2026年8月期末の100円ショップ事業は1,932店。大黒天物産との共同事業バリュー100（ワッツ出資40％）は大黒天物産側に掲載し、重複登録しない。Tokino:neは2025年9月に最後の店舗を退店したと2026年8月期決算説明資料に記載されているため、現役店舗ブランドには数えない。委託店・卸売・海外の個別運営者は未網羅。",
+      "accent": "#39869C",
+      "source": "https://www.watts-jp.com/company/business/",
+      "checked": "2026-12-27",
+      "events": [
+        {
+          "year": "1995",
+          "text": "株式会社ワッツを設立。"
+        },
+        {
+          "year": "2006",
+          "text": "大黒天物産と株式会社バリュー100を設立。"
+        },
+        {
+          "year": "2025",
+          "text": "9月、Tokino:neの店舗を退店。"
+        }
+      ]
+    },
+    {
+      "id": "watanabe-lemon",
+      "name": "ワタナベ（100えんハウス レモン）",
+      "company": "株式会社ワタナベ",
+      "summary": "静岡県静岡市に本社を置く100円ショップの運営会社。静岡県を中心に、埼玉県などでも100えんハウス レモンを展開する。大手4社とは別項目。非公開の上位資本関係は未確認。",
+      "accent": "#D5A82A",
+      "source": "https://www.lemon-web.co.jp/company",
+      "checked": "2026-12-27",
+      "events": [
+        {
+          "year": "1988",
+          "text": "株式会社ワタナベを設立。"
+        }
+      ]
+    },
+    {
+      "id": "hokuriku-family-popia",
+      "name": "北陸ファミリー百貨（ポピア）",
+      "company": "北陸ファミリー百貨株式会社",
+      "summary": "金沢市に本社を置く地域密着の100円ショップ運営会社。石川・富山・福井各県の商業施設内などにポピアを展開。公式店舗一覧で北陸9店を確認。地元メーカーとの連携や日用品の卸売も手がける。非公開の上位資本関係は未確認。",
+      "accent": "#D48555",
+      "source": "https://popia100.com/aboutus.html",
+      "checked": "2026-12-27",
+      "events": [
+        {
+          "year": "1984",
+          "text": "北陸ファミリー百貨株式会社を設立。"
         }
       ]
     }
@@ -13358,13 +13465,16 @@
     {
       "name": "バリュー100",
       "group": "daikokuten",
-      "operator": "大黒天物産株式会社",
+      "operator": "株式会社バリュー100（大黒天物産・ワッツ共同事業）",
       "category": "スーパー",
       "aliases": [
         "VALU100",
-        "バリュー１００"
+        "バリュー１００",
+        "100円ショップバリュー100",
+        "100円ショップ",
+        "100均"
       ],
-      "source": "https://www.e-dkt.co.jp/"
+      "source": "https://regfis.com/reports/20260825_S100YYHK_E03423_null_010_030000_120"
     },
     {
       "name": "ら・む～マート",
@@ -26783,6 +26893,216 @@
         "神楽坂 焼き福3階"
       ],
       "source": "https://www.tettiri.com/shop/yakifugu3f/"
+    },
+    {
+      "name": "DAISO（ダイソー）",
+      "group": "daiso-sangyo",
+      "operator": "株式会社大創産業（直営・代理店）",
+      "category": "雑貨",
+      "aliases": [
+        "ダイソー",
+        "DAISO",
+        "大創",
+        "100円ショップダイソー",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://www.daiso-sangyo.co.jp/company/prof_hist"
+    },
+    {
+      "name": "Standard Products",
+      "group": "daiso-sangyo",
+      "operator": "株式会社大創産業（直営・代理店）",
+      "category": "雑貨",
+      "aliases": [
+        "スタンダードプロダクツ",
+        "Standard Products by DAISO",
+        "スタンダードプロダクツ バイ ダイソー"
+      ],
+      "source": "https://www.daiso-sangyo.co.jp/company/prof_hist"
+    },
+    {
+      "name": "THREEPPY（スリーピー）",
+      "group": "daiso-sangyo",
+      "operator": "株式会社大創産業（直営・代理店）",
+      "category": "雑貨",
+      "aliases": [
+        "THREEPPY",
+        "スリーピー",
+        "スリーピィ"
+      ],
+      "source": "https://www.daiso-sangyo.co.jp/company/prof_hist"
+    },
+    {
+      "name": "Seria（セリア）",
+      "group": "seria",
+      "operator": "株式会社セリア（直営・FC）",
+      "category": "雑貨",
+      "aliases": [
+        "Seria",
+        "セリア",
+        "セリア生活良品",
+        "100円ショップセリア",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://seria-recruit.net/initiatives/company/"
+    },
+    {
+      "name": "Can★Do（キャンドゥ）",
+      "group": "aeon",
+      "operator": "株式会社キャンドゥ（直営・FC）",
+      "category": "雑貨",
+      "aliases": [
+        "キャンドゥ",
+        "キャンドウ",
+        "Can Do",
+        "CanDo",
+        "キャンドゥー",
+        "100円ショップキャンドゥ",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://www.cando-web.co.jp/corporate/aeon/"
+    },
+    {
+      "name": "Watts（ワッツ）",
+      "group": "watts",
+      "operator": "株式会社ワッツ／株式会社ワッツ東日本販売／株式会社ワッツ西日本販売（店舗により異なる）",
+      "category": "雑貨",
+      "aliases": [
+        "Watts",
+        "ワッツ",
+        "100円ショップワッツ",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://watts-online.jp/pages/faq/faq-012"
+    },
+    {
+      "name": "Watts with（ワッツウィズ）",
+      "group": "watts",
+      "operator": "株式会社ワッツ／株式会社ワッツ東日本販売／株式会社ワッツ西日本販売（店舗により異なる）",
+      "category": "雑貨",
+      "aliases": [
+        "Watts with",
+        "ワッツウィズ",
+        "ワッツウイズ",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://watts-online.jp/pages/faq/faq-012"
+    },
+    {
+      "name": "meets.（ミーツ）",
+      "group": "watts",
+      "operator": "株式会社ワッツ／株式会社ワッツ東日本販売／株式会社ワッツ西日本販売（店舗により異なる）",
+      "category": "雑貨",
+      "aliases": [
+        "meets",
+        "ミーツ",
+        "100円ショップミーツ",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://watts-online.jp/pages/faq/faq-012"
+    },
+    {
+      "name": "silk（シルク）",
+      "group": "watts",
+      "operator": "株式会社ワッツ／株式会社ワッツ東日本販売／株式会社ワッツ西日本販売（店舗により異なる）",
+      "category": "雑貨",
+      "aliases": [
+        "silk",
+        "シルク",
+        "100円ショップシルク",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://watts-online.jp/pages/faq/faq-012"
+    },
+    {
+      "name": "FLET'S（フレッツ）",
+      "group": "watts",
+      "operator": "株式会社ワッツ",
+      "category": "雑貨",
+      "aliases": [
+        "FLET'S",
+        "FLETS",
+        "フレッツ",
+        "100円ショップフレッツ",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://www.watts-jp.com/brand/flets/"
+    },
+    {
+      "name": "百圓領事館",
+      "group": "watts",
+      "operator": "株式会社ワッツ",
+      "category": "雑貨",
+      "aliases": [
+        "百円領事館",
+        "100円領事館",
+        "ひゃくえんりょうじかん",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://www.watts-jp.com/brand/flets/"
+    },
+    {
+      "name": "Buona Vita",
+      "group": "watts",
+      "operator": "ワッツグループ",
+      "category": "雑貨",
+      "aliases": [
+        "BuonaVita",
+        "ブォーナ・ビィータ",
+        "ブォーナヴィータ",
+        "ボナビータ",
+        "ブォーナヴィータ"
+      ],
+      "source": "https://www.watts-jp.com/company/business/"
+    },
+    {
+      "name": "リアル",
+      "group": "watts",
+      "operator": "有限会社リアル",
+      "category": "量販店",
+      "aliases": [
+        "ディスカウントショップリアル",
+        "REAL"
+      ],
+      "source": "https://www.watts-jp.com/company/about/"
+    },
+    {
+      "name": "100えんハウス レモン",
+      "group": "watanabe-lemon",
+      "operator": "株式会社ワタナベ",
+      "category": "雑貨",
+      "aliases": [
+        "100円ハウスレモン",
+        "100円ショップレモン",
+        "レモン",
+        "100えんハウス",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://www.lemon-web.co.jp/about"
+    },
+    {
+      "name": "100円ショップ ポピア",
+      "group": "hokuriku-family-popia",
+      "operator": "北陸ファミリー百貨株式会社",
+      "category": "雑貨",
+      "aliases": [
+        "ポピア",
+        "POPIA",
+        "100円ショップポピア",
+        "100円ショップ",
+        "100均"
+      ],
+      "source": "https://popia100.com/shop_info.html"
     }
   ]
 }
