@@ -6388,6 +6388,45 @@
           "text": "公式店舗一覧で18店舗を確認。"
         }
       ]
+    },
+    {
+      "id": "ichibanya",
+      "name": "壱番屋（ハウス食品グループ傘下）",
+      "company": "株式会社壱番屋（親会社：ハウス食品グループ本社株式会社、持株比率51.00％・2026年8月末）",
+      "summary": "1978年創業のカレーハウスCoCo壱番屋を起点とする外食グループ。2015年12月にハウス食品グループ本社の子会社となり、パスタ、ジンギスカン、ラーメン、もつ鍋、夜パフェ、スパイスカレーへ展開。2026年11月30日、KKRが間接運営するファンド傘下のKJ011による公開買付けと、その成立後の自己株式取得によるハウス食品グループからの離脱計画が公表された。2026年12月25日の決算短信では2027年1月下旬の買付け開始を想定。2026年12月29日確認時点では取引完了を確認しておらず、現行の親会社関係として掲載する。今後の資本関係は要再確認。各店舗のFC運営法人は異なる。食品メーカーの商品ブランドは登録対象外。",
+      "accent": "#B58A35",
+      "source": "https://elb.housefoods-group.com/newsrelease/pdf/261130_oshirase.pdf",
+      "checked": "2026-12-29",
+      "events": [
+        {
+          "year": "1978",
+          "text": "愛知県にカレーハウスCoCo壱番屋1号店開業。"
+        },
+        {
+          "year": "1982",
+          "text": "株式会社壱番屋設立。"
+        },
+        {
+          "year": "2015",
+          "text": "12月、ハウス食品グループ本社の子会社となる。"
+        },
+        {
+          "year": "2020",
+          "text": "大黒商事を子会社化。"
+        },
+        {
+          "year": "2023",
+          "text": "竹井、LFD JAPANを子会社化。"
+        },
+        {
+          "year": "2025",
+          "text": "KOZOU、GAKUを子会社化。"
+        },
+        {
+          "year": "2026",
+          "text": "3月、meを子会社化。11月30日、KKR側の公開買付け・資本再編計画を公表（取引未完了）。"
+        }
+      ]
     }
   ],
   "brands": [
@@ -27249,6 +27288,244 @@
         "ちゅうかそばあおば"
       ],
       "source": "https://www.nakano-aoba.jp/pc/shoplist/shop_list.html"
+    },
+    {
+      "name": "カレーハウスCoCo壱番屋",
+      "group": "ichibanya",
+      "operator": "株式会社壱番屋（直営・FC。店舗ごとに運営法人が異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "CoCo壱番屋",
+        "CoCo壱",
+        "ココイチ",
+        "ココ壱",
+        "カレーハウス CoCo壱番屋",
+        "COCO ICHIBANYA"
+      ],
+      "source": "https://www.ichibanya.co.jp/"
+    },
+    {
+      "name": "CURRY HOUSE CoCo ICHIBANYA WORLD",
+      "group": "ichibanya",
+      "operator": "株式会社壱番屋（直営・FC。店舗ごとに運営法人が異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "ココイチワールド",
+        "CoCo壱番屋 WORLD",
+        "CoCoICHIBANYA WORLD"
+      ],
+      "source": "https://prtimes.jp/main/html/rd/p/000000062.000108441.html"
+    },
+    {
+      "name": "パスタ・デ・ココ",
+      "group": "ichibanya",
+      "operator": "株式会社壱番屋（直営・FC。店舗ごとに運営法人が異なる場合あり）",
+      "category": "飲食",
+      "aliases": [
+        "パスタデココ",
+        "Pasta de CoCo",
+        "パスタ デ ココ"
+      ],
+      "source": "https://www.ichibanya.co.jp/shop/new_business.html"
+    },
+    {
+      "name": "SPICE UP! COCOICHI BAKERY",
+      "group": "ichibanya",
+      "operator": "株式会社壱番屋",
+      "category": "専門店",
+      "aliases": [
+        "ココイチベーカリー",
+        "スパイスアップ ココイチベーカリー",
+        "COCOICHI BAKERY"
+      ],
+      "source": "https://www.sunroad.org/shop/403"
+    },
+    {
+      "name": "旭川成吉思汗 大黒屋",
+      "group": "ichibanya",
+      "operator": "株式会社大黒商事（壱番屋の子会社。FC店舗は別法人（株式会社ITEカンパニー等））",
+      "category": "飲食",
+      "aliases": [
+        "旭川ジンギスカン大黒屋",
+        "成吉思汗 大黒屋",
+        "ジンギスカン大黒屋",
+        "大黒屋"
+      ],
+      "source": "https://daikoku-jgs.com/"
+    },
+    {
+      "name": "麺屋たけ井",
+      "group": "ichibanya",
+      "operator": "株式会社竹井（壱番屋の子会社。FC店舗の運営法人は異なる）",
+      "category": "飲食",
+      "aliases": [
+        "麺屋 たけ井",
+        "たけ井",
+        "麺屋竹井"
+      ],
+      "source": "https://menya-takei.com/shop/"
+    },
+    {
+      "name": "博多もつ鍋 前田屋",
+      "group": "ichibanya",
+      "operator": "株式会社LFD JAPAN（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "博多もつ鍋前田屋",
+        "もつ鍋前田屋",
+        "前田屋",
+        "LFD JAPAN"
+      ],
+      "source": "https://motsunabe-maedaya.com/"
+    },
+    {
+      "name": "極濃豚骨 らーめん小僧",
+      "group": "ichibanya",
+      "operator": "株式会社KOZOU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "らーめん小僧",
+        "ラーメン小僧",
+        "極濃豚骨らーめん小僧"
+      ],
+      "source": "https://kozou53.jp/kozou/"
+    },
+    {
+      "name": "豚骨魚介ラーメン 小僧またおまえか。",
+      "group": "ichibanya",
+      "operator": "株式会社KOZOU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "小僧またおまえか。",
+        "小僧またおまえか",
+        "こぞおま"
+      ],
+      "source": "https://kozou53.jp/kozou-mata-omaeka/"
+    },
+    {
+      "name": "豚骨まぜそば KOZOU＋",
+      "group": "ichibanya",
+      "operator": "株式会社KOZOU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "KOZOU+",
+        "KOZOU PLUS",
+        "コゾウプラス",
+        "豚骨まぜそば KOZOUプラス"
+      ],
+      "source": "https://kozou53.jp/kozou-plus/"
+    },
+    {
+      "name": "小僧中華そば店",
+      "group": "ichibanya",
+      "operator": "株式会社KOZOU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "小僧中華そば",
+        "コゾウチュウカソバテン"
+      ],
+      "source": "https://kozou53.jp/information/2057/"
+    },
+    {
+      "name": "夜パフェ専門店 Parfaiteria PaL",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "パフェテリア パル",
+        "パフェテリアパル",
+        "Parfaiteria PaL",
+        "夜パフェ パル"
+      ],
+      "source": "https://yoru-parfait-gaku.com/parfait/shop-info/"
+    },
+    {
+      "name": "夜パフェ専門店 Parfaiteria beL",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "パフェテリアベル",
+        "パフェテリア ベル",
+        "Parfaiteria beL",
+        "夜パフェ ベル"
+      ],
+      "source": "https://yoru-parfait-gaku.com/parfait/shop-info/"
+    },
+    {
+      "name": "夜パフェ専門店 Parfaiteria miL",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "パフェテリアミル",
+        "パフェテリア ミル",
+        "Parfaiteria miL",
+        "夜パフェ ミル"
+      ],
+      "source": "https://yoru-parfait-gaku.com/parfait/shop-info/"
+    },
+    {
+      "name": "夜パフェ専門店 ななかま堂",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "ななかま堂",
+        "ななかま堂64",
+        "夜パフェ ななかま堂"
+      ],
+      "source": "https://yoru-parfait-gaku.com/parfait/shop-info/"
+    },
+    {
+      "name": "夜パフェ専門店 モモブクロ",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "モモブクロ",
+        "夜パフェ モモブクロ"
+      ],
+      "source": "https://yoru-parfait-gaku.com/parfait/shop-info/"
+    },
+    {
+      "name": "夜パフェ専門店 Number Kuma",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "飲食",
+      "aliases": [
+        "Number Kuma",
+        "№kuma",
+        "ナンバークマ"
+      ],
+      "source": "https://yoru-parfait-gaku.com/parfait/shop-info/"
+    },
+    {
+      "name": "pâtisserie OKASHI GAKU",
+      "group": "ichibanya",
+      "operator": "株式会社GAKU（壱番屋の子会社）",
+      "category": "専門店",
+      "aliases": [
+        "OKASHI GAKU",
+        "パティスリー オカシガク",
+        "お菓子学",
+        "お菓子GAKU"
+      ],
+      "source": "https://yoru-parfait-gaku.com/okashi-gaku/"
+    },
+    {
+      "name": "旧ヤム邸",
+      "group": "ichibanya",
+      "operator": "株式会社me（壱番屋の子会社。2026年3月に全株式取得）",
+      "category": "飲食",
+      "aliases": [
+        "旧ヤム",
+        "旧ヤム鐵道",
+        "旧ヤム鉄道",
+        "旧ヤム邸シモキタ荘",
+        "旧ヤム邸 シモキタ荘"
+      ],
+      "source": "https://www.nse.or.jp/listing/search/files/140120260319585205.pdf"
     }
   ]
 }
